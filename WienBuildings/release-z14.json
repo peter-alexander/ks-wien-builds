@@ -3,7 +3,7 @@
 	"format": "KSWN0001",
 	"zoom": 14,
 	"source": "current-official-fmzk-lod1",
-	"sourceRelease": "2026-11-22T09:55:09.856Z",
+	"sourceRelease": "2026-11-29T10:29:12.565Z",
 	"sourceTilePolicy": {
 		"lowZooms": "13-14",
 		"lowZoomSimplification": 4,
@@ -734,19 +734,19 @@
 			"gzipBytes": 557023
 		},
 		"14/8933/5679": {
-			"sha256": "2e1a87ff6a7882cffeede83eabf4b563dc872eede50868736b539169390caf0c",
-			"buildingParts": 6842,
-			"lod1Parts": 6842,
+			"sha256": "e0474d96267a8fd54599acdc09109a36afde1c8ca15f9bdb5b12ea0b3ff20714",
+			"buildingParts": 6821,
+			"lod1Parts": 6821,
 			"lod21Parts": 0,
-			"vertices": 143900,
-			"triangles": 72844,
+			"vertices": 143525,
+			"triangles": 72663,
 			"faceTriangles": {
-				"wall": 57560,
+				"wall": 57410,
 				"pitchedRoof": 0,
-				"flatRoof": 15284
+				"flatRoof": 15253
 			},
-			"rawBytes": 4359444,
-			"gzipBytes": 1060714
+			"rawBytes": 4347740,
+			"gzipBytes": 1057898
 		},
 		"14/8933/5680": {
 			"sha256": "bfc255b8baa4882f9abeee2625445098781c932c4d96f0d87982d38b192aea91",
@@ -794,19 +794,19 @@
 			"gzipBytes": 1344504
 		},
 		"14/8933/5683": {
-			"sha256": "a3a7985b690fbbfbf72ea8a64b4e6c1d82f10378dc17077cacc86dfabe6db3c3",
-			"buildingParts": 7616,
-			"lod1Parts": 7616,
+			"sha256": "799fead5add78671bdc765cb92b8f2ed4a0f9308249bba2d4e3bfd40c63db2f6",
+			"buildingParts": 7625,
+			"lod1Parts": 7625,
 			"lod21Parts": 0,
-			"vertices": 167635,
-			"triangles": 85762,
+			"vertices": 167785,
+			"triangles": 85834,
 			"faceTriangles": {
-				"wall": 67054,
+				"wall": 67114,
 				"pitchedRoof": 0,
-				"flatRoof": 18708
+				"flatRoof": 18720
 			},
-			"rawBytes": 5030404,
-			"gzipBytes": 1228375
+			"rawBytes": 5035156,
+			"gzipBytes": 1229365
 		},
 		"14/8933/5684": {
 			"sha256": "7f02826955184d030e0971b98a63104a3b81983237b1b03d6b2e6d48151bba08",
@@ -914,19 +914,19 @@
 			"gzipBytes": 1235591
 		},
 		"14/8934/5679": {
-			"sha256": "6b3656ce1a23f672fb34d411ac79844ccf993b10458cf1d18596b8b25bdedde4",
-			"buildingParts": 9155,
-			"lod1Parts": 9155,
+			"sha256": "b109d7c62707fbf15d69c04b5562e27090f7a2571850f80da737f41cf262f518",
+			"buildingParts": 9149,
+			"lod1Parts": 9149,
 			"lod21Parts": 0,
-			"vertices": 202720,
-			"triangles": 104014,
+			"vertices": 202590,
+			"triangles": 103948,
 			"faceTriangles": {
-				"wall": 81088,
+				"wall": 81036,
 				"pitchedRoof": 0,
-				"flatRoof": 22926
+				"flatRoof": 22912
 			},
-			"rawBytes": 6077364,
-			"gzipBytes": 1485796
+			"rawBytes": 6073468,
+			"gzipBytes": 1484846
 		},
 		"14/8934/5680": {
 			"sha256": "5b6bac7d7e66ef56f58bc56c9739c5b6401ddd2d4a1a3a0af7da206f1c5d1e02",
@@ -1154,19 +1154,19 @@
 			"gzipBytes": 2462835
 		},
 		"14/8935/5682": {
-			"sha256": "085459d15542d8258756ac2c81ede272b2c4ceee803313fdf4eb4532d9598418",
-			"buildingParts": 11870,
-			"lod1Parts": 11870,
+			"sha256": "83643ce0bad1370ea01ffeddb05747a428ef3ef66fce01802dab363b4c50b8bd",
+			"buildingParts": 11863,
+			"lod1Parts": 11863,
 			"lod21Parts": 0,
-			"vertices": 301585,
-			"triangles": 159024,
+			"vertices": 301425,
+			"triangles": 158940,
 			"faceTriangles": {
-				"wall": 120634,
+				"wall": 120570,
 				"pitchedRoof": 0,
-				"flatRoof": 38390
+				"flatRoof": 38370
 			},
-			"rawBytes": 8796496,
-			"gzipBytes": 2205902
+			"rawBytes": 8791708,
+			"gzipBytes": 2204950
 		},
 		"14/8935/5683": {
 			"sha256": "01f2f0ab6be547e3aa7f821398cc74d6a2784b260ac72d3fc8233d806ed62ea2",
@@ -2759,7 +2759,7 @@
 			"gzipBytes": 128097
 		},
 		"14/8944/5678": {
-			"sha256": "c9380ea0c6ede38525f968d7d1f77699ca87cd72db918ff5dd1f69722ad2fb88",
+			"sha256": "708025acdcda5d9727ffc17f42bfa10f0674239a3420dc6e966c5128c84a068a",
 			"buildingParts": 1859,
 			"lod1Parts": 1859,
 			"lod21Parts": 0,
@@ -2771,7 +2771,7 @@
 				"flatRoof": 3809
 			},
 			"rawBytes": 1146720,
-			"gzipBytes": 272376
+			"gzipBytes": 272366
 		},
 		"14/8944/5679": {
 			"sha256": "721b4e3035032c0ada9fbcf8986c0d108534f25b606c6a2bb9b74a9050cc7008",
@@ -3014,8 +3014,8 @@
 			"gzipBytes": 393
 		}
 	},
-	"parts": 729691,
-	"vertices": 16821035,
-	"triangles": 8709509,
-	"gzipBytes": 122637899
+	"parts": 729666,
+	"vertices": 16820520,
+	"triangles": 8709250,
+	"gzipBytes": 122634161
 }
