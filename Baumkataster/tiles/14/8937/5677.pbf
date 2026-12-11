@@ -1,8 +1,8 @@
-«»x
+£¹x
 baumkataster(€ 	KS_SOURCEKS_IDOSM_TYPEOSM_IDOBJECTIDBAUM_IDBEZIRKOBJEKT_STRASSEGEBIETSGRUPPEGATTUNG_ART
 PFLANZJAHRPFLANZJAHR_TXTSTAMMUMFANGSTAMMUMFANG_TXT	BAUMHOEHEBAUMHOEHE_TXTKRONENDURCHMESSERKRONENDURCHMESSER_TXT
-BAUMNUMMER	LEAF_TYPEOSM_TREE_ROW_IDOSM_TREE_ROW_INDEXOSM_TREE_COUNT
-LEAF_CYCLE"
+BAUMNUMMER	LEAF_TYPE
+LEAF_CYCLEOSM_TREE_ROW_IDOSM_TREE_ROW_INDEXOSM_TREE_COUNT"
 1"
 2"
 3"
@@ -31,6 +31,7 @@ LEAF_CYCLE"
 26"
 27"
 28"
+29"
 30"
 31"
 32"
@@ -38,7 +39,6 @@ LEAF_CYCLE"
 34"
 35"
 36"
-37"
 38"
 39"
 40"
@@ -57,69 +57,70 @@ LEAF_CYCLE"
 53"
 54"
 55"
+56"
 57"
 58"
 59"
 60"
-61"
 62"
-63"
 64"
 65"
 66"
 67"
 68"
 69"
-70"
 71"
 72"
+73"
 74"
 75"
-76"
 77"
 78"
-79"
 80"
-81"
 82"
+83"
 84"
 85"
-88"
+86"
+89"
+90"
 91"
 92"
 93"
 94"
-95"
+96"
 98"
 99"
-1 m"
+100"
 101"
 102"
 103"
+104"
 105"
 106"
 107"
+108"
 109"
 110"
 111"
 112"
+113"
 114"
 115"
-116"
 117"
 118"
 119"
 120"
+121"
 122"
 123"
 124"
 125"
 126"
 127"
-128"
-129"
+130"
 131"
-132"
+133"
 134"
 135"
 136"
@@ -130,40 +131,39 @@ LEAF_CYCLE"
 141"
 142"
 143"
-145"
+144"
 146"
 147"
-150"
-153"
-154"
+148"
+149"
+152"
 155"
 156"
+157"
 158"
-160"
 161"
-162"
+163"
 164"
-165"
-167"
 168"
+169"
+170"
 171"
 172"
 173"
-175"
-176"
-179"
-180"
-184"
-186"
-188"
-190"
-192"
-194"
-196"
-199"
+174"
+177"
+181"
+182"
+183"
+185"
+189"
+191"
+195"
+197"
 2 m"
+200"
 201"
-203"
+202"
 204"
 205"
 206"
@@ -171,69 +171,70 @@ LEAF_CYCLE"
 208"
 209"
 210"
-211"
 212"
 213"
-214"
 215"
 216"
+217"
+218"
 219"
+220"
 221"
-222"
-223"
 224"
 225"
-226"
+227"
+228"
 229"
 230"
 231"
-232"
+233"
 234"
-235"
 236"
 237"
 238"
-239"
+240"
+241"
 242"
 243"
 244"
+245"
 246"
-250"
-253"
-254"
-257"
-258"
-259"
-263"
-265"
-267"
-271"
-272"
-276"
-281"
-283"
-285"
-286"
-290"
-291"
-293"
-295"
-296"
-299"
-3 m"
-300"
-302"
-303"
-305"
-308"
-309"
-310"
-318"
-319"
-321"
-326"
-328"
-329"
+248"
+249"
+251"
+255"
+256"
+260"
+261"
+264"
+266"
+268"
+269"
+273"
+274"
+275"
+277"
+278"
+280"
+287"
+288"
+294"
+298"
+301"
+304"
+306"
+307"
+311"
+313"
+315"
+316"
+320"
+322"
+323"
+330"
+331"
+332"
+333"
 4 m"
 5 m"
 6 m"
@@ -241,30 +242,30 @@ LEAF_CYCLE"
 7 m"
 8 m"
 9 m"
+9/A"
 way"
 10 m"
 11 m"
-11/A"
+12 m"
 12/A"
-13 m"
+13/A"
 15/A"
 15/B"
-15/D"
-17 m"
-18 m"
-18/A"
-19/B"
-1920"
-1924"
-1937"
+15/C"
+17/B"
+1877"
+1894"
+1899"
+1936"
 1938"
+1940"
 1941"
 1944"
 1947"
+1948"
 1950"
 1951"
 1952"
-1954"
 1955"
 1956"
 1957"
@@ -273,18 +274,19 @@ LEAF_CYCLE"
 1962"
 1963"
 1964"
-1965"
 1966"
-1967"
 1968"
+1969"
 1970"
+1971"
+1972"
 1973"
 1974"
 1975"
 1977"
-1978"
 1979"
 1980"
+1981"
 1982"
 1983"
 1984"
@@ -302,22 +304,22 @@ LEAF_CYCLE"
 1996"
 1997"
 1999"
-20 m"
-20/B"
-20/G"
+20/A"
+20/D"
+20/E"
 2000"
 2001"
 2002"
-2003"
 2004"
 2005"
 2006"
+2007"
 2008"
+2009"
 2010"
 2011"
 2012"
 2013"
-2014"
 2015"
 2016"
 2017"
@@ -330,93 +332,94 @@ LEAF_CYCLE"
 2024"
 2025"
 2026"
-2377"
-2381"
-2385"
-2388"
-2391"
-2393"
-2396"
-2399"
-24/B"
-2402"
-2478"
-2480"
-2485"
-2486"
-2495"
-2497"
-2499"
-25/A"
-2505"
-2510"
-2511"
-2514"
-2517"
-2519"
-2520"
-2523"
-2524"
-2525"
-2532"
-2534"
-2540"
-2542"
-2545"
-2547"
-2549"
-2554"
-2555"
-2561"
-2565"
-2568"
-2569"
-2570"
-2572"
-2574"
-2578"
-2579"
-2590"
-2594"
-2598"
-2599"
-2601"
-2602"
-2607"
-2608"
-2614"
-2618"
-30/1"
-33/A"
-35/A"
-35/C"
-35/E"
-35/H"
-41/A"
-47/A"
-49/A"
-57/A"
-75/A"
-85/A"
+21/A"
+22/A"
+2376"
+2378"
+2380"
+2382"
+2387"
+2389"
+2392"
+2394"
+24/A"
+2400"
+2477"
+2481"
+2483"
+2492"
+2494"
+2496"
+2498"
+25/B"
+2504"
+2507"
+2508"
+2513"
+2515"
+2516"
+2518"
+2522"
+2526"
+2527"
+2528"
+2535"
+2536"
+2537"
+2543"
+2544"
+2546"
+2552"
+2557"
+2558"
+2559"
+2560"
+2563"
+2566"
+2571"
+2573"
+2576"
+2577"
+2580"
+2581"
+2588"
+2589"
+2595"
+2596"
+2600"
+2604"
+2606"
+2610"
+2612"
+2615"
+2617"
+33/B"
+35/D"
+38/A"
+41/B"
+45/A"
+47/B"
+57/B"
+60/A"
+75/B"
+78/A"
+86/A"
+99/A"
 node"
 0-3 m"
 0-5 m"
-101/B"
-107/A"
-109/A"
-117/A"
-128/A"
-14 cm"
+101/A"
+106/A"
+133/A"
+138/A"
 16 cm"
-17 cm"
 18 cm"
 19 cm"
 20 cm"
-21 cm"
-212/B"
-216/A"
-218/A"
+212/A"
+214/A"
 22 cm"
+224/A"
 23 cm"
 24 cm"
 25 cm"
@@ -424,25 +427,28 @@ LEAF_CYCLE"
 27 cm"
 28 cm"
 29 cm"
-297/A"
-297/D"
-297/G"
-297/H"
+293/A"
+297/C"
+297/F"
+297/I"
 30 cm"
-309/A"
+305/B"
 31 cm"
 32 cm"
-323/A"
 33 cm"
-331/A"
+331/B"
 34 cm"
 35 cm"
 36 cm"
+37 cm"
 38 cm"
 39 cm"
 4-6 m"
 40 cm"
+41 cm"
 42 cm"
+43 cm"
+44 cm"
 45 cm"
 46 cm"
 47 cm"
@@ -459,7 +465,6 @@ LEAF_CYCLE"
 58 cm"
 59 cm"
 60 cm"
-61 cm"
 62 cm"
 63 cm"
 64 cm"
@@ -501,12 +506,12 @@ LEAF_CYCLE"
 99 cm"
 >21 m"
 100 cm"
+101 cm"
 102 cm"
 103 cm"
 104 cm"
 105 cm"
 106 cm"
-107 cm"
 108 cm"
 109 cm"
 110 cm"
@@ -531,8 +536,8 @@ LEAF_CYCLE"
 129 cm"
 130 cm"
 131 cm"
+132 cm"
 133 cm"
-134 cm"
 135 cm"
 136 cm"
 137 cm"
@@ -541,7 +546,6 @@ LEAF_CYCLE"
 140 cm"
 141 cm"
 142 cm"
-143 cm"
 144 cm"
 145 cm"
 146 cm"
@@ -558,40 +562,37 @@ LEAF_CYCLE"
 158 cm"
 159 cm"
 160 cm"
-161 cm"
+162 cm"
 163 cm"
 164 cm"
+165 cm"
 166 cm"
 167 cm"
 168 cm"
 169 cm"
+170 cm"
 171 cm"
 172 cm"
-173 cm"
-175 cm"
+174 cm"
 176 cm"
 177 cm"
-179 cm"
 180 cm"
-185 cm"
+181 cm"
 186 cm"
 187 cm"
 188 cm"
+189 cm"
 190 cm"
 191 cm"
 192 cm"
 193 cm"
-194 cm"
 195 cm"
-196 cm"
 197 cm"
 198 cm"
 199 cm"
 201 cm"
-202 cm"
 203 cm"
 205 cm"
-206 cm"
 207 cm"
 208 cm"
 209 cm"
@@ -599,65 +600,68 @@ LEAF_CYCLE"
 211 cm"
 212 cm"
 214 cm"
-215 cm"
 216 cm"
-218 cm"
+217 cm"
+219 cm"
 220 cm"
-223 cm"
-224 cm"
 225 cm"
+226 cm"
+227 cm"
+228 cm"
 230 cm"
 231 cm"
 232 cm"
-236 cm"
-237 cm"
-2379/A"
-239 cm"
-243 cm"
+234 cm"
+2386/B"
+240 cm"
 244 cm"
-245 cm"
 246 cm"
+249 cm"
 250 cm"
-2503/A"
-254 cm"
-255 cm"
-256 cm"
-260 cm"
+2502/A"
+251 cm"
+258 cm"
 265 cm"
 268 cm"
-272 cm"
-274 cm"
+271 cm"
+279 cm"
 280 cm"
-282 cm"
 290 cm"
 294 cm"
 295 cm"
-298 cm"
-300 cm"
+299 cm"
 301 cm"
+303 cm"
+305 cm"
 307 cm"
-322 cm"
-326 cm"
+314 cm"
+318 cm"
 329 cm"
-338 cm"
-346 cm"
+333 cm"
+350 cm"
+351 cm"
+352 cm"
+358 cm"
+359 cm"
 360 cm"
-366 cm"
-392 cm"
-395 cm"
-399 cm"
-413 cm"
+388 cm"
+400 cm"
+402 cm"
+405 cm"
+407 cm"
+408 cm"
+419 cm"
+420 cm"
+431 cm"
 432 cm"
-433 cm"
-437 cm"
-438 cm"
+441 cm"
+449 cm"
+471 cm"
 485 cm"
-515 cm"
-527 cm"
-561 cm"
-588 cm"
+510 cm"
+520 cm"
 6-10 m"
-900 cm"	
+801 cm"	
 10-12 m"	
 11-15 m"	
 13-15 m"	
@@ -666,797 +670,802 @@ LEAF_CYCLE"
 19-21 m"	
 21-25 m"	
 26-30 m"	
+31-35 m"	
 Populus"
 
 osm_tree"
 	411082671"
 	411083318"
+	411083319"
 	Bellgasse"
 	Muthgasse"
 	deciduous"
 
-2044754073"
+2044740445"
 
-2044756827"
+2044753725"
 
-2044760068"
+2044753811"
 
-2044760850"
+2044759710"
 
-2044763353"
+2044764201"
 
-2044763373"
+2044764569"
 
-2044764083"
+2044764578"
 
-2044764313"
+2044766809"
 
-2044764324"
+2044767209"
 
-2044764547"
+2044767764"
 
-2044767772"
+2044767781"
 
-2044767787"
+2044768079"
 
-2044768261"
+2044768289"
 
-2044768463"
+2044768304"
 
-2044771043"
+2044768383"
 
-2044771807"
+2044770895"
 
-2044773287"
+2044770957"
 
-2255448566"
+2255448554"
 
-2255448606"
+2255448619"
 
-2255448613"
+2255448624"
 
-2255448630"
+2255448637"
 
-2255448652"
+4128168469"
 
-4128167958"
+4128168472"
 
-4128168467"
+6539708597"
 
-5101696827"
+8997490481"
 
-8678633143"
+8997490483"
 
-8997490484"
+8997490485"
 
-8997490486"
+8997490487"
 
-8997490488"
+8997490491"
 
-8997490489"
+8997490495"
 
-8997490492"
+wien:16813"
 
-8997490494"
+wien:16814"
 
-wien:19008"
+wien:19004"
 
-wien:19015"
+wien:19007"
 
-wien:19019"
+wien:19010"
 
-wien:19021"
+wien:19018"
 
-wien:19026"
+wien:19020"
 
-wien:19027"
+wien:19022"
 
-wien:19030"
+wien:19024"
 
-wien:19035"
+wien:19025"
 
-wien:19037"
+wien:19028"
 
-wien:19040"
+wien:19033"
 
-wien:19045"
+wien:19036"
 
-wien:19049"
+wien:19043"
 
-wien:19052"
+wien:19046"
 
-wien:19055"
+wien:19048"
 
-wien:19056"
+wien:19050"
 
-wien:19058"
+wien:19053"
 
-wien:19065"
+wien:19054"
 
-wien:19070"
+wien:19060"
 
-wien:19073"
+wien:19068"
 
-wien:19075"
+wien:19069"
 
-wien:19079"
+wien:19072"
 
-wien:19080"
+wien:51641"
 
-wien:51644"
+wien:51646"
 
-wien:51645"
+wien:51649"
 
-wien:51650"
+wien:51651"
 
-wien:51655"
+wien:51653"
 
-wien:51657"
+wien:51656"
 
-wien:51660"
+wien:51659"
 
-wien:51663"
+wien:51667"
 
-wien:51671"
+wien:51670"
 
-wien:51673"
+wien:51674"
 
-wien:51675"
+wien:51676"
 
-wien:51677"
+wien:51678"
 
-wien:51680"
+wien:51679"
 
-wien:51684"
+wien:51681"
 
-wien:51686"
+wien:51682"
 
-wien:51846"
+wien:51683"
 
-wien:51850"
+wien:51847"
 
-wien:51852"
+wien:51848"
 
-wien:51854"
+wien:51851"
 
-wien:51857"
+wien:51856"
 
-wien:51861"
+wien:51858"
 
-wien:51863"
+wien:51862"
 
-wien:51917"
+wien:51864"
 
-wien:51923"
+wien:51924"
 
-wien:51926"
+wien:51925"
 
-wien:51929"
+wien:51932"
 
-wien:51930"
+wien:51936"
 
-wien:51933"
+wien:51938"
 
-wien:51935"
+wien:51939"
 
-wien:55927"
+wien:55981"
 
-wien:55977"
+wien:56004"
 
-wien:55983"
+wien:56006"
 
-wien:56002"
+wien:56016"
 
-wien:56032"
+wien:56199"
 
-wien:56203"
+wien:56201"
 
-wien:56205"
+wien:56219"
 
-wien:56211"
+wien:56231"
 
-wien:56217"
+wien:56257"
 
-wien:56237"
+wien:56265"
 
-wien:56255"
+wien:56279"
 
-wien:56263"
+wien:56285"
 
-wien:56273"
+wien:56297"
 
-wien:56283"
+wien:56299"
 
-wien:56289"
+wien:56305"
 
-wien:56291"
+wien:56311"
 
-wien:56301"
+wien:56321"
 
-wien:56303"
+wien:56325"
 
-wien:56317"
+wien:56331"
 
-wien:56323"
+wien:56342"
 
-wien:56349"
+wien:56345"
 
-wien:56365"
+wien:56353"
 
-wien:56369"
+wien:56367"
 
-wien:56373"
+wien:56371"
 
-wien:56388"
+wien:56378"
 
-wien:56398"
+wien:56380"
 
-wien:56402"
+wien:56382"
 
-wien:56434"
+wien:56384"
 
-wien:56444"
+wien:56400"
 
-wien:58244"
+wien:56410"
 
-wien:58250"
+wien:56418"
 
-wien:58256"
+wien:56428"
 
-wien:58279"
+wien:56432"
+
+wien:56446"
+
+wien:58242"
+
+wien:58246"
+
+wien:58258"
+
+wien:58260"
+
+wien:58277"
+
+wien:58283"
 10148272794"
-10148272796"
-12113106515"
-12152093574"
-12188645998"
-12188657716"
-12188659015"
-12188661053"
-12188667460"
-12188670426"
-12188670647"
-12211603990"
-12211618229"
-12211630365"
-12211630366"
-12211633831"
-12211635171"
-12211640020"
-12211640770"
-12211648605"
-12211648866"
-13929855793"
-13929855795"
-13929855798"
-13929855800"
-13929855805"
-13929855807"
-13929855809"
-13929855812"
-13929855814"
+10148272795"
+12113106514"
+12113106516"
+12152086262"
+12188656505"
+12188657715"
+12188661052"
+12188663611"
+12188667461"
+12188669611"
+12188670427"
+12211601497"
+12211629468"
+12211633830"
+12211636316"
+12211642578"
+12211645418"
+12211648606"
+13929855791"
+13929855794"
+13929855796"
+13929855799"
+13929855801"
+13929855806"
+13929855808"
+13929855810"
+13929855813"
+13929855815"
+Schillgasse"
 broadleaved"
-wien:126999"
-wien:127029"
-wien:127030"
-wien:128706"
-wien:128710"
-wien:128714"
-wien:128717"
-wien:128722"
-wien:128725"
-wien:128728"
-wien:128731"
-wien:128809"
-wien:128814"
-wien:128815"
-wien:128824"
-wien:128826"
-wien:128828"
-wien:128835"
-wien:128840"
-wien:128841"
-wien:128844"
-wien:128847"
-wien:128849"
-wien:128850"
-wien:128853"
-wien:128854"
-wien:128855"
-wien:128862"
-wien:128864"
-wien:128870"
-wien:128879"
-wien:128884"
-wien:128885"
-wien:128891"
-wien:128895"
-wien:128898"
-wien:128900"
-wien:128902"
-wien:128904"
-wien:128908"
-wien:128909"
-wien:128920"
-wien:128924"
-wien:128928"
-wien:128929"
-wien:128931"
-wien:128932"
-wien:128937"
-wien:128938"
-wien:128944"
-wien:128948"
-wien:140108"
-wien:140117"
-wien:140167"
-wien:140173"
-wien:140174"
-wien:140175"
-wien:140177"
-wien:140181"
-wien:140183"
-wien:140195"
-wien:140197"
-wien:140746"
-wien:140748"
-wien:140750"
-wien:156097"
-wien:159891"
-wien:167292"
-wien:167294"
-wien:167295"
-wien:167299"
-wien:167301"
-wien:167382"
-wien:167453"
-wien:167454"
-wien:167455"
-wien:167457"
-wien:167465"
-wien:167467"
-wien:167468"
-wien:167469"
-wien:167472"
-wien:167481"
-wien:167488"
-wien:167490"
-wien:167505"
-wien:167507"
-wien:167513"
-wien:167514"
-wien:167515"
-wien:167518"
-wien:167525"
-wien:167527"
-wien:167529"
-wien:167530"
-wien:168233"
-wien:170060"
-wien:170062"
-wien:170064"
-wien:170725"
-wien:170727"
-wien:170733"
-wien:170737"
-wien:170740"
-wien:170742"
-wien:170746"
-wien:170749"
-wien:171884"
-wien:174122"
-wien:174327"
-wien:174330"
-wien:174332"
-wien:174334"
-wien:174335"
-wien:176927"
-wien:176928"
-wien:176929"
-wien:177032"
-wien:177035"
-wien:177036"
-wien:177042"
-wien:178160"
-wien:178162"
-wien:178163"
-wien:178165"
-wien:178171"
-wien:178175"
-wien:178176"
-wien:178180"
-wien:178181"
-wien:178183"
-wien:178188"
-wien:178191"
-wien:178193"
-wien:180290"
-wien:181069"
-wien:187355"
-wien:187384"
-wien:187390"
-wien:187397"
-wien:187431"
-wien:191723"
-wien:191724"
-wien:191754"
-wien:196567"
-wien:199694"
-wien:199699"
-wien:212154"
-wien:212530"
-wien:212531"
-wien:212534"
-wien:212538"
-wien:212710"
-wien:212712"
-wien:212715"
-wien:212735"
-wien:212736"
-wien:212738"
-wien:212741"
-wien:220428"
-wien:220430"
-wien:220435"
-wien:226623"
-wien:226625"
-wien:226626"
-wien:226627"
-wien:226632"
-wien:226634"
-wien:226636"
-wien:226637"
-wien:226638"
-wien:226644"
-wien:227091"
-wien:227092"
-wien:227094"
-wien:227098"
-wien:236494"
-wien:236496"
-wien:240545"
-wien:244689"
-wien:244713"
-wien:244715"
-wien:244718"
-wien:244720"
-wien:244732"
-wien:244734"
-wien:253418"
-wien:260841"
-wien:260855"
-wien:274631"
-wien:276638"
-wien:287000"
-wien:290125"
-wien:290129"
-wien:290131"
-wien:290133"
-wien:290135"
-wien:290141"
-wien:290148"
-wien:290150"
-wien:290152"
-wien:290154"
-wien:290157"
-wien:290159"
-wien:290162"
-wien:290163"
-wien:290165"
-wien:290170"
-wien:290174"
-wien:290177"
-wien:290179"
-wien:290181"
-wien:290184"
-wien:290187"
-wien:290189"
-wien:290192"
-wien:290404"
-wien:290406"
-wien:293235"
-wien:293237"
-wien:293501"
-wien:298461"
-wien:298464"
-wien:298466"
-wien:298468"
-wien:298470"
-wien:298481"
-wien:298484"
-wien:298493"
-wien:298494"
-wien:298501"
-wien:298503"
-wien:298506"
-wien:298512"
-wien:298515"
-wien:298516"
-wien:298520"
-wien:298522"
-wien:298524"
-wien:298527"
-wien:298529"
-wien:298533"
-wien:298535"
-wien:298539"
-wien:298545"
-wien:298551"
-wien:298556"
-wien:298560"
-wien:298562"
-wien:298566"
-wien:298567"
-wien:298572"
-wien:298575"
-wien:298576"
-wien:298579"
-wien:298580"
-wien:298584"
-wien:298591"
-wien:298592"
-wien:298596"
-wien:298600"
-wien:298602"
-wien:298604"
-wien:298607"
-wien:298610"
-wien:298611"
-wien:298613"
-wien:298615"
-wien:298617"
-wien:298618"
-wien:298621"
-wien:298624"
-wien:298625"
-wien:298628"
-wien:298632"
-wien:298636"
-wien:298637"
-wien:298641"
-wien:298643"
-wien:298645"
-wien:298647"
-wien:298651"
-wien:298653"
-wien:298658"
-wien:298664"
-wien:298667"
-wien:298670"
-wien:298672"
-wien:298679"
-wien:298680"
-wien:298682"
-wien:298691"
-wien:298692"
-wien:298695"
-wien:298696"
-wien:298700"
-wien:298707"
-wien:298710"
-wien:298714"
-wien:298715"
-wien:298716"
-wien:298720"
-wien:298722"
-wien:298724"
-wien:298728"
-wien:298729"
-wien:298733"
-wien:298738"
-wien:298740"
-wien:298742"
-wien:298747"
-wien:298748"
-wien:298750"
-wien:298752"
-wien:298753"
-wien:298757"
-wien:298759"
-wien:298760"
-wien:298762"
-wien:298765"
-wien:298766"
-wien:298767"
-wien:298775"
-wien:298776"
-wien:298778"
-wien:298783"
-wien:298785"
-wien:298786"
-wien:298796"
-wien:298802"
-wien:298805"
-wien:298808"
-wien:298810"
-wien:298811"
-wien:300121"
-wien:300124"
-wien:300427"
-wien:300464"
-wien:302410"
-wien:302414"
-wien:302416"
-wien:302417"
-wien:302420"
-wien:302424"
-wien:302425"
-wien:302426"
-wien:302429"
-wien:302435"
-wien:302938"
-wien:306397"
-wien:310598"
-wien:310600"
-wien:311031"
-wien:312211"
-wien:312212"
-wien:312215"
-wien:312217"
-wien:312218"
-wien:312221"
-wien:312224"
-wien:312226"
-wien:312228"
-wien:312230"
-wien:312233"
-wien:312237"
-wien:312238"
-wien:312240"
-wien:312247"
-wien:312249"
-wien:312251"
-wien:312252"
-wien:312263"
-wien:312265"
-wien:312268"
-wien:312273"
-wien:312276"
-wien:312279"
-wien:312282"
-wien:312822"
-wien:313915"
-wien:313916"
-wien:314425"
-wien:315826"
-wien:315827"
-wien:315829"
-wien:317268"
-wien:323707"
-wien:323778"
-wien:325225"
-wien:325230"
-wien:325231"
-wien:325232"
-wien:325236"
-wien:325240"
-wien:325243"
-wien:325246"
-wien:325254"
-wien:325263"
-wien:325265"
-wien:329918"
-wien:330091"
-wien:330092"
-wien:330429"
-wien:331531"
-wien:333709"
-wien:334789"
-wien:334790"
-wien:335016"
-wien:335369"
-wien:335373"
-wien:336221"
-wien:339350"
-wien:340054"
-wien:340058"
-wien:340059"
-wien:340063"
-wien:340065"
-wien:340068"
-wien:340071"
-wien:340073"
-wien:340076"
-wien:340079"
-wien:340081"
-wien:340084"
-wien:340085"
-wien:340087"
-wien:340090"
-wien:340092"
-wien:340094"
-wien:342102"
-wien:342124"
-wien:346401"
-wien:346733"
-wien:350219"
-wien:350538"
-wien:350544"
-wien:350596"
-wien:352401"
-wien:353563"
-wien:353565"
-wien:359953"
-wien:360343"
-wien:360600"
-wien:362449"
-wien:362451"
-wien:362460"
-wien:362462"
-wien:362464"
-wien:362706"
-wien:364918"
-wien:365708"
-wien:367819"
-wien:369518"
-wien:369520"
-wien:369521"
-wien:369533"
-wien:369535"
-wien:369539"
-wien:371250"
-wien:371302"
-wien:371508"
-wien:371510"
-wien:375014"
-wien:375187"
-wien:376012"
-wien:376262"
-wien:378255"
-wien:378260"
-wien:378262"
-wien:378265"
-wien:378267"
-wien:378272"
-wien:378273"
-wien:379225"
-wien:379772"
-wien:379819"
-wien:379952"
-wien:380041"
-wien:380150"
-wien:380650"
-wien:381466"
-wien:383700"
-wien:383704"
-wien:385418"
-wien:387240"
-wien:389784"
-wien:390963"
-wien:391049"
-wien:391358"
-wien:391360"
-wien:391601"
-wien:391957"
-wien:392147"
-wien:394253"
-wien:397581"
-wien:399775"
-wien:400587"
-wien:402532"
-wien:404736"
-wien:405385"
-wien:405386"
-wien:405874"
-wien:406361"
-wien:406363"
-wien:407345"
-wien:407609"
-wien:407612"
-wien:407815"
-wien:409356"
-wien:409357"
-wien:411226"
-wien:411228"
-wien:411229"
-wien:411230"
-wien:411232"
-wien:413180"
-wien:413449"
-wien:414370"
-wien:415334"
-wien:416517"
-wien:416520"
-wien:416960"
+wien:128705"
+wien:128707"
+wien:128709"
+wien:128711"
+wien:128716"
+wien:128718"
+wien:128721"
+wien:128723"
+wien:128729"
+wien:128806"
+wien:128810"
+wien:128812"
+wien:128821"
+wien:128823"
+wien:128825"
+wien:128827"
+wien:128834"
+wien:128837"
+wien:128838"
+wien:128843"
+wien:128845"
+wien:128846"
+wien:128848"
+wien:128852"
+wien:128856"
+wien:128857"
+wien:128858"
+wien:128865"
+wien:128866"
+wien:128867"
+wien:128873"
+wien:128882"
+wien:128887"
+wien:128888"
+wien:128889"
+wien:128890"
+wien:128893"
+wien:128903"
+wien:128906"
+wien:128907"
+wien:128910"
+wien:128918"
+wien:128919"
+wien:128925"
+wien:128926"
+wien:128930"
+wien:128934"
+wien:128936"
+wien:128940"
+wien:128942"
+wien:128945"
+wien:128947"
+wien:128953"
+wien:140114"
+wien:140168"
+wien:140171"
+wien:140172"
+wien:140178"
+wien:140182"
+wien:140189"
+wien:140192"
+wien:140196"
+wien:140752"
+wien:140756"
+wien:140757"
+wien:143798"
+wien:144112"
+wien:149104"
+wien:150038"
+wien:155769"
+wien:155875"
+wien:159892"
+wien:162364"
+wien:167293"
+wien:167297"
+wien:167300"
+wien:167411"
+wien:167412"
+wien:167452"
+wien:167456"
+wien:167461"
+wien:167462"
+wien:167470"
+wien:167471"
+wien:167473"
+wien:167476"
+wien:167480"
+wien:167482"
+wien:167483"
+wien:167486"
+wien:167489"
+wien:167491"
+wien:167504"
+wien:167508"
+wien:167512"
+wien:167516"
+wien:167517"
+wien:167523"
+wien:167524"
+wien:167528"
+wien:167531"
+wien:170054"
+wien:170059"
+wien:170063"
+wien:170726"
+wien:170736"
+wien:170738"
+wien:170741"
+wien:170743"
+wien:170745"
+wien:170747"
+wien:170750"
+wien:174121"
+wien:174124"
+wien:174329"
+wien:174336"
+wien:174339"
+wien:176930"
+wien:177033"
+wien:177038"
+wien:177043"
+wien:178156"
+wien:178158"
+wien:178159"
+wien:178161"
+wien:178174"
+wien:178177"
+wien:178178"
+wien:178182"
+wien:178184"
+wien:178185"
+wien:178189"
+wien:178190"
+wien:178192"
+wien:181068"
+wien:181071"
+wien:181072"
+wien:187386"
+wien:187393"
+wien:187429"
+wien:187430"
+wien:187459"
+wien:188339"
+wien:191725"
+wien:198301"
+wien:198512"
+wien:198783"
+wien:199698"
+wien:212529"
+wien:212533"
+wien:212536"
+wien:212711"
+wien:212714"
+wien:212717"
+wien:212737"
+wien:212740"
+wien:220431"
+wien:226446"
+wien:226621"
+wien:226624"
+wien:226628"
+wien:226631"
+wien:226641"
+wien:227089"
+wien:227093"
+wien:244711"
+wien:244714"
+wien:244716"
+wien:244719"
+wien:244721"
+wien:244730"
+wien:244733"
+wien:251927"
+wien:260345"
+wien:271290"
+wien:276637"
+wien:289019"
+wien:289643"
+wien:290130"
+wien:290132"
+wien:290138"
+wien:290143"
+wien:290144"
+wien:290145"
+wien:290146"
+wien:290149"
+wien:290153"
+wien:290156"
+wien:290158"
+wien:290161"
+wien:290164"
+wien:290168"
+wien:290172"
+wien:290175"
+wien:290178"
+wien:290186"
+wien:290188"
+wien:290194"
+wien:290402"
+wien:290403"
+wien:293236"
+wien:298459"
+wien:298462"
+wien:298465"
+wien:298467"
+wien:298469"
+wien:298472"
+wien:298475"
+wien:298476"
+wien:298480"
+wien:298483"
+wien:298485"
+wien:298486"
+wien:298488"
+wien:298491"
+wien:298492"
+wien:298495"
+wien:298497"
+wien:298500"
+wien:298502"
+wien:298505"
+wien:298507"
+wien:298510"
+wien:298511"
+wien:298513"
+wien:298514"
+wien:298521"
+wien:298525"
+wien:298528"
+wien:298530"
+wien:298543"
+wien:298553"
+wien:298555"
+wien:298558"
+wien:298559"
+wien:298561"
+wien:298563"
+wien:298565"
+wien:298568"
+wien:298569"
+wien:298578"
+wien:298581"
+wien:298583"
+wien:298590"
+wien:298593"
+wien:298597"
+wien:298599"
+wien:298603"
+wien:298612"
+wien:298620"
+wien:298626"
+wien:298627"
+wien:298629"
+wien:298630"
+wien:298634"
+wien:298638"
+wien:298639"
+wien:298640"
+wien:298642"
+wien:298646"
+wien:298648"
+wien:298652"
+wien:298657"
+wien:298661"
+wien:298662"
+wien:298665"
+wien:298669"
+wien:298673"
+wien:298675"
+wien:298677"
+wien:298687"
+wien:298694"
+wien:298697"
+wien:298699"
+wien:298701"
+wien:298703"
+wien:298705"
+wien:298706"
+wien:298708"
+wien:298712"
+wien:298713"
+wien:298717"
+wien:298718"
+wien:298726"
+wien:298731"
+wien:298732"
+wien:298734"
+wien:298735"
+wien:298737"
+wien:298744"
+wien:298751"
+wien:298755"
+wien:298758"
+wien:298761"
+wien:298764"
+wien:298768"
+wien:298770"
+wien:298772"
+wien:298777"
+wien:298779"
+wien:298787"
+wien:298788"
+wien:298789"
+wien:298790"
+wien:298801"
+wien:298804"
+wien:298807"
+wien:298812"
+wien:298813"
+wien:300040"
+wien:300122"
+wien:300428"
+wien:300840"
+wien:302412"
+wien:302413"
+wien:302415"
+wien:302418"
+wien:302422"
+wien:302427"
+wien:302428"
+wien:302431"
+wien:302436"
+wien:305186"
+wien:306000"
+wien:306001"
+wien:306399"
+wien:310278"
+wien:310599"
+wien:310602"
+wien:310604"
+wien:312209"
+wien:312213"
+wien:312219"
+wien:312222"
+wien:312223"
+wien:312227"
+wien:312229"
+wien:312232"
+wien:312234"
+wien:312235"
+wien:312236"
+wien:312239"
+wien:312243"
+wien:312244"
+wien:312246"
+wien:312250"
+wien:312253"
+wien:312255"
+wien:312256"
+wien:312257"
+wien:312260"
+wien:312266"
+wien:312270"
+wien:312274"
+wien:312277"
+wien:312278"
+wien:312280"
+wien:312281"
+wien:312302"
+wien:313109"
+wien:313920"
+wien:315345"
+wien:317269"
+wien:317270"
+wien:317278"
+wien:317438"
+wien:317439"
+wien:317440"
+wien:317676"
+wien:321959"
+wien:324812"
+wien:324826"
+wien:325223"
+wien:325224"
+wien:325229"
+wien:325234"
+wien:325235"
+wien:325237"
+wien:325242"
+wien:325250"
+wien:325252"
+wien:325260"
+wien:325264"
+wien:328474"
+wien:330046"
+wien:330047"
+wien:330048"
+wien:330051"
+wien:330052"
+wien:330430"
+wien:334919"
+wien:335514"
+wien:336025"
+wien:339353"
+wien:340055"
+wien:340057"
+wien:340060"
+wien:340062"
+wien:340064"
+wien:340066"
+wien:340070"
+wien:340072"
+wien:340075"
+wien:340077"
+wien:340080"
+wien:340082"
+wien:340086"
+wien:340089"
+wien:340091"
+wien:340093"
+wien:340095"
+wien:340096"
+wien:340097"
+wien:341239"
+wien:341241"
+wien:341334"
+wien:342375"
+wien:346775"
+wien:350537"
+wien:350539"
+wien:350542"
+wien:352900"
+wien:352920"
+wien:353249"
+wien:353564"
+wien:353567"
+wien:353569"
+wien:353576"
+wien:353999"
+wien:354259"
+wien:362448"
+wien:362453"
+wien:362454"
+wien:362455"
+wien:362456"
+wien:362459"
+wien:362463"
+wien:362465"
+wien:363321"
+wien:363324"
+wien:364919"
+wien:365077"
+wien:368782"
+wien:369517"
+wien:369531"
+wien:369534"
+wien:369538"
+wien:369544"
+wien:371509"
+wien:375186"
+wien:376963"
+wien:378256"
+wien:378257"
+wien:378258"
+wien:378261"
+wien:378264"
+wien:378268"
+wien:378271"
+wien:380147"
+wien:380149"
+wien:380649"
+wien:381197"
+wien:382033"
+wien:383604"
+wien:383607"
+wien:383701"
+wien:384840"
+wien:387072"
+wien:389764"
+wien:389794"
+wien:391326"
+wien:391353"
+wien:391359"
+wien:391444"
+wien:391445"
+wien:391449"
+wien:391526"
+wien:392004"
+wien:392145"
+wien:397567"
+wien:399059"
+wien:400585"
+wien:400588"
+wien:400674"
+wien:401960"
+wien:402043"
+wien:402706"
+wien:405527"
+wien:405853"
+wien:406362"
+wien:406933"
+wien:407504"
+wien:407608"
+wien:407610"
+wien:408448"
+wien:411178"
+wien:411179"
+wien:411224"
+wien:411227"
+wien:411231"
+wien:411736"
+wien:412976"
+wien:413171"
+wien:413172"
+wien:413450"
+wien:414371"
+wien:415335"
+wien:416516"
+wien:416518"
+Acer (Ahorn)"
+Ulmus (Ulme)"
 Wiener Netze"
 needleleaved"
 osm_tree_row"
@@ -1465,74 +1474,73 @@ wien:58279"
 MA 56 - Schule"
 Sinawastingasse"
 nicht definiert"
-osm:n2044754073"
-osm:n2044756827"
-osm:n2044760068"
-osm:n2044760850"
-osm:n2044763353"
-osm:n2044763373"
-osm:n2044764083"
-osm:n2044764313"
-osm:n2044764324"
-osm:n2044764547"
-osm:n2044767772"
-osm:n2044767787"
-osm:n2044768261"
-osm:n2044768463"
-osm:n2044771043"
-osm:n2044771807"
-osm:n2044773287"
-osm:n2255448566"
-osm:n2255448606"
-osm:n2255448613"
-osm:n2255448630"
-osm:n2255448652"
-osm:n4128167958"
-osm:n4128168467"
-osm:n5101696827"
-osm:n8678633143"
-osm:n8997490484"
-osm:n8997490486"
-osm:n8997490488"
-osm:n8997490489"
-osm:n8997490492"
-osm:n8997490494"
+osm:n2044740445"
+osm:n2044753725"
+osm:n2044753811"
+osm:n2044759710"
+osm:n2044764201"
+osm:n2044764569"
+osm:n2044764578"
+osm:n2044766809"
+osm:n2044767209"
+osm:n2044767764"
+osm:n2044767781"
+osm:n2044768079"
+osm:n2044768289"
+osm:n2044768304"
+osm:n2044768383"
+osm:n2044770895"
+osm:n2044770957"
+osm:n2255448554"
+osm:n2255448619"
+osm:n2255448624"
+osm:n2255448637"
+osm:n4128168469"
+osm:n4128168472"
+osm:n6539708597"
+osm:n8997490481"
+osm:n8997490483"
+osm:n8997490485"
+osm:n8997490487"
+osm:n8997490491"
+osm:n8997490495"
 HauptstraÃŸe B14"
 Karl-Seitz-Platz"
+Prunus (Kirsche)"
 osm:n10148272794"
-osm:n10148272796"
-osm:n12113106515"
-osm:n12152093574"
-osm:n12188645998"
-osm:n12188657716"
-osm:n12188659015"
-osm:n12188661053"
-osm:n12188667460"
-osm:n12188670426"
-osm:n12188670647"
-osm:n12211603990"
-osm:n12211618229"
-osm:n12211630365"
-osm:n12211630366"
-osm:n12211633831"
-osm:n12211635171"
-osm:n12211640020"
-osm:n12211640770"
-osm:n12211648605"
-osm:n12211648866"
-osm:n13929855793"
-osm:n13929855795"
-osm:n13929855798"
-osm:n13929855800"
-osm:n13929855805"
-osm:n13929855807"
-osm:n13929855809"
-osm:n13929855812"
-osm:n13929855814"
-osm:w411082671:0"
-osm:w411082671:2"
-osm:w411083318:0"
-osm:w411083318:4"
+osm:n10148272795"
+osm:n12113106514"
+osm:n12113106516"
+osm:n12152086262"
+osm:n12188656505"
+osm:n12188657715"
+osm:n12188661052"
+osm:n12188663611"
+osm:n12188667461"
+osm:n12188669611"
+osm:n12188670427"
+osm:n12211601497"
+osm:n12211629468"
+osm:n12211633830"
+osm:n12211636316"
+osm:n12211642578"
+osm:n12211645418"
+osm:n12211648606"
+osm:n13929855791"
+osm:n13929855794"
+osm:n13929855796"
+osm:n13929855799"
+osm:n13929855801"
+osm:n13929855806"
+osm:n13929855808"
+osm:n13929855810"
+osm:n13929855813"
+osm:n13929855815"
+osm:w411082671:1"
+osm:w411082671:3"
+osm:w411083318:1"
+osm:w411083318:3"
+osm:w411083319:0"
 Jedleseer StraÃŸe"
 NuÃŸdorfer LÃ¤nde"
 Toni-Strobl-Platz"
@@ -1540,78 +1548,76 @@ wien:58279"
 Josef-Ruston-Gasse"
 Knoten NordbrÃ¼cke"
 MA 42 - Parkanlage"
-MA 45 - Donauinsel"
-Ulmus spec. (Ulme)"
+MA 45 - Donauinsel"
 20., NuÃŸdorf, MA31"
 Anton-Anderer-Platz"
-Salix spec. (Weide)"
 Tilia spec. (Linde)"
 Betula spec. (Birke)"
 Carpinus (Hainbuche)"
 MA 28 - LagerplÃ¤tze"
 MA 31 - Wiener Wasser"
-Populus spec. (Pappel)"
+Christian-Bucher-Gasse"
+Prunus spec. (Kirsche)"
 Ulmus minor (Feldulme)"
 21., Amperegasse 8, KTH"
 21., Bunsengasse 8, KTH"
 21., Dunantgasse 2, SCH"
 Jungbaum wird gepflanzt"
 MA 10 - Kindertagesheim"
-Malus spec. (Apfelbaum)"
-Ulmus glabra (Bergulme)"
+Malus spec. (Apfelbaum)"
 21., Dunantgasse 13, KTH"
 21., Schillgasse 31, SCH"
+MA 45 - Wiener GewÃ¤sser"
 Salix alba (Silberweide)"
 21., Donauinsel Nord, MA31"
 Acer campestre (Feldahorn)"
 Acer negundo (Eschenahorn)"
 Carpinus spec. (Hainbuche)"
+Celtis spec. (ZÃ¼rgelbaum)"
 Prunus armeniaca (Marille)"
 Prunus domestica (Pflaume)"
-Quercus cerris (Zerreiche)"
 Quercus robur (Stieleiche)"
 21., Franz-Polly-Park, MA42"
 Betula pendula (WeiÃŸbirke)"
 Corylus colurna (Baumhasel)"
-Hibiscus syriacus (Eibisch)"
 Juglans regia (Walnussbaum)"
+Picea pungens (Stechfichte)"
 Populus alba (Silberpappel)"
 Prunus avium (Vogelkirsche)"
-Pyrus pyraster (Wild-Birne)"
 Tilia cordata (Winterlinde)"
 21., Deublergasse 19-21, SCH"
 Carpinus betulus (Hainbuche)"
 Fraxinus ornus (Blumenesche)"
 MA 28 - StraÃŸe, GrÃ¼nanlage"
-Picea abies (Gemeine Fichte)"
-Sorbus aucuparia (Eberesche)"
+Picea abies (Gemeine Fichte)"
+21., Sinawastingasse 2B, MA45"
 Acer platanoides (Spitzahorn)"
 Malus tschonoskii (Zierapfel)"
-Populus nigra (Schwarzpappel)"
-Prunus padus (Traubenkirsche)" 
-21.,22., Alte Donau, DHK, MA45" 
+Populus nigra (Schwarzpappel)" 
 Acer saccharinum (Silberahorn)" 
-Crataegus monogyna (WeiÃŸdorn)" 
 Populus simonii (Birkenpappel)" 
 Populus tremula (Zitterpappel)" 
-Prunus mahaleb (Steinweichsel)" 
-Taxus baccata (Heimische Eibe)"!
+Prunus mahaleb (Steinweichsel)"!
 21., Floridsdorfer Aupark, MA42"!
-Abies concolor (Colorado-Tanne)"!
+Abies pinsapo (Spanische Tanne)"!
 Acer pseudoplatanus (Bergahorn)"!
 Aesculus flava (Gelbe Kastanie)"!
 Cercis siliquastrum (Judasbaum)"!
-Crataegus laevigata (WeiÃŸdorn)"!
-Juglans nigra (Schwarznussbaum)"!
-Prunus cerasifera (Blutpflaume)""
+Prunus cerasifera (Blutpflaume)"!
+Ulmus 'Fiorente' (Resista-Ulme)""
+ Fraxinus americana (WeiÃŸ-Esche)""
  Ginkgo biloba (FÃ¤cherblattbaum)""
- Gymnocladus dioicus (Geweihbaum)""
  Picea omorika (Serbische Fichte)""
  Populus x canescens (Graupappel)""
  Tilia platyphyllos (Sommerlinde)"#
+!Acer opalus (Italienischer Ahorn)"#
 !Ailanthus altissima (GÃ¶tterbaum)"#
+!Crataegus x lavallei (Hahnendorn)"#
+!Elaeagnus angustifolia (Ã–lweide)"#
 !Fraxinus pennsylvanica (Rotesche)"#
+!Morus alba (WeiÃŸer Maulbeerbaum)"#
 !Nyssa sylvatica (Wald-Tupelobaum)"#
+!Pinus sylvestris (Gemeine Kiefer)"#
 !Prunus cerasifera (Kirschpflaume)"$
 "21., Parkanlage Lorettowiese, MA42"$
 "Fraxinus excelsior (Gemeine Esche)"$
@@ -1628,29 +1634,33 @@ $20., Handelskai 2-4 Lagerplatz, MA28"&
 $21., Parkanlage Schwaigergasse, MA42"&
 $Acer campestre 'Elsrijk' (Feldahorn)"&
 $Catalpa bignonioides (Trompetenbaum)"&
-$Morus nigra (Schwarzer Maulbeerbaum)"'
+$Liriodendron tulipifera (Tulpenbaum)"&
+$Quercus frainetto (Ungarische Eiche)"&
+$Sorbus aria (GewÃ¶hnliche Mehlbeere)"'
 %19., Grinzinger StraÃŸe 153-155, MA28"'
 %21., Grete-und-Otto-Ascher-Park, MA42"'
-%Aesculus hippocastanum (Rosskastanie)"(
+%Aesculus hippocastanum (Rosskastanie)"'
+%Paulownia tomentosa (Blauglockenbaum)"(
 &21., Jedleseer StraÃŸe 45, WienerNetze"(
 &21., Parkanlage Karl-Seitz-Platz, MA42"(
+&Chamaecyparis pisifera (Fadenzypresse)"(
 &Tilia x vulgaris (HollÃ¤ndische Linde)"(
 &Ulmus 'Columella' (HollÃ¤ndische Ulme)")
 'Acer campestre 'Korinthosz' (Feldahorn)")
 'Prunus cerasifera 'Nigra' (Blutpflaume)")
-'Tilia cordata 'Greenspire' (Stadtlinde)")
 'Tilia tomentosa 'Brabant' (Silberlinde)"*
+(Ginkgo biloba 'Tremonia' (SÃ¤ulenginkgo)"*
 (Gleditsia triacanthos (LederhÃ¼lsenbaum)"*
 (MA 45 - Donauhochwasserschutz-Konkurrenz"*
 (Populus x canadensis (Kanadische Pappel)"+
 )Aesculus x carnea (RotblÃ¼hende Kastanie)"+
 )Celtis australis (SÃ¼dlicher ZÃ¼rgelbaum)"+
 )Populus nigra 'Italica' (Pyramidenpappel)"+
+)Pyrus calleryana 'Aristocrat' (Zierbirne)"+
 )Quercus robur 'Fastigiata' (SÃ¤uleneiche)",
-*Acer monspessulanum (FranzÃ¶sischer Ahorn)",
-*Fraxinus excelsior 'Atlas' (Gemeine Esche)",
 *Fraxinus ornus 'Meczek' (Kugelblumenesche)",
 *Fraxinus pennsylvanica 'Summit' (Rotesche)",
+*Morus alba 'Fastigiata' (SÃ¤ulenmaulbeere)",
 *Pinus nigra (Schwarzkiefer, SchwarzfÃ¶hre)",
 *Pyrus calleryana 'Chanticleer' (Zierbirne)"-
 +Acer platanoides 'Columnare' (SÃ¤ulenahorn)"-
@@ -1658,1353 +1668,1362 @@ $Morus nigra (Schwarzer Maulbeerbaum)"'
 +Fraxinus excelsior 'Altena' (Gemeine Esche)"-
 +Ginkgo biloba 'Lakeview' (FÃ¤cherblattbaum)".
 ,Celtis occidentalis (Westlicher ZÃ¼rgelbaum)".
-,Prunus serrulata (Japanische BlÃ¼tenkirsche)"0
-.Fraxinus angustifolia (SchmalblÃ¤ttrige Esche)"0
-.Ginkgo biloba 'Autumn Gold' (FÃ¤cherblattbaum)"1
-/Aesculus x carnea 'Briotii' (Scharlachkastanie)"1
-/Platanus x acerifolia (AhornblÃ¤ttrige Platane)"2
-0Quercus robur 'Fastigiata Koster' (SÃ¤uleneiche)"3
-1Acer campestre 'Green Column' (SÃ¤ulen-Feldahorn)"3
-1Acer negundo 'Flamingo' (WeiÃŸbunter Eschenahorn)"4
-2Pinus nigra nigra (Ã–sterreichische Schwarzkiefer)"5
-3Ginkgo biloba 'Princeton Sentry' (FÃ¤cherblattbaum)"6
+,Prunus serrulata (Japanische BlÃ¼tenkirsche)"/
+-Fraxinus ornus 'Obelisk' (SÃ¤ulenblumenesche)"/
+-Prunus serrulata 'Amanogawa' (SÃ¤ulenkirsche)"0
+.Acer platanoides 'Cleveland' (Kegelspitzahorn)"1
+/Platanus x acerifolia (AhornblÃ¤ttrige Platane)"4
+2Carpinus betulus 'Columnaris' (Pyramidenhainbuche)"6
 4DI, NordbrÃ¼cke - Floridsdorfer BrÃ¼cke (FM4 BÃ¼hne)"6
 4Gleditsia triacanthos 'Skyline' (SÃ¤ulengleditschie)"6
 4Platanus x acerifolia 'Alphens Globe' (Kugelplatane)"6
 4Tilia cordata 'Rancho' (KleinblÃ¤ttrige Winterlinde)"7
-5Prunus serrulata 'Kanzan' (Japanische BlÃ¼tenkirsche)":
+5Prunus serrulata 'Kanzan' (Japanische BlÃ¼tenkirsche)"9
+7Fraxinus excelsior 'Diversifolia' (EinblÃ¤ttrige Esche)":
 8Fraxinus angustifolia 'Raywood' (SchmalblÃ¤ttrige Esche)":
+8Koelreuteria paniculata 'Fastigiata' (SÃ¤ulenblasenbaum)":
 8Platanus x acerifolia 'Tremonia' (Schmalkronige Platane)":
 8Prunus subhirtella 'Accolade' (Jap. BlÃ¼tenkirsche rosa)";
 9Acer pseudoplatanus 'Atropurpureum' (Purpurner Bergahorn)";
-9Sorbus aucuparia 'Sheerwater Seedling' (SÃ¤uleneberesche)"?
+9Sorbus aucuparia 'Sheerwater Seedling' (SÃ¤uleneberesche)"<
+:Acer x freemanii 'Autumn Blaze' (Rot-Ahorn 'Autumn Blaze')"?
 =Carpinus betulus 'Frans Fontaine' (Schlanke SÃ¤ulenhainbuche)"A
-?Aesculus hippocastanum 'Baumannii' (GefÃ¼lltblÃ¼hende Kastanie)"  " " " " " " " " " " " " " " " " " " " " " " " " " "  " !" "" #" $" &" '" (" *" -" ." /" 0" 1" 2" 3" 4" 5" 6" 7" 8" 9" :" ;" <" =" >" ?" @" A" B" C" D" E" F" G" H" I" J" K" L" M" N" O" P" Q" R" S" T" U" V" W" X" Y" Z" [" \" ]" ^" _" `" a" b" c" d" f" g" h" i" j" k" l" m" n" o" p" q" r" s" t" u" v" w" x" y" z" {" |" }" ~" " €" €" €" €" €" €²Ç‘" €¼É‘" €×É‘" €Ú" €íÊ‘" €ğ
-" €ş" " •" " " ²Ç‘" ÖÊ‘" Û" òÎ‘" øÈ‘" ‚" ‚ÇÓ‘" ‚èÊ‘" ‚ìÉ‘" ‚ï" ‚úÆ‘" ‚ş" ƒ" ƒ" ƒÍ‘" ƒ•" ƒ—Ç‘" ƒ›
-" ƒªÎ‘" ƒ°È‘" ƒµÌ‘" ƒ¸" ƒ¸É‘" ƒ¼É‘" ƒÁÉ‘" ƒÇ" ƒÑÈ‘" ƒÛ" ƒíË‘" ƒúË‘" „" „" „" „’É‘" „" „³" „¼É‘" „ÀÒ‘" „Ç" „ŞÎ‘" „ëÎ‘" „ï" „ğ
-" …" …ƒÇ‘" …›
-" …œ" …" …±Ô‘" …¶" …¸" …¼Ğ‘" …ÁÉ‘" …Û" …ÜÇ‘" …ìÉ‘" …ğ
-" …òÉ‘" …òÊ‘" …ş" †" †•" †í" †ï" †ôÈ‘" ‡" ‡•" ‡–Ç‘" ‡œ" ‡" ‡¼Ğ‘" ‡Ç" ‡ÉÏ‘" ‡ğ
-" ‡ò" ‡ùÆ‘" ˆ" ˆ" ˆŠÎ‘" ˆ•" ˆ–Î‘" ˆ" ˆ" ˆµÌ‘" ˆ¶" ˆ¸Ñ‘" ˆ¹Ñ‘" ˆ¼É‘" ˆÁÉ‘" ˆÛ" ˆç
-" ˆï" ˆúË‘" ‰" ‰" ‰ƒÉ‘" ‰™" ‰" ‰ªÎ‘" ‰µÌ‘" ‰¼" ‰ÕĞ‘" ‰ß" ‰ìÍ‘" ‰ï" Š" Š•" Š—Í‘" Šœ" Š" ŠºÑ‘" ŠÃ" ŠÇ" Š×É‘" ŠÚ" Šß" ‹" ‹" ‹“É‘" ‹" ‹«" ‹°" ‹·" ‹Û" ‹ç
-" Œ" Œ" Œ•" Œ" Œ©" Œº" Œç
-" Œï" ŒïÇ‘" ŒïÏ‘" Œğ
-" Œş" " ˆ" " " ¢" ªÎ‘" ¯" ±Ç‘" ·" ¼" Ç" Û" ï" ïÑ‘" ş" " †È‘" •" ˜" " º" ºÑ‘" ¼É‘" ¼Ğ‘" ¾Ë‘" Ç" åÈ‘" " " " ‹" " ÀÏ‘" ÁÉ‘" Ç" ÑÈ‘" ÕÍ‘" ÖÊ‘" åÈ‘" í" ğ
-" ñÊ‘" ùÆ‘" " " œ" ¼É‘" Ç" ÏÇ‘" Û" âÏ‘" úÆ‘" ‘" ‘" ‘•" ‘" ‘Á" ‘Ç" ‘í" ‘ğ
-" ‘ü" ’" ’" ’" ’É‘" ’¯Ç‘" ’±Ç‘" ’×É‘" ’âÏ‘" ’ç
-" ’ïÏ‘" ’õÑ‘" ’õÒ‘" “" “‡" “˜" “œ" “" “¬Ê‘" “·" “º" “»É‘" “á	" “î" “òÑ‘" “ó" ”" ”‡" ”‹" ”œ" ”®Ç‘" ”°È‘" ”»É‘" ”ÇË‘" ”×É‘" ”ëÆ‘" ”î" ”îÆ‘" •" •" •€Í‘" ••" •" •ºÑ‘" •Ç" •ÓĞ‘" •İË‘" •âÏ‘" •õÑ‘" •ö" •øË‘" –" –‹" –©Î‘" –®Ç‘" –ÏÇ‘" –Û" –ŞÓ‘" –éË‘" –î" —" —‡" —Ñ‘" —•" —" —" —±Ç‘" —¸Ñ‘" —¼É‘" —Ç" —×É‘" —à" —ùÆ‘" —ÿ" ˜" ˜" ˜" ˜" ˜œ" ˜" ˜Â" ˜ÕÉ‘" ˜İÈ‘" ˜ßÏ‘" ˜å" ˜ï" ˜ğÇ‘" ™" ™‡" ™‹" ™šÉ‘" ™·" š" š‡" šœ" š" š¤" šëÆ‘" šî" šòÑ‘" ›" ›" ›‹" ›" ›¼É‘" ›Ê" ›ÑÈ‘" œ" œ‚Ì‘" œœ" œ±Ç‘" œ×É‘" œíÆ‘" œï" " " …Ñ‘" ‡" ˆÓ‘" –É‘" œ
-" " ¸" ÀÔ‘" Ê" ÑÈ‘" ÔĞ‘" İÔ‘" êÎ‘" íÎ‘" øÈ‘" " " ˆÓ‘" –É‘" œ
-" ÖÊ‘" êÎ‘" ñ" Ÿ" Ÿ" Ÿ‘Í‘" Ÿ•É‘" Ÿœ
-" Ÿœ" Ÿ" Ÿ©Î‘" Ÿ¬Ê‘" Ÿ³" Ÿæ
-" ŸêÎ‘"  "  "  „É‘"  ‡"  ‹"  ©Î‘"  °È‘"  ¸Ñ‘"  ¹Ñ‘"  ÑÈ‘"  ÓĞ‘"  æ
-"  ï" ¡" ¡‹" ¡’" ¡–É‘" ¡œ
-" ¡œ" ¡" ¡ÓÏ‘" ¡ÖÈ‘" ¡×" ¡æ
-" ¡ëÆ‘" ¡ï" ¢" ¢" ¢‡" ¢" ¢" ¢¥" ¢©Î‘" ¢¸É‘" ¢¸Ñ‘" ¢¼Ğ‘" £" £" £‚Ì‘" £¬Ê‘" £±Ë‘" £Ç" £ÏÎ‘" £×É‘" £ï" £øË‘" ¤" ¤" ¤„È‘" ¤‡" ¤¸Ñ‘" ¤İË‘" ¤ï" ¤óÑ‘" ¥" ¥œ" ¥¬Ê‘" ¥Ç" ¥ëÆ‘" ¥îÆ‘" ¥ñÇ‘" ¦" ¦" ¦" ¦ƒÈ‘" ¦‡" ¦ŠÎ‘" ¦–É‘" ¦©Î‘" ¦¬Ê‘" ¦ÓÏ‘" ¦×É‘" ¦àÏ‘" ¦øÈ‘" ¦ùÆ‘" §" §" §œ" §¬Ê‘" §¸" §¼Î‘" §Ç" §İÔ‘" §öÈ‘" §øÈ‘" ¨" ¨" ¨" ¨¹" ¨¹Ñ‘" ¨Ñ" ¨ÕĞ‘" ¨îÆ‘" ¨øÈ‘" ©" ©‡" ©ŠÎ‘" ©œ
-" ©¢
-" ©µ" ©¼Ğ‘" ©î" ©ï" ©óÈ‘" ©ùÆ‘" ª" ª" ª‰Ñ‘" ª‘Í‘" ª”É‘" ª¼Í‘" ªĞ
-" ªĞÎ‘" ª×É‘" ªï" ªòÉ‘" ªòÌ‘" «" «" «€Ì‘" «—" «œ
-" «œ" «" «©Î‘" «±Ë‘" «ÖÏ‘" «ùÆ‘" ¬" ¬" ¬" ¬Ò‘" ¬œ
-" ¬" ¬©Î‘" ¬½Ë‘" ­" ­" ­" ­‡" ­Ò‘" ­“É‘" ­œ
-" ­¥Ë‘" ­³È‘" ­·" ­¸" ­ìÉ‘" ­öÈ‘" ®" ®‡" ®" ®©Î‘" ®­Ê‘" ®±Ç‘" ®ÕÉ‘" ®ìÉ‘" ®î" ®øÈ‘" ®øË‘" ¯" ¯" ¯ŠÎ‘" ¯µ" ¯ÍÈ‘" ¯ÎÎ‘" ¯î" ¯÷È‘" °" °" °" °‡" °Ò‘" °˜" °œ
-" °" °«" °¸Ñ‘" °äĞ‘" °ï" °ôÊ‘" °øÈ‘" ±" ±" ±" ±‰Ñ‘" ±œ" ±¸" ±ìÉ‘" ±î" ±ó" ²" ²Ò‘" ²’É‘" ²" ²£" ²½Î‘" ²Ô" ²÷È‘" ²ü" ³" ³" ³‰Í‘" ³Ò‘" ³£" ³¼Ğ‘" ³ÒÌ‘" ³î" ³ü" ´" ´¢È‘" ´Ö" ´ï" µ" µ" µ" µ£" µ©Î‘" µ¸" µ¸Ñ‘" µÄÎ‘" µà" ¶" ¶" ¶‘Í‘" ¶«Î‘" ¶¯Ğ‘" ¶Ö" ¶à" ¶ü" ·" ·‡" ·œ" ·" ·ºÓ‘" ¸ˆÎ‘" ¸Ò‘" ¸" ¸" ¸£Í‘" ¸©Î‘" ¸ÖÈ‘" ¸âÆ‘" ¸î" ¸÷È‘" ¸øÈ‘" ¹" ¹" ¹‡" ¹•È‘" ¹˜" ¹œ
-" ¹¨Ğ‘" ¹©Î‘" ¹¬É‘" ¹­Ç‘" ¹²È‘" ¹ÓĞ‘" ¹ÔĞ‘" ¹ğ" º" º" º" º" º¬É‘" º·Ñ‘" ºî" ºù" ºúÇ‘" ºü" »" »" »‡" »ŠÎ‘" »Ë‘" »”" »" »«È‘" »³È‘" »ÄÎ‘" »ÕÉ‘" ¼" ¼" ¼‡" ¼Î‘" ¼“" ¼”" ¼œ" ¼¯Ğ‘" ¼·Ñ‘" ¼¸Ñ‘" ¼ÄÎ‘" ¼î" ¼ğ" ½È‘" ½“" ½•" ½•É‘" ½«Î‘" ½³È‘" ½¹È‘" ½¼Ğ‘" ½ÍÌ‘" ¾" ¾" ¾€Ì‘" ¾‘" ¾µÌ‘" ¾ñ" ¿" ¿" ¿’É‘" ¿“Í‘" ¿·" ¿¼Ğ‘" ¿ÃÌ‘" ¿ÓÏ‘" ¿èĞ‘" ¿ê" ¿êÎ‘" À" À" À“É‘" À”" Àœ
-" Àœ" À£Í‘" À¹" À¼Ğ‘" Àñ" Á" Á" Á•É‘" Á°Ç‘" ÁÃ	" ÁÄÎ‘" ÁÚË‘" Áê" Â" Â" Â" Â€" Â“" Âœ
-" Âœ" Âµ" ÂŞÓ‘" Âá" ÂèĞ‘" Âê" Âí" Ã" Ã" Ã™È‘" Ã" Ã¬É‘" Ã²È‘" ÃÚË‘" ÃáÌ‘" Ãê" Ãî" Ä" Ä" Ä" Ä«Ë‘" Ä¸" ÄÎÎ‘" ÄöÈ‘" ÄùÆ‘" Å" Å" Å©Î‘" Å³È‘" Å·" ÅÏÎ‘" ÅßÔ‘" Æ" Æ" Æ" Æ“È‘" Æ”È‘" Æœ" Æ·" Æ¼Ğ‘" ÆÓĞ‘" Æí" ÆöÉ‘" Æú" Æû" Ç" Ç" Ç‡" ÇŠÎ‘" Ç‘Í‘" Ç“" Ç”" Çœ" Ç" Ç°Ç‘" Ç·" ÇÍÌ‘" ÇÕÉ‘" Çá" ÇùÆ‘" È" È" È²È‘" È¹Ñ‘" Èê" Èî" ÈïÉ‘" ÈñÑ‘" Èú" É" É" É" É‡" É“" É“È‘" É´Î‘" ÉÚË‘" ÉèĞ‘" Éî" Ê" Ê" Ê²" Ê´Î‘" Ê·Í‘" Êº" ÊË" ÊÖÉ‘" Êê" ÊìĞ‘" Êí" Ë" Ë" Ë”" Ë©Î‘" Ë¹" Ë¹" Ë¹Ñ‘" ËÎÎ‘" ËÔĞ‘" ËİÎ‘" ËğÇ‘" Ì" Ì" Ì‡" ÌÒ‘" Ì“" Ì›È‘" Ìœ" Ì" Ì°
-" Ì¹Ñ‘" ÌÆ" ÌË" Ìê" ÌêĞ‘" Ìî" ÌöÈ‘" Ìù" Í" Í" Í†" Í”" Í•" Í×Ç‘" ÍÚ" Íê" Íí" Î" Î°
-" Î±É‘" Î·" Î¸" Îº" Î¼Ğ‘" ÎË" Îê" ÎëÉ‘" ÎöÈ‘" Ï" Ï" ÏÒ‘" Ï“" Ïœ" ÏºÉ‘" ÏİÎ‘" Ïî" Ğ" Ğ" Ğ“È‘" Ğœ" Ğ°
-" Ğ²" Ğ·" Ğº" ĞºÉ‘" ĞäĞ‘" ĞèĞ‘" Ñ" Ñ" Ñ‡" Ñ" Ñ‘Í‘" Ñ™È‘" Ñœ
-" Ñ¯Ğ‘" Ñ·" Ñº" ÑÓĞ‘" ÑÖÉ‘" ÑÚ" ÑİÎ‘" Ñî" Ñ÷" ÑùÆ‘" Ò" Ò" Ò" Ò‘" Ò”" Ò¯Ç‘" ÒµÍ‘" Ò¸" ÒºÉ‘" ÒÛÇ‘" Òí" Òî" ÒöÈ‘" Ó" Ó" Ó‰Î‘" Ó" Ó”" Ó•" Óœ
-" Óœ" Ó" Ó¯Ğ‘" ÓÚ" Ó÷" Ô" Ô" Ô‡" Ô”Ç‘" Ô™Ì‘" Ôœ" Ô®" Ô²È‘" Ôµ" Ôº" ÔÑÎ‘" Ôê" Õ" Õ‚È‘" Õ­Î‘" Õ­Ó‘" ÕºÉ‘" ÕÆ" ÕÚ" Õí" Õî" ÕñĞ‘" ÕøÆ‘" Ö" Ö" Ö”" Ö•" Ö›
-" Ö" Ö³È‘" ÖÕĞ‘" ÖİÎ‘" Öà" ÖëÉ‘" Öî" Öğ" ÖñÇ‘" ×" ×" ×‡" ×“" ×¯Ğ‘" ×°Ç‘" ×´Î‘" ×¹Ñ‘" ×ÏĞ‘" ×ÖÉ‘" ×Ú" ×î" ×ÿ" Ø" Ø" Øœ" Ø¨Î‘" Ø¯Ğ‘" Øµ" Ø¹Ñ‘" Øº" ØºÉ‘" ØÌË‘" ØÔÉ‘" ØëÉ‘" Øí" ØğÇ‘" Ù’" Ù“" Ù•" Ùœ
-" Ù¢Ì‘" Ù¨" Ù©Î‘" Ù·Ñ‘" Ùº" ÙÎÎ‘" ÙİÎ‘" Ùæ" Ù÷È‘" ÙøÆ‘" ÙùÆ‘" Ú" Ú" Ú" Ú…Ï‘" Ú‡" ÚŒ" Ú•" Úœ
-" Ú" Úº" Ú¾" Úà" ÚöÈ‘" ÚöÏ‘" Û" Û“" Û”" Û”É‘" Ûœ
-" Û" Û·" Û·" Ûà" Ûæ" Ûí" ÛöÏ‘" Ü" Ü" ÜŒ" Ü" Ü™È‘" Ü" Ü¨" ÜºÉ‘" ÜÄÌ‘" ÜÒĞ‘" ÜÕĞ‘" İ" İŒ" İ“" İ”" İ•" İ›" İ©Î‘" İ´Ì‘" İ¹Ñ‘" İº" İÂ" İÎÎ‘" İÙ" İÚ" İìÊ‘" Ş" ŞŒ" Ş" ŞÎ‘" ŞÒ‘" Şœ
-" Ş´Ì‘" ŞãÉ‘" Şî" ŞöÏ‘" ß" ß" ß„È‘" ß•" ß—Î‘" ßœ" ß©Î‘" ßÏÎ‘" ßà" à" à" àŒ" à" à“" à”" à›" àœ" à" àµ" àÖÉ‘" àİÎ‘" àèĞ‘" àî" à÷È‘" á" á" á“È‘" á¨Î‘" á±Ç‘" á·" áÖÉ‘" áÛÇ‘" áà" ááÌ‘" áèĞ‘" áğÇ‘" â" â›" â" â»É‘" â¾Ó‘" âöÈ‘" ã" ãÈ‘" ã·" ãº" ã½Ë‘" ãÏÎ‘" ãèĞ‘" ãùÆ‘" ãÿÎ‘" ä" ä‰Í‘" ä“" ä›" äœ" ä" ä©Î‘" ä»É‘" ä½Ë‘" äÈ" äÚ" äÜ" äà" äñÎ‘" äöÈ‘" å" å" å‰Ğ‘" å”" åœ
-" å´Î‘" åµ
-" åÔĞ‘" å÷È‘" æ" æ" æ†Î‘" æ“" æ›" æ¬" æ®Ç‘" æ´Ì‘" æ»É‘" æÔ" æÖÉ‘" æÚ" æÜ" æî" æñ" æı" ç" ç" ç‡Î‘" ç‰Î‘" çœ
-" ç¨Î‘" çµ
-" ç·Ñ‘" çÍÇ‘" çÔÉ‘" çÖÉ‘" çà" çñÏ‘" çôÑ‘" è" è" è" è„È‘" èœ" è" èºÉ‘" è»É‘" èÚ" èİÎ‘" èøÆ‘" èı" é" é”" é™È‘" éœ
-" é" é»É‘" éà" éëÉ‘" éì" éõ" é÷" ê" êƒÈ‘" êœ
-" êœ" ê" ê©Î‘" ê«Ó‘" ê»" êÚ" ë’" ë½Î‘" ëÁÊ‘" ëÙ" ëñÉ‘" ë÷" ëı" ì" ì‰Ğ‘" ì’" ì”" ìœ" ì»É‘" ì¾
-" ìÙ" ìà" ìğ" í" í”" í" íµ
-" í·" íÓĞ‘" íÚ" ííĞ‘" íöÈ‘" íùÆ‘" î" î·Ñ‘" î»É‘" î¿Ï‘" îÆ" îÎÇ‘" îèĞ‘" îì" î÷" î÷È‘" ï" ï„Î‘" ï‰Ğ‘" ï”" ïœ" ï·" ïÚ" ïà" ïì" ïî" ïñÉ‘" ïõÏ‘" ğ„È‘" ğ‰Ğ‘" ğ‘Ñ‘" ğ”" ğ®Ç‘" ğÆ" ğİÎ‘" ğèĞ‘" ğì" ğï
-" ğ÷" ğ÷È‘" ñ†Î‘" ñ›" ñµ
-" ñ¹Ñ‘" ñÆ" ñÔÉ‘" ñà" ñ÷Ë‘" ò€È‘" ò”" òœ" ò" òÎ‘" ò¸" ò»É‘" òÚ" òâ" òëÉ‘" òï
-" ó" óœ" óºÉ‘" ó½Ë‘" ó¿Ò‘" óÚ" óëÌ‘" óï
-" óò" óôÑ‘" ô" ô†Ğ‘" ô›" ô" ôµ
-" ôÖÉ‘" ôà" ôëÉ‘" ôì" ôíĞ‘" ôî" ô÷È‘" ôùÆ‘" õ" õœ" õ©Î‘" õÖÉ‘" õÚ" õà" õçÊ‘" õî" õï
-" õò" õúÈ‘" ö" ö‹" ö™" ö" ö¢" ö¯È‘" öµ
-" ö·Ñ‘" ö¹Ñ‘" öºÉ‘" öÖÈ‘" ÷‰Í‘" ÷œ" ÷´" ÷»É‘" ÷½Ë‘" ÷Ñ
-" ÷×Ç‘" ÷İÎ‘" ÷à" ÷êÈ‘" ÷ôÑ‘" ÷õ" ÷ı" ø¬Ê‘" ø·" ø¸Ë‘" øİÎ‘" øì" ø÷Ë‘" ùˆÎ‘" ù”" ùœ" ù»Ğ‘" ùÖÊ‘" ú" úœ" úµ
-" ú¸É‘" ú¼Î‘" úÑ
-" úÖÉ‘" úÚ" úİÎ‘" úà" úøÆ‘" û" û¿Ï‘" ûà" ûëÉ‘" ûì" ûî" ûï
-" ü•É‘" ü–" üš
-" ü›" ü" ü©Î‘" ü¯È‘" ü¸" ü¹Ñ‘" üºÉ‘" üĞÈ‘" üÑ
-" üÔÏ‘" üà" üíĞ‘" ü÷" ü÷È‘" ı›" ıœ" ıµ
-" ı·" ı»É‘" ıÀÉ‘" ıÆ" ıÓĞ‘" ıÕÉ‘" ıÕĞ‘" ıÖÉ‘" ıİÎ‘" ıçÊ‘" ıòÍ‘" ıô" ş" ş”" şš
-" ş›" ş" ş´Ì‘" ş·" şÎÎ‘" şÏÎ‘" şÑ
-" şÒĞ‘" şÚ" şà" şéÍ‘" şì" şñÎ‘" ş÷" ÿ" ÿƒÈ‘" ÿš
-" ÿÈ‘" ÿ¹Ê‘" ÿÆ" ÿÑ
-" ÿî" ÿï
-" ÿñÎ‘" ÿı ˜ä
-‹‘"	#g ˜å
-‹’"	g<2êá§Ùò	¼
-™Á
-èˆ•‘8 ‰Ÿ	"	Ä#<2·°§‡·	¼
-™Á
-¼ëœ›µQ ‰É	"	ú5<2ê‚¦‡·	å
-™Á
-Ú×››µO ‰È	"	Ô6=3¦œ·	—
-‘ÄªššŒ¦ ‰“
-"	Ô> ˜Ó
-‹¯	ƒ¯"	ø… ˜Õ
-‹±	ƒ¯"	â1 ˜Ô
-‹°	ƒ¯"	Œa ˜Ö
-‹²	ƒ¯"	²>3Ñ¨ÖŒ	”
-°¼­¡ššŒ€ ‰«	"	²&<2ªÅ¨ÖŒ	Ş
-™Á
-ûùœ›µu ‰ß"	ˆ&s<2ÚÁ¨ÖŒ	õ
-éÁ¸³ššŒw ‰ä	"	¸&U<2Š˜¨ÖŒ	”
-°¼ŞÛššŒ ‰¬	"	Ê&o<2éú¨ÖŒ	˜
-™Á
-Ç¥œœÑ~ ‰Ü"	ø&S<2·‡¨ÖŒ	¤
-å®ëÅ››µ} ‰İ"	„'K<2Ó¨ÖŒ	±
-™Á
-Î¦››µ{ ‰Ş"	ª'W<2Àì¨ÖŒ	³
-™Á
-Ò›››µ> ‰‹"	ö)	=2–¨ÖŒ	¶
-ğ¯Â¾›šŒC ‰"	ª*‡=2¶¨¨ÖŒ	³
-™Á
-û”œœÑD ‰"	Ö*‰<2…¨ÖŒ	³
-™Á
-Éœ›µA ‰Œ"	š*C<2Ú‘¨ÖŒ	×
-ªš÷õœ›µ ‰¤"	À*!<2õ…¨ÖŒ	×
-¹‰¨­œœÑ ‰£"	€+_<2õø¨ÖŒ	×
-™Á
-ÛØ››µ ‰¢"	‚+u<2µ´¨½
-·	è
-ÚŸşüœ›µx ‰Ç"	ì2E>3àí¨½
-·	è
-¢¦ıûœ›µ» ‰Ó"	Î3‰=3Íà¨½
-·	è
-™¥§˜œ›µº ‰Ò"	´3W+! ˜Ò
-‹®	Èç©
-¿¯"	¦3=<2 Ş¨¡¿
-	ş
-±´ù÷œšŒ ‰²"	¾5<2¶×¨¡¿
-	ş
-±´õóœšŒ ‰±"	Ü5 ˜×
-‹³	ƒ¯"	²\ ˜æ
-‹“	ƒ¯"	ğ\ ˜ù
-‹¦¯"	öh ˜ú
-‹§¯"	˜¤ ˜û
-‹¨¯"	¨¨ ˜ü
-‹©¯"	Ü ˜ı
-‹ª¯"	Š	Ü ˜ş
-‹«¯"	¾	Ä ˜ì
-‹™¯"	Äü ˜ÿ
-‹¬¯"	°
-¸	 ˜€‹­¯"	ä
-˜
- ˜‹®¯"	ò
-à
-=2ÎŸ¨£–	Ñ
-™Á
-ïìœœÑ ‰‹"	şê=2ô‡¨£–	Ñ
-™Á
-äáœ›µ ‰Š"	”è ˜î
-‹›¯"	€´
- ˜í
-‹š¯"	´ ˜é
-‹–¯"	âÆ ˜ñ
-‹¯"	Üæ ˜õ
-‹¢»
-"	æ  ˜ö
-‹£¯"	ÌÒ ˜÷
-‹¤¯"	ˆÌ ˜ê
-‹—¯"	Èˆ ˜è
-‹•¯"	‚Ì ˜ë
-‹˜¯"	–î<2×§Ùò	¼
-Ê¾¢“ššŒG ‰£	"	Ô$=3É¢§Ùò	Ã
-Ğ¿§˜ššŒ‰ ‰Â	"	’%=2ò§Ùò	ö
-™Á
-©¾•›µ: ‰ 	"	¨ª&=2áŠ§Ùò	ö
-™Á
-ê“•›µ< ‰¡	"	¼Ş&=2•§Ùò	ó
-™Á
-Â¸•= ‰¢	"	ÖŒ'=2ÿ¢§Ùò	³
-éÁ™¾
-ššŒ? ‰ª	"	ÖĞ'=2ù¥§Ùò	ó
-™Á
-¢¶“2 ‰	"	‚æ&=2â§Ùò	ó
-™Á
-Ú‘œœÑ0 ‰	"	ÄÈ'=2ç½§Ùò	‘
-Ê¾™¾
-ššŒD ‰®	"	ğö( ˜Û
-‹·¯"	ğ*=2Ó¹§Ùò	±
-™Á
-òÆœL ‰¥	"	¶®+=2Ä…§Ùò	ª
-™Á
-îëœ/ ‰œ	"	ø¢(=2µÆ§Ùò	‘
-Ê¾™¾
-ššŒF ‰¯	"	ˆğ)=2«Ù§Ùò	ª
-™Á
-şü›œÑ+ ‰›	"	şØ)=2•š§Ùò	¼
-™Á
-Æô•‘I ‰¤	"	˜ä*=2ÖÒ§Ùò	
-Ê¾£”ššŒK ‰°	"	 +=2Ñ»§Ùò	ó
-™Á
-ÊÿŸ– ”( ‰š	"	¬ô*=2´–§Ùò	ó
-™Á
-Ë¹“$ ‰˜	"	ú¤,=2¯ñ§Ùò	ó
-™Á
-‡é“‘ ‰‘	"	¼ü-=2é«§Ùò	ó
-™Á
-İ“‘& ‰™	"	Ğ¦,=2’ı§Ùò	ó
-™Á
-–¡ššŒ" ‰—	"	ˆÚ-=2æş§Ùò	Ÿ
-Ê¾²«›šŒ ‰’	"	È¶.=2™ §Ùò	ó
-™Á
-¾Úœ›µ ‰“	"	Ş´/=2ÄØ§Ùò	€
-™Á
-çä›œÑ ‰–	"	°.>3ÎÀ§Ùò	©
-™Á
-º¶››µÿ ‰•	"	°ú.=2ºö§–	¤
-™Á
-ÉÅ›šŒ+ ‰¶
-"	ÊŒ/=2şË§–	ó
-™Á
-£„“‘. ‰ÿ"	¬à/=2¨ñ§Ùò	¼
-™Á
-ÖƒŸ– ”P ‰¦	"	´2=2†»§Ùò	ó
-™Á
-¯Ù“‘	 ‰”	"	ô 0=2ˆÀ§Ùò	¸
-™Á
-ãàœœÑR ‰¨	"	ÈÔ4=2º›§Ùò	ó
-™Á
-Ø‡Ÿ–¡ğQ ‰§	"	ª5=2¸Æ§–	¤
-™Á
-Î¦œœÑ! ‰ú"	ü”2=2ü®§–	¤
-™Á
-ıûœœÑ ‰ù"	ö’3=2¤—§–	¤
-™Á
-éæœ›µ ‰ø"	üĞ3=2ãš§–	¤
-™Á
-ãõœ) ‰ş"	ˆ1=2Õ„§–	’
-™Á
-î©œ' ‰ı"	œ¬1=2­û§–	¥
-™Á
-Œ›œÑ& ‰ü"	˜Ê1=2ğÚ§–	¤
-™Á
-éæ››µ# ‰û"	”ö1=2µã§–	¤
-™Á
-¬œ ‰ö"	„ä3=2âü§–	¤
-™Á
-öèœ ‰÷"	¤Ä3=2ıš§–	¤
-™Á
-¬ÊœœÑ ‰õ"	ºâ3=2Úì§Ùò	¯
-™Á
-éæ›œÑU ‰©	"	˜Ô4=2ŸÎ§–	‹
-™Á
-ÈÄššŒ ‰ğ"	òì4=2˜È§–	„
-™Á
-’–›œÑ ‰ô"	şÄ4=2èû§–	º
-™Á
-›—œ ‰ñ"	Ö¸5=2³—§–	¥
-™Á
-ÌÈššŒ ‰ò"	öº5=2â«§–	Î
-™Á
-‚´œ
- ‰ó"	´Â5=2ÅØ§–	ü
-™Á
-Ÿ¢œœÑC ‰‡"	Ìò6<2íá¦‡·	ö
-û«‰œœÑd ‰Ÿ"	89=2üé¦æ•	¬
-™Á
-ëè››µ ‰ã	"	è¢==3ì›¦œ·	—
-ÙÀ²«ššŒ£ ‰Ë	"	(˜?=3¤¦œ·	À
-ÅÆÂššŒ¡ ‰¡"	Rè?=2áÉ¦‡·	è
-Ÿ†ÙÃœœÑc ‰"	”Ü==2Ö±¦‡·	¬
-”™ÍÉš›µ` ‰"	‚À>>3ÌÇ¦‡·	“
-‚Ã¬ ššŒ ‰€
-"	¾?=2Æ£¦æ•	ó
-™Á
-ÉœœÑ ‰â	"	¾î?=2ïå§á•	±
-™Á
-ÿ›œÑ ‰Ñ	"	ú¨9=2´Œ§á•	Ç
-™Á
-ù÷››µ ‰Ò	"	èÎ9=2ü¡§á•	±
-™Á
-êç›œÑ ‰Ó	"	şê9=2á¾§á•	•
-™Á
-£›œÑ ‰Ô	"	ğ¦:=2îÛ§á•	Ç
-™Á
-€ş››µ ‰Õ	"	úê:=2Åò§á•	±
-™Á
-ûù›œÑ ‰Ö	"	‚;=2ù§á•	¨
-™Á
-ôò››µ ‰×	"	ŒÜ;=2ú›§á•	¨
-™Á
-ÔĞš›µ ‰Ø	"	 â;=2Õ®§á•	¼
-™Á
-Ñ“›µ	 ‰Ï	"	 Ö9=2ƒÆ§á•	¼
-™Á
-Äæ•œÑ ‰Ğ	"	ªÂ9=2·ş§á•	¼
-™Á
-Äæ•œÑ ‰Î	"	şÄ9=2Œó§á•	¼
-™Á
-Íù“ ‰Í	"	öÔ9=2ã§á•	¼
-™Á
-²‹•% ‰Û	"	šä:=2€‚§á•	¼
-™Á
-Ü“' ‰Ü	"	ÔÈ;=2û´§á•	§
-™Á
-ÉÅš›µ  ‰Ù	"	¨„<=2„Í§á•	
-™Á
-Ú×š›µ# ‰Ú	"	®ì<=2‹Ô§á•	¯
-™Á
-Àßš›µ, ‰”
-"	®¸<>3ìÔ§‹â
-	×
-™Á
-ÿœœÑö ‰Ú"	Ö¸=>3¼†§‹â
+?Aesculus hippocastanum 'Baumannii' (GefÃ¼lltblÃ¼hende Kastanie)"  " " " " " " " " " " " " " " " " " " " " " " " "  " !" "" #" $" %" &" '" (" )" *" +" ," -" ." /" 0" 1" 2" 3" 4" 5" 6" 7" 8" 9" :" ;" <" >" ?" @" A" B" C" D" E" F" G" H" I" J" K" L" M" N" O" P" Q" R" S" T" U" V" W" X" Y" Z" [" \" ]" ^" _" `" a" b" c" d" e" f" g" h" i" j" l" m" n" o" p" q" r" s" t" u" v" w" x" y" z" {" |" }" ~" " €" €•" €§à‘" €°" €Ğ" €Ò
+" €á" €ğÕ‘" €÷" €÷ß‘" " ˆá‘" Šá‘" ›
+" œ" §à‘" ¸" ¸" Å×‘" à×‘" á" ğ
+" ş" ‚" ‚" ‚" ‚©Û‘" ‚Ãß‘" ‚Ç" ‚Ç" ‚Û" ‚à×‘" ‚í" ‚ğ
+" ‚û×‘" ƒ" ƒ" ƒ" ƒ" ƒÒ
+" ƒïŞ‘" „" „" „‰Ú‘" „›
+" „œ" „¨Ù‘" „¶" „½Ö‘" „Å" „å" „í" „ïÚ‘" „ùŞ‘" „ş" …" …" …­â‘" …®à‘" …¸" …ËÕ‘" …ßÕ‘" …ôã‘" …øß‘" …ùß‘" †”Ø‘" †˜ã‘" †œ" †" †" † á‘" †¶" †Ç" †ğ
+" †ø" ‡" ‡•" ‡¤à‘" ‡·" ‡»×‘" ‡êã‘" ‡ï" ‡øß‘" ‡ûØ‘" ˆ" ˆ" ˆ•" ˆ¨" ˆ¬×‘" ˆ»Ö‘" ˆ¾×‘" ˆÇ" ˆÇ" ˆğ
+" ˆû×‘" ‰" ‰" ‰œ" ‰" ‰Ÿã‘" ‰§ß‘" ‰·" ‰ç
+" ‰êã‘" ‰ğ
+" Š" ŠŠÚ‘" Š" Š" Š§à‘" Š©Û‘" ŠÛ" ŠîÚ‘" Šï" ‹" ‹”Ø‘" ‹•" ‹šÚ‘" ‹œ" ‹¸" ‹Ç" ‹íÚ‘" ‹ï" Œ" Œ" Œß‘" Œ–à‘" Œ" Œ«" ŒÇ" ŒÛ" Œí" ŒïŞ‘" " ‹Ú‘" ”Ø‘" ¢" §ß‘" ¨à‘" ¨â‘" ©Û‘" ¸Ö‘" ğ
+" " œ" " £ß‘" ¨Ù‘" Á" Êá‘" ç
+" é" îÚ‘" ï" ğ
+" " Šß‘" ›Ø‘" œ" "  á‘" §à‘" º" ÍÖ‘" " " " ‹" •" " " í" ğ
+" òÙ‘" ‘" ‘†á‘" ‘‡" ‘ˆá‘" ‘‹" ‘˜Ù‘" ‘šÚ‘" ‘œ" ‘Ÿã‘" ‘¨Û‘" ‘©Û‘" ‘ª×‘" ‘¿ã‘" ‘Éâ‘" ‘Êá‘" ‘ßá‘" ‘î" ‘îŞ‘" ’" ’" ’" ’‡×‘" ’ˆØ‘" ’‹" ’•" ’˜" ’œ" ’" ’" ’Ÿã‘" ’¤ß‘" ’Ç" ’Ç" ’Éâ‘" ’Ê" ’Û" ’ßÕ‘" ’ïŞ‘" ’ó" “" “†Ø‘" “§à‘" “ç
+" “ìà‘" “ïŞ‘" ”" ”" ”ŠÚ‘" ”" ”Ç" ”ßÕ‘" ”á	" ”ïŞ‘" ”ò" •" •" •" •†×‘" •‡" •‹" •" •Ö‘" •”Ø‘" •¡Ø‘" •¤" •¨à‘" •©Û‘" •à×‘" •ë" •î" •ò" •öØ‘" –" –à‘" –…Ø‘" –‡á‘" –ˆØ‘" –”	" –•" –šÚ‘" –" –©Û‘" –¸" –Ç" –Éá‘" –ï" —" —" —" —•" —šÚ‘" —°" —à" —ãã‘" —ï" —òÙ‘" ˜" ˜" ˜" ˜" ˜…Ú‘" ˜‹" ˜•" ˜" ˜Å" ˜Êá‘" ˜íÚ‘" ™" ™œ" ™" ™¸" ™Á" ™Èâ‘" ™ÍÖ‘" ™Û" ™à×‘" ™æß‘" ™ò" ™òÙ‘" š†" šŒÖ‘" š á‘" š£Û‘" š¥á‘" š§à‘" š½" š¾×‘" ›" ›" ›‡" ›" ›·" œ" œ" œ‹" œ—ã‘" œœ
+" œ" œ£ß‘" œ¬×‘" œ°ã‘" œÈá‘" œÊ" œÍß‘" œÙÛ‘" œìÚ‘" œ÷ß‘" " ˆà‘" " šÚ‘" œ" Ç" ß×‘" ï" ïŞ‘" ñ" " " ‡" Ê×‘" ï" ñ" ó×‘" Ÿ" Ÿ" Ÿ‡" Ÿ‰Ú‘" Ÿ‹" ŸÊ"  "  "  ˆØ‘"  œ
+"  œ"  œã‘"  ½×‘"  Ç"  îÚ‘" ¡" ¡" ¡®á‘" ¡¸" ¡¸Ü‘" ¡Ê" ¡Êá‘" ¢" ¢" ¢‰Ù‘" ¢Ö‘" ¢œ" ¢º" ¢Ğ" ¢å" ¢æ
+" ¢îŞ‘" ¢ï" £" £" £" £‡" £" £¥" £»Ö‘" £ë×‘" £òÙ‘" ¤" ¤" ¤" ¤ŠÚ‘" ¤”Ø‘" ¤" ¤£Ş‘" ¤½×‘" ¤Ç" ¤ß×‘" ¤çİ‘" ¥" ¥" ¥‡" ¥œ
+" ¥" ¥" ¥ á‘" ¥¸" ¥Åà‘" ¥Ç" ¥Ïã‘" ¥ßá‘" ¥ãã‘" ¥öØ‘" ¥ÿØ‘" ¦" ¦" ¦" ¦ˆØ‘" ¦ˆà‘" ¦œ
+" ¦" ¦" ¦®á‘" ¦¸" ¦ß×‘" ¦åÙ‘" ¦íÚ‘" ¦î" ¦ï" ¦òÙ‘" ¦ùß‘" §" §" §ˆà‘" §¦ß‘" §·" §Éá‘" §Ó" §ë×‘" ¨" ¨" ¨‡" ¨”Ø‘" ¨®" ¨®á‘" ¨Ä" ¨Ê" ¨à×‘" ¨ï" ©" ©ˆà‘" ©" ©¨Ø‘" ©®á‘" ©¸Ü‘" ©Ğ
+" ©òÙ‘" ª" ª" ª‡" ªŒ" ªšÚ‘" ªÚ‘" ª Ú‘" ª»Ö‘" ª¾×‘" ªåá‘" ªíÚ‘" ªî" «" «" «" «†Ø‘" «‡" «ˆØ‘" «Œ" «Ç" «æß‘" «îÚ‘" «òÙ‘" ¬" ¬" ¬‡" ¬‹Ú‘" ¬”Ø‘" ¬»Ö‘" ¬Ğ
+" ¬ÒÙ‘" ¬î" ¬ï" ­" ­ƒ" ­ˆà‘" ­" ­µ" ­Èá‘" ®" ®" ®€ß‘" ®ƒ" ®†á‘" ®œ
+" ®¸Ü‘" ®ï" ¯" ¯" ¯‡" ¯‹ã‘" ¯œ
+" ¯œ" ¯°ã‘" ¯¸" ¯Éá‘" ¯à×‘" ¯åÙ‘" ¯ìà‘" ¯îÚ‘" ¯ïİ‘" ¯ïŞ‘" °" °" °" °š" °îÚ‘" °ğÛ‘" ±" ±" ±" ±…Ø‘" ±İ‘" ±œ
+" ±" ±" ±çà‘" ±ï" ±öØ‘" ±ü" ²" ²¶á‘" ²ºâ‘" ²íÚ‘" ³" ³" ³‡" ³" ³Ÿâ‘" ³¦ß‘" ³¸" ³»á‘" ³¿" ³äÜ‘" ³æÜ‘" ³ìà‘" ³ï" ´" ´" ´‡" ´ˆá‘" ´œ
+" ´" µ" µ" µ" µ¤ß‘" µ¯á‘" µ¹ã‘" µÎÕ‘" µÖ" µãâ‘" µî" µùß‘" µûà‘" µü" ¶" ¶‡" ¶ŠÚ‘" ¶»×‘" ¶¾×‘" ¶Åà‘" ¶ÎÖ‘" ¶Ùà‘" ¶à×‘" ¶ã" ¶ïŞ‘" ·" ·€ß‘" ·" ·£Ú‘" ·ÄÛ‘" ·î" ·òÙ‘" ¸†Ø‘" ¸œ
+" ¸Ú‘" ¸îÚ‘" ¸ğ" ¸ü" ¹" ¹" ¹Ú‘" ¹“" ¹–" ¹œ" ¹ Ú‘" ¹ºá‘" ¹Åà‘" ¹ãã‘" ¹ìà‘" ¹î" ¹ï" ¹ïŞ‘" ¹ñ" º" º" º" º‡" ºœ
+" º¯á‘" º¸" ºÇ" ºÙà‘" ºìà‘" ºğ" »" »" »œ
+" »œ" »®á‘" »°ã‘" »áŞ‘" »ëÜ‘" »ìà‘" »î" ¼" ¼" ¼Œß‘" ¼”" ¼–" ¼" ¼¯á‘" ¼¸" ¼åÙ‘" ¼êà‘" ¼ô	" ¼ùß‘" ½" ½" ½‡" ½" ½ÄÛ‘" ½ßâ‘" ½ê" ½îÚ‘" ½îã‘" ¾" ¾" ¾" ¾’" ¾“" ¾”Ø‘" ¾•" ¾œ
+" ¾œ" ¾¦ß‘" ¾§Ø‘" ¾¸" ¾ßá‘" ¾åÙ‘" ¾îŞ‘" ¿" ¿" ¿‡" ¿’" ¿”" ¿œ" ¿" ¿³Ö‘" ¿ñ" À" À" À‡" À’" À”" À¯á‘" À³Ö‘" À¸" À¹ã‘" ÀËá‘" ÀåÙ‘" Àê" Á" Á" Á" Á‡" Á‹Ö‘" Á“" Á—Ş‘" Áœ
+" Áœ" ÁÚ‘" ÁŞ‘" ÁµÖ‘" Á·" ÁÄÛ‘" ÁÊá‘" ÁåÙ‘" Áí" Â" Â…Ş‘" Â”" Â¤à‘" Â¯á‘" ÂÄÛ‘" ÂåÙ‘" Âìà‘" Âî" Ã" Ã" Ã‰Ú‘" Ã’" Ã“" Ãœ
+" Ãœ" Ã®Ş‘" Ã¸" Ãà×‘" Ãí" Ä" Ä‡" Ä‡Ø‘" Ä‹Ú‘" Äà‘" Ä’" Äµ" Äê" ÄïŞ‘" Äö" Å" Å" Å“" Å—Ş‘" Åœ" Å¯á‘" Åí" Åî" Åùß‘" Æ" Æ" Æ" Æ¤ß‘" Æ°
+" Æµ" ÆÄÛ‘" ÆÈâ‘" Æî" ÆîŞ‘" Ç" Ç" Ç‰Ù‘" Ç¸" ÇÊà‘" Çèà‘" Çê" Çëà‘" Çìà‘" Çí" Çú" È" È“" Èœ" È£Ú‘" È¦Ù‘" È¦ß‘" È´×‘" È¼×‘" È¾" È¾×‘" Èà×‘" ÈîÚ‘" ÈïŞ‘" È÷Õ‘" É" É" É" É”Ø‘" É˜Ö‘" Éœ" É" É¥Ü‘" É²" É·" É¸Ü‘" É¹" ÉÃß‘" ÉíÚ‘" ÉîÚ‘" Ê" Ê„Ú‘" Ê‡" Ê”" Ê¯á‘" Ê´×‘" ÊìÚ‘" Êìà‘" Êú" Ë" Ë" Ë“" Ë" Ë¥ß‘" Ë°
+" Ë²" ËÊà‘" ËéÜ‘" Ëî" ËïŞ‘" Ì" Ì‚á‘" Ì†" Ì”" ÌÚ‘" Ì£ß‘" Ì¹" Ìº" ÌÈá‘" Ìé" Ìí" Ìú" Í" Í" Í" Í…Ú‘" Í‡á‘" Í" Í¤à‘" Íº" ÍÀà‘" ÍÄØ‘" Íî" ÍîŞ‘" Î‡" ÎˆÚ‘" Î”" Î Ø‘" Î²" Î¾×‘" Îí" Îî" ÎîÚ‘" ÎïŞ‘" Ï" Ï" Ï†" Ï" Ï¬Ù‘" Ï¯á‘" Ï°
+" Ïº" ÏÍ" ÏïŞ‘" Ğ" Ğ" Ğ‚á‘" Ğ†" Ğ" Ğ”" Ğœ
+" Ğ¤ß‘" Ğ§Ø‘" Ğ¬Ù‘" Ğ¯á‘" Ğ´á‘" Ğµ" Ğ¸" ĞÄÛ‘" ĞË" ĞÖ" Ğßá‘" Ğî" ĞîÚ‘" Ğï" Ñ" Ñ" Ñ…Ø‘" Ñ”" Ñ" ÑŸ" Ñ¨" Ñ¸×‘" ÑÖ" Ñê" Ñí" Ñ÷" Ò" Ò" Ò‡" ÒˆÚ‘" Òœ" Ò" Ò Ø‘" Ò¬á‘" Òº" ÒÄÛ‘" ÒÆ" ÒÊá‘" ÒÚ" Ó" Ó“" Ó«á‘" Ó­" Ó¾×‘" ÓÌã‘" ÓÏ" ÓÒÙ‘" ÓìÚ‘" Óí" Óøß‘" Ô" Ô" ÔŞ‘" Ô”" Ô•" Ôœ
+" Ô" Ô¯á‘" ÔË" ÔÚ" Ôî" Õ" Õ" Õ‡" Õ‡á‘" Õ" Õ•" Õœ" Õ®" Õµ" ÕÄÛ‘" ÕË" ÕàÖ‘" ÕîŞ‘" Õ÷Õ‘" Ö" Ö" Ö‡" Ö‹Ú‘" Ö" Ö“" Ö®" Ö´á‘" Öº" Öê" ×" ×" ×‰Ú‘" ×" ×œ" ×¥Û‘" ×·" ×»×‘" ×ÄÛ‘" ×à" ×ùâ‘" ×úÙ‘" Ø" Ø" Ø‡" ØˆÚ‘" ØŒ" Ø" Ø" Øœ
+" Ø" Ø¤à‘" Ø¦ß‘" Ø®á‘" Øî" Ù" Ù" Ù‡" Ùİ‘" Ù”" Ù" Ù«Ù‘" Ùà" Ùëà‘" Ùí" Ùî" Ú" Ú…Ø‘" Ú‹Ö‘" Ú“" Ú¤à‘" Ú¨" Ú¸" Ú¾×‘" ÚÄ×‘" ÚÚ" Úæ" Úé" Úêà‘" Úî" Û" Û" Û‰á‘" ÛŒ" Û" Û›" Û¢ß‘" Û¯á‘" Û´á‘" Ûº" Û¼×‘" Û¿ã‘" Ûêà‘" Ü" Ü" ÜŠÚ‘" ÜŒŞ‘" Ü“" Ü”" Ü•" Üœ
+" Ü¦Ú‘" Ü´á‘" Üº" ÜÉâ‘" Üà" ÜîÚ‘" ÜîŞ‘" İ" İœ
+" İ" İ·" İÊà‘" İâ" İåß‘" İøß‘" Ş" Ş“" Ş›" Şœ" Ş" Ş Ø‘" Ş®" Ş¯á‘" ŞÄ×‘" ŞÒÙ‘" Şà" Şêà‘" ŞñÙ‘" ß" ß" ß…Ø‘" ß‰á‘" ßŒ" ß" ß“" ßº" ßÙ" ßÚ" ßàŞ‘" ßåß‘" ßéã‘" à" à" à•" à®á‘" à¯á‘" à¿Ù‘" àÈá‘" àÊà‘" àÊá‘" àÚ" àà" àîŞ‘" à÷ß‘" á" á" á" á“" á•Ù‘" á›" áœ" á»×‘" á¾×‘" áÇ" áÚ" áéã‘" áëà‘" áî" â" â" â“" â•" â•Ù‘" â¯á‘" â¯ã‘" â¸" âÚ" âÜ" âà" âìÚ‘" âî" ã" ã" ãˆá‘" ã“" ã”" ã”à‘" ã•" ã›" ãœ
+" ã§Ù‘" ãÁ	" ãÉá‘" ãÜ" ãß×‘" ãßá‘" ãî" ä" ä" ä•Ù‘" äœ
+" ä¥ß‘" ä¯á‘" äº" äÂß‘" äÈá‘" äß×‘" å" å" å•Ù‘" å›" åœ" å Ø‘" å®á‘" åÚ" ååß‘" åéã‘" åëà‘" åìÚ‘" åîŞ‘" åñà‘" æ" æ" æ" æ" æ”" æ" æ´â‘" æµ
+" æ¾×‘" æà" æîÚ‘" æò" æøß‘" ç" ç" ç" çœ" ç¤à‘" ç¬" ç¯á‘" çëã‘" çì" çò" ç÷" çı" è" è" è" è„Ú‘" èˆÚ‘" è”" è›" èœ
+" è¯á‘" è¼Ù‘" èà" èì" é" é„Ú‘" é" é Ø‘" é¯á‘" é·" éÚ" ééã‘" éî" éöÜ‘" ê" ê" ê„Ú‘" ê”" êÂß‘" êëà‘" ê÷" êı" ë" ë›" ëœ
+" ëœ" ë" ë¤ß‘" ë¯á‘" ë·" ëÖ" ëßÖ‘" ëà" ëîÚ‘" ì›" ì" ì¤à‘" ì±" ì¸" ìÚ" ìŞÖ‘" ìåß‘" ìï
+" ì÷" í…Ø‘" íŒÙ‘" í”" íÆ" íÊá‘" íÙ" íà" íì" íñÙ‘" íı" î‡" î‡á‘" î”" î–à‘" î" î¯á‘" îÚ" îŞÕ‘" îŞÖ‘" îï
+" ïŠŞ‘" ï" ïÈâ‘" ïÊá‘" ïï
+" ïñÙ‘" ï÷" ğ" ğŒ	" ğ" ğ–ã‘" ğ›" ğ¢ß‘" ğµ
+" ğ¸" ğ¸×‘" ğºÖ‘" ğà" ğãá‘" ğå" ğóã‘" ñŒÙ‘" ñ" ñ¥ß‘" ñ¨Û‘" ñ·" ñºØ‘" ñÚ" ñéã‘" ñï
+" ñ÷" ò©Ö‘" ò¯á‘" òµ
+" ò»×‘" òà" òêà‘" òì" òî" ó‰Ú‘" ó™" ó›
+" ó›" ó›" ó«á‘" ó»ã‘" óÚâ‘" óß×‘" óì" ô" ô”" ô›
+" ô›" ôœ" ô´" ôÊá‘" ôÚ" ôäß‘" ôèá‘" ôò" õ†á‘" õ™" õ›" õµ
+" õºÖ‘" õÂß‘" õéã‘" õì" õú×‘" ö" ö›" ö½×‘" öà" ÷ˆÚ‘" ÷¢" ÷´" ÷µ
+" ÷·" ÷ß×‘" ÷é" ÷î" ÷ú×‘" ø›" ø" ø¢ß‘" ø¨Û‘" øÚ" øëà‘" øî" øîŞ‘" ù" ùã‘" ù¢ß‘" ùµ
+" ùº×‘" ù»×‘" ùÀ	" ùÂß‘" ùÑ
+" ùà" ùé" ùî" ùñ" ú" ú†Ø‘" úŠÚ‘" ú¬Ù‘" ú·" úëà‘" úì" úî" úîÚ‘" ú÷" úøß‘" û" û›" û§à‘" ûµ
+" ûºÖ‘" ûÀÖ‘" ûÄ" ûÆ" ûÉá‘" ûÑ" ûÔà‘" ûà" ûîÚ‘" ü”" ü›" üœ" ü¥ß‘" ü¨Û‘" üÚ" üéã‘" üñÙ‘" ı”" ıš
+" ıã‘" ı Ø‘" ı¦Û‘" ıÈá‘" ıÈâ‘" ıß×‘" ıà" ıî" ıîÚ‘" ı÷" ş" şŸá‘" ş£à‘" ş§à‘" ş¯" şµ
+" ş¸" şº×‘" şÆ" şï
+" şñÙ‘" ş÷ß‘" şøß‘" şú×‘" ÿ…Ø‘" ÿ‹Ş‘" ÿ" ÿ›" ÿ" ÿ¡" ÿ­à‘" ÿ¯" ÿÚ" ÿŞÕ‘" ÿà" ÿîÚ‘ å
+’"	#g æ
+’Ÿ"	S<2î¥§ˆ¶	ğ
+Å©Ÿœ”œ“K Š÷	"	´6<2¦Õ¦ç”	“
+›Ã
+À¾œ”œ“ Šá	"	W°< Õ
+’µ	†¼"	¼y ×
+’·	†¼"	ø Ö
+’¶	†¼"	 ? ø
+’±¼"	°>3ÍÏ¨Õ	°
+ÄƒŞ‹Ÿ—Ö‚ Šà"	ª&›=3®¨Õ	â
+êÂ°§œ”œ“— ŠÅ	"	Œ&C<2ôõ¨Õ	
+²¾À¾‘œ“y Š€	"	†&=3²“¨Õ	œ
+›Ã
+›À
+›À
+›À
+„ Š²
+"	ö&q<2ÇÄ¨Õ	
+¿¿ÇÅ‘œ“z Š†	"	æ&<2„¨Õ	˜
+›Ã
+éè‘¸} Šá"	ˆ'E<2ºÀ¨Õ	•
+ôÃº·œ”œ“{ ŠÜ	"	Î'W=2çº¨Õ	µ
+ô¤üü”¸C Š¡"	ö*ƒ<2í¡¨Õ	¥
+›Ã
+ùùœ”¸A Š "	°*a<2Ó¨Õ	Ö
+™œúú”¸ Š²"	¼*	<2êŒ¨¿
+¶	š
+Î·ÎÌ‘¸x Š"	Ö2=2İ¨¿
+¶	é
+Â¶Á¿‘¸| ŠÏ"	š3—=3æ°¨¿
+¶	™
+êÂ¸µœ”œ“¸ Š§	"	3<2²å¨ Á
+	Ş
+›Ã
+‰‰‘Ö Š"	Î5 Ø
+’¸	†¼"	Œ ç
+’ 	†¼"	Ş8 è
+’¡	†¼"	Œ€ ù
+’²¼"	‚‚ ú
+’³¼"	Âö û
+’´¼"	Ô€ ü
+’µ¼"	‚Ü ı
+’¶¼"		† ş
+’·¼"	Ø	ò ê
+’£¼"	ê° ÿ
+’¸¼"	Æ
+ê	 €’¹¼"	ö
+¸
+ ’º¼"	Œ†=2ª¨£•	Ë
+›Ã
+çæ‘¸ Š…"	ŒÚ=2À¨£•	Ë
+›Ã
+”›À
+  Šî"	˜ø î
+’§¼"	’Ğ
+ ë
+’¤¼"	šÎ ğ
+’©¼"	şú ô
+’­¼"	îØ ó
+’¬½
+"	€¼ õ
+’®¼"	¾ ì
+’¥¼"	Š í
+’¦¼"	²Ê ï
+’¨¼"	ŒŞ<2¹Ç§Øõ	»
+›Ã
+î÷¡š¡–8 Š•	"	²#<2çµ§Øõ	»
+›Ã
+‚ş ™ •6 Š”	"	|ş$=3§Øõ	Ñ
+ÚÁ¤™œ”œ“ ŠÂ	"	$²&=2şğ§Øõ	ù
+›Ã
+‰‰ ™¸; Š–	"	²Ä&=2»¨§Øõ	»
+›Ã
+ˆ¡š •5 Š“	"	Ú”&=2•§Øõ	»
+›Ã
+—û¡š¡–= Š—	"	Ô¦'=2ä¨§Øõ	—
+›Ã
+ÚÙ‘¸? Š˜	"	Úì'=2¤ƒ§Øõ	ö
+›Ã
+¿ Ÿ—Ÿ“1 Š’	"	 „'=2ë±§Øõ	—
+›Ã
+ÊÈ‘¸@ Š™	"	Üˆ(=2Úá§Øõ	»
+›Ã
+¡†¡š¢˜C Š›	"	øš)=2ëÑ§Øõ	±
+›Ã
+¿½œ”¸J Š	"	¨ğ*=2ó¾§Øõ	ª
+›Ã
+ôó‘ÖA Šš	"	‚(=2ÿë§Øõ	ö
+›Ã
+³½Ÿ—Ÿ“. Š‘	"	úÖ(=2Ô§Øõ	ö
+›Ã
+‡¥Ÿ—Ÿ“, Š	"	à)=2¼â§Øõ	ö
+›Ã
+é®”Ÿ“- Š	"	¢ê(=2Ğ§§Øõ	»
+›Ã
+˜ø ™ •H Šœ	"	„+=2µÂ§Øõ	»
+›Ã
+» ™ •* Š	"	 Š*=2Ğš§Øõ	ö
+›Ã
+óó¡š •' Š	"	Òò+=2ĞÁ§Øõ	ö
+›Ã
+éâŸ—Ÿ“ Š‡	"	® -=2äÜ§Øõ	ö
+›Ã
+Ó ™ •S Š¢	"	Æœ-=2ü‡§Øõ	ö
+›Ã
+úï¡š¡–% ŠŒ	"	ÎŞ,=2®å§Øõ	»
+›Ã
+›€ ™¡–" Š‹	"	¾ê-=2‚ù§Øõ	ö
+›Ã
+‚ÁŸ—Ÿ“ Šˆ	"	Ğè.=2œŞ§Øõ	ƒ
+›Ã
+äã”Ÿ“! ŠŠ	"	Š’.=2¥À§Øõ	ƒ
+›Ã
+Şİ‘Ö Š‰	"	”Ş.>3‘“§•	Â
+›Ã
+ÍÕ‘¸Š Š·
+"	 /=2Ø¸§•	»
+›Ã
+‘ŠŸ—¢˜, Šü"	˜¤/=2ãƒ§•	¿
+›Ã
+¦öœ”Ö/ Š§
+"	¼ö/=2èˆ§Øõ	»
+›Ã
+ó¡š£õN Š	"	–ì2=2ÚÏ§Øõ	®
+›Ã
+ÍË‘¸R Š¡	"	º¼4=2¸¹§Øõ	ö
+›Ã
+Òƒ¡š£õP Š 	"	àú4=2”«§Øõ	®
+›Ã
+¨“‘ÖO ŠŸ	"	ª¶5=2ıÉ§•	¤
+›Ã
+úú‘¸! Šø"	€®2=2Î¬§•	¤
+›Ã
+¤ü”Ÿ“ Š÷"	ô¬3=2üº§•	¤
+›Ã
+´”‘¸ Šó"	€€4=2áš§•	¤
+›Ã
+ğ™”Ö( Šû"	¢1=2çı§•	¤
+›Ã
+¬ì”Ö% Šú"	„Â1=2ƒŞ§•	¤
+›Ã
+ìë”¸# Šù"	†ş1=2Ãæ§•	ö
+›Ã
+—…Ÿ— •0 Šı"	êô0=2„­§•	¤
+›Ã
+ÈÆ‘¸ Šò"	 €4=2¦ú§•	…
+›Ã
+áà‘¸ Šö"	¤Ş3=2™î§•	¤
+›Ã
+ŒŒ‘¸ Šñ"	ÒÜ3=2æÔ§•	¹
+›Ã
+çæ‘¸ Šõ"	ô–4=2˜È§•	Â
+›Ã
+Şİ”¸ Šô"	ˆ4=2ëâ§•	ÿ
+›Ã
+ÌÊœ”œ“ Šó	"	‚Œ5=2‰§§•	Ü
+›Ã
+äã‘¸	 Šğ"	øˆ5=2Ò’§•	Ç
+›Ã
+÷÷”Ö Šï"	ğÌ5=2ª†§•	¹
+›Ã
+ùù‘Ö Šô	"	ş6=2Õâ§•	
+›Ã
+ŒŒ‘ÖC Š‚"	òÆ6+! Ä
+’¤	öíéîí
+ô¼"	vÊ:=3Ü¸¦¢¶	ñ
+Û¸ĞÎœ”¸¥ Š±"	à>=3ˆ–¦¢¶	¹
+İ„†Ñ”Ÿ“¢ Š°"	JÊ?=2¶ï¦ˆ¶	¼
+ô¤é®”Ÿ“` Š®"	àô>=2‹±¦ˆ¶	å
+êÂ³¯œ”œ“b ŠÆ	"	„¢>=2¿Ä¦ˆ¶	ä
+ô¤óò‘œ“c Š¯"	–´>=2È¦ç”	Š
+›Ã
+Ãª”Ÿ“  Šß	"	¢º?>3¯µ¦ˆ¶	”
+œÆ­¤œ”œ“– Šÿ	"	æä?=2ÈŠ§à”	µ
+›Ã
+æå‘¸ ŠÍ	"	èÂ9=2¤§à”	Â
+›Ã
+ÍË‘¸ ŠÎ	"	úÖ9=2ûÂ§à”	µ
+›Ã
+úú‘Ö ŠÏ	"	ì:=2‰Ô§à”	‘
+›Ã
+ùù‘¸ ŠĞ	"	ğ¸:=2Ãó§à”	²
+›Ã
+òñ‘¸ ŠÑ	"	ü„;=2×…§à”	±
+›Ã
+‘Ö ŠÒ	"	”¨;=2æª§à”	©
+›Ã
+ßŞ‘¸  ŠÓ	"	’ö;=2‚Ö§à”	»
+›Ã
+ÛÎŸ—¸ ŠÌ	"	¢º9=2Ë»§à”	»
+›Ã
+¶‚ ™Ö
+ ŠË	"	¢Ê9=2—¡§à”	»
+›Ã
+»Æ ™Ö ŠÊ	"	ì¶9=2ìŒ§à”	»
+›Ã
+ñê ™Ö ŠÉ	"	†º9=2Ò¥§à”	»
+›Ã
+ÅÍŸ—Ö* ŠÙ	"	’:=2Ğ§à”	»
+›Ã
+¹¾Ÿ—Ÿ“( Š×	"	ìº;=2ñ§à”	»
+›Ã
+ÚÖŸ—Ÿ“& ŠÖ	"	Ğæ;=2¼Å§à”	©
+›Ã
+äãœ”¸# ŠÔ	"	®¬<=2«ß§à”	
+›Ã
+ÜÛœ”¸$ ŠÕ	"	º˜=>3ÚÙ§Œâ
+	Ö
+›Ã
+ÚÙ”¸ı Šè"	Òª=>3Êà§Œâ
+	Ö
+›Ã
+áà”Öş Šé"	àª=>3‰²§Œâ
 	¤
-™Á
-Óî›œÑ÷ ‰Û"	ô¶<>3‰Î§‹â
+›Ã
+‚‚‘Ö… Šğ"	ÎÖ<>3ÿŸ§Œâ
+	¤
+›Ã
+ã­”Ö„ Šï"	æÊ<>3Æ€§Œâ
 	ª
-™Á
-ÊÆ››µş ‰â"	Ìğ<>3‚­§‹â
-	ª
-™Á
-àİ››µı ‰á"	âê<>3ßÈ§‹â
+›Ã
+íì‘Öƒ Šî"	øğ<=2Ï«§ß	½
+¢’„°”Ÿ“ Šı"	ˆ¢?=2ÁŠ§ß	İ
+û±İÜ”¸| Šü"	¢æ?=2 ü§ß	İ
+¥¨ïî”¸{ Šû"	¢ğ?>3ı®§Œâ
+	½
+›Ã
+ıÊ”Öë ŠÛ"	äŠ?=2ÿ¿§ß	İ
+å¹ÉÇ‘œ“v Šú"	Âş?>3—§Œâ
+	¤
+›Ã
+¹¶‘¸ü Šç"	˜Ú>>3½”§Œâ
+	¤
+›Ã
+¼º‘œ“û Šæ"	 â>>3ëª§Œâ
+	Ö
+›Ã
+ñğ”Öù Šå"	Îâ>>3Ÿè§Œâ
 	…
-Ìµ¶±›šŒæ ‰ñ"	ºö>=2ß–§àŒ	Ş
-‚°ÙÖœ›µ| ‰Š	"	æ?=2Ãñ§àŒ	Ş
-¢¦ìéœ›µy ‰‰	"	®â?=2ÊÒ§àŒ	Ş
-ö·ÊÆœ›µw ‰‡	"	²ö?=2äá§àŒ	Ş
-™¥ìéœœÑx ‰ˆ	"	Äê?=2­¢§àŒ	Ş
-‚°ØÕ›œÑt ‰†	"	Ğü?>3€¸§‹â
+å¹½»œ”¸ì ŠÅ"	†˜?>3ßÀ§Œâ
+	
+„Ä¥šœ”œ“í Šı	"	ìú?=2í‹§•	»
+›Ã
+õŸ—¡–3 Šş"	Ò¨3=2‹Õ§•	¬
+›Ã
+»Æ”Ÿ“D Šƒ"	ºà6=2™å§•	¬
+›Ã
+ÿÿœ”ÖE Š„"	ÆÄ6=2œ“§•	ÿ
+›Ã
+şş”¸> Š"	ÎÆ7=2â€§•	ÿ
+›Ã
+Ş¸”Ö< Š€"	öô7=2Ê¯§•	Ğ
+›Ã
+ò’”Ÿ“6 Šÿ"	ê¶7=2ãá§à”	»
+›Ã
+¼ŒŸ—Ö ŠÈ	"	†Ü9=2ºÊ§à”	»
+›Ã
+…‡ ™Ÿ“ ŠÇ	"	Ê”:=2‰—§à”	»
+›Ã
+ó×Ÿ—Ÿ“) ŠØ	"	„ª;>3‘ƒ§Œâ
 	¤
-™Á
-øö››µõ ‰Ù"	Œâ>>3„³§‹â
-	×
-™Á
-ĞÌ››µô ‰Ø"	ÚÆ>>3°¢§‹â
-	×
-™Á
-ÇÃ››µó ‰×"	æŞ>>3îÍ§‹â
-	
-òÂ¥–ššŒç ‰ü	"	Êî?=2˜§–	¼
-™Á
-±…“‘2 ‰€"	˜Æ2=2µı§–	İ
-™Á
-éæ››µI ‰‰"	ª6=2£ä§–	ü
-™Á
-–¡›œÑG ‰ˆ"	ê¬6=2ò²§–	ü
-™Á
-ÄÁœ@ ‰†"	²Ä7=2Ì™§–	ü
-™Á
-ËÕœ> ‰…"	ÄŞ7=2ê §–	Ç
-™Á
-ëè››µ5 ‰"	Ş¨7=2æ¹§–	ó
-™Á
-éıœ6 ‰‚"	ˆî7=2¼÷§–	ó
-™Á
-·Œ•Ÿ’; ‰„"	î	9=2ğ¹§á•	¥
-™Á
-Ôá›œÑ  ‰Ì	"	ÆÎ:>3Ú“§‹â
+›Ã
+ƒƒ”Öÿ Šê"	”¾<>3ìò§Œâ
 	¤
-™Á
-ƒ÷œø ‰Ü"	†°<>3œ¦§‹â
+›Ã
+ŒŒ‘Ö‚ Ší"	”æ<>3Öµ§Œâ
 	¤
-™Á
-æãœœÑù ‰İ"	œÌ<>3…®§‹â
+›Ã
+»Æ‘Ö€ Šë"	¼ä<>3—É§Œâ
+	İ
+›Ã
+ÕÇ‘Ÿ“ Šì"	Æú<>3©‹§Œâ
+	Ö
+›Ã
+øø”Öø Šä"	Šà>>3’‚§Œâ
+	Ö
+›Ã
+íì‘Ö÷ Šã"	¦â>>3Áâ§Œâ
 	¤
-™Á
-ÔĞ››µú ‰Ş"	¬è<>3¬à§‹â
-	Ş
-™Á
-ñî›û ‰ß"	¸ş<>3‹ì§‹â
+›Ã
+éè‘¸ö Šâ"	îì>>3Èˆ§Œâ
+	µ
+›Ã
+ËÉœ”¸î ŠÜ"	Ìø?>3Ş•§Œâ
+	â
+œÆ§œœ”œ“õ Š
+"	”	¢?>3íİ§Œâ
+	¹
+å¹·´‘œ“ú ŠÄ"	†	Ì?>3š»§Œâ
+	¹
+å¹ÂÀ‘¸ô ŠÃ"	²	ğ?>3Îò§Œâ
+	¿
+›Ã
+óò‘Öó Šá"	ò	à?>3”Ğ§Œâ
+	¿
+›Ã
+ì£‘Öò Šà"	ş	ô?>3ïÇ§Œâ
 	¤
-™Á
-ù÷›œÑü ‰à"	ª„=>3¬İ§‹â
-	¤
-™Á
-ÅÁ››µé ‰Î"	Œü>>3²ù§‹â
-	¤
-™Á
-âß››µò ‰Ö"	äÚ>>3“İ§‹â
-	
-òÂ¥–ššŒè ‰ı	"	€@>3İ§‹â
-	Á
-™Á
-ÏË›šŒñ ‰Õ"	‚	’?>3ÛÇ§‹â
-	Á
-™Á
-ìé››µğ ‰Ô"	¢	²?>3ä§§‹â
-	Á
-™Á
-ãà››µî ‰Ó"	°	Â?>3–Ê§‹â
-	‚
-ê¶·²ššŒï ‰·"	Ä	Ê?>3˜§‹â
-	Ã
-™Á
-úª›œÑí ‰Ò"	ä	ğ?>3«Ô§‹â
-	Ã
-™Á
-êç›œÑì ‰Ñ"	‚
-ä?=2³Ó§–	¯
-™Á
-Õ§›œÑ8 ‰ƒ"	àø<<2¯ß¨ÖŒ	
-éÁ°¤ššŒt ‰å	"	ø%l ˜ç
-‹”¯"	ú&¤<2 –¨ÖŒ	ù
-¿½µ°ššŒr ‰	"	¨'=2È¸¨ÖŒ	ı
-›ÅªššŒ/ ‰š
-"	ì&È=2¦ï¨ÖŒ	•
-ÚŸíê››µ3 ‰ˆ"	ú'¦=2œı¨ÖŒ	
-¿½Â¾›šŒ0 ‰	"	Š'¦=2¢õ¨ÖŒ	ı
-Ğ¿®¢ššŒ% ‰Œ"	'Ú=2Ï¨ÖŒ	ı
-ƒ¸¾ºššŒ* ‰´"	ö%ô=2ıª¨ÖŒ	ı
-ÙÀ¯£ššŒ( ‰	"	Ò%¸=2Òâ¨ÖŒ	ı
-ê¶¸³ššŒ, ‰µ"	¦&¦=2¨Ü¨ÖŒ	ı
-§»ÊÆ›šŒ' ‰‡"	Ä&Ô ˜ô
-‹¡¯"	´!ğ ˜ï
-‹œ¯"	è!´ ˜ó
-‹ ¯"	"¾ ˜ğ
-‹¯"	¸ ö ˜ò
-‹Ÿ¯"	Ø œ ˜ø
-‹¥¯"	º!–=2á…¨Ú¿
-	ı
-™Á
-¯£ššŒ ‰í	"	 'à
-=2İ®¨Ú¿
-	—
-™Á
-ë€œœÑ ‰ğ"	Ä'Ä
-=2‹³¨™	ë
-™Á
-‚´“Ÿ’ ‰ß"	Œ%Ê=2©Î¨Ú¿
+›Ã
+úĞ‘¸ñ Šß"	–
+î?<2ë‚¨Õ	
+¿¿ÈÆ‘¸u Š	"	¶%0=3Ü¶¨Õ	™
+ÍÀ¯¦œ”œ“˜ Š¼	"	Ê&=2½­¨Õ	‡
+¿¿¹¶œ”œ“t Š…	"	ô&¼ é
+’¢¼"	Š't=2àÔ¨Õ	€
+Ç«ÏÍœ”œ“& Š›"	ö&ş=2ºÈ¨Õ	ø
+¿¿¿½‘œ“2 Šê"	à'Â=2­‡¨Õ	
+¿¿ÄÂ‘¸1 Š„	"	¤'ˆ>3í¼¨Õ	ú
+ÚÁ­¤œ”œ“ˆ ŠÄ	"	Æ'¬=2««¨Õ	€
+¥½ÚÙ‘œ“) ŠÁ"	à%š>3¤ô¨–¶	¹
+¹ªãâ‘¸Ÿ ŠÂ"	è%Ö=2£½¨Õ	€
+»ÃÁœ”œ“+ ŠÂ"	Œ&Î>3Œü¨–¶	¹
+¹ªìë‘¸  ŠÃ"	”&î ò
+’«¼"	ü! ÷
+’°¼"	Ê!Î Û
+’»¼£"	Ú#¾
+ ñ
+’ª¼"	ø ² ö
+’¯¼"	¦!„=2£À¨™	¹
+›Ã
+ÂŸ—Ö ŠÛ"	Œ#ì=2‹÷¨ÙÁ
+	€
+›Ã
+¹¶œ”œ“ Šğ	"	†'€=2ëÁ¨™	Ö
+›Ã
+éÜŸ—¡– Šæ"	ê$ê=2ÎÑ¨ÙÁ
 	¥
-™Á
-ìéœ›µ ‰ô	"	Ô%Ü=2äå¨Ú¿
-	Ñ
-™Á
-¨­œ ‰õ	"	ö%ş=2×Û¨™	ü
-™Á
-¶Ş“‘! ‰à"	–% =2šô¨™	ü
-™Á
-¶™œœÑ# ‰á"	¬%”=2×÷¨™	Ş
-™Á
-ÄŠ“‘ ‰İ"	â%¬=2Óğ¨Ú¿
-	Ş
-™Á
-ƒœ ‰ö	"	&¦=2€¨™	¥
-™Á
-æã›œÑ ‰Ş"	˜&À=2‰ª¨Ú¿
-	ş
-±´ğí››µ ‰°"	Ş&º>3ÏÚ¨™	¥
-™Á
-äá››µØ ‰Ü"	Ü&>3‚Á¨™	Ş
-™Á
-šµœœÑÏ ‰Û"	ä&¦=2’¨Ú¿
+›Ã
+“Ò”Ÿ“ Šø	"	¼%Ä=2ª¨™	î
+›Ã
+¸´Ÿ—¡– Šå"	Â%è=2’Î¨™	ÿ
+›Ã
+é¹Ÿ—Ö  Šç"	%„=2ÆÜ¨™	ÿ
+›Ã
+±Ÿ—Ö! Šè"	œ%=2£„¨™	¬
+›Ã
+³½‘Ö Šã"	Î%„=2ôÒ¨ÙÁ
 	±
-™Á
-Â¾š›µ ‰ì	"	æ'ø<2Šµ¨ÖŒ	œ
-™Á
-™¾
-™¾
-™¾
-: ‰­
-"	ö(X=2öú¨ÖŒ	õ
-å®ÕÒ›šŒ4 ‰‰"	š(€=2Õ¡¨ÖŒ	×
-™Á
-ÎÊš›µ6 ‰Š"	æ(¬<2ó¦¨ÖŒ	œ
-™Á
-™¾
-™¾
-™¾
-9 ‰¬
-"	¤)j<2œõ¨ÖŒ	½
-™Á
-éæ››µ ‰…"	Ô)x<2º¤¨ÖŒ	ı
-°¼ªššŒ ‰ë"	ú)T=2æ“¨ÖŒ	î
-™Á
-ìé››µ! ‰†"	 (¸<2ÖÜ¨ÖŒ	×
-ğŒŸ¢œ›µ ‰"	®*=2œ®¨½
-·	è
-ÚŸûùœœÑf ‰À"	Ú/„>3àõ¨½
-·	è
-±åâ››µ« ‰Í"	ä/æ=2À…¨½
-·	è
-ä ïì››µc ‰¿"	è.Ê=2Â¼¨½
-·	—
-éÁ¹´ššŒ^ ‰İ	"	„.ü=2ğ¨½
-·	—
-™Á
-µ°›šŒa ‰â"	Æ.†>3û¹¨½
-·	è
-Ù”äœœÑ¥ ‰Ê"	ê.À>3ñã¨½
-·	è
-¤üúœ›µ© ‰Ì"	¼/¬>3²×¨½
-·	è
-‰˜ŒœœÑ¨ ‰Ë"	ª/Ì=2ì¨Ú¿
-	ı
-™Á
-»·ššŒ ‰î	"	â(¼=2ˆ²¨Ú¿
+›Ã
+ÃÁ‘¸ Šï	"	˜&ğ=2õ˜¨™	İ
+›Ã
+·ÔŸ—Ÿ“ Šä"	”&´=2±Ä¨ÙÁ
+	±
+›Ã
+¿½œ”¸ Šî	"	´&–=2×»¨ÙÁ
+	æ
+›Ã
+±¬œ”¸ Ší	"	ş&è>3éè¨™	İ
+›Ã
+¦Ä”ÖÜ Šâ"	Ö&’>3Ö¼¨™	¥
+›Ã
+Ôè” •Ó Šá"	ò&®=2ö­¨ÙÁ
+	
+›Ã
+ÃÁœ”¸ Šì	"	œ'¢=2¡‡¨Õ	Â
+›Ã
+ùù‘¸5 Šœ"	(Î=2Ë¨Õ	Š
+˜‘˜²”Ÿ“6 Š"	¾(Ê<2õá¨Õ	€
+»ÃÁœ”œ“; Š"	Œ):<2öì¨Õ	¹
+›Ã
+§³‘Ö< ŠŸ"	è)(<2Ğë¨Õ	Ö
+ˆé¹”Ö Š™"	æ)^=2£³¨Õ	’
+ÚÁ·´œ”œ“9 Š¥	"	‚)=2Î£¨Õ	Ö
+›Ã
+ïî‘¸# Šš"	†(Ô=2Ñ¼¨¿
+¶	é
+Ì ÿÿ”Öh ŠÈ"	ğ/à=2ò¨¨¿
+¶	é
+Ö¡ıı”Ög ŠÇ"	Ê/¢=2š½¨¿
+¶	™
+êÂ´°‘œ“e Š¨	"	ú.ª=2õò¨¿
+¶	š
+Â¶ÄÂ‘œ“a Š„"	¸.ª=2öÎ¨¿
+¶	é
+ë£ôó‘¸_ ŠÆ"	’.ä>3½Ğ¨¿
+¶	é
+ô¤÷÷‘¸¦ ŠÓ"	ü. >3ã³¨¿
+¶	é
+™‰åÏ”¸£ ŠÒ"	Æ.€>3ñÚ¨¿
+¶	é
+º•ª¨”Ö§ ŠÔ"	”/ğ>3€Â¨¿
+¶	š
+Î·×Õ‘¸© Š‚"	Ğ/Š=2ÅÀ¨ÙÁ
+	µ
+›Ã
+¾¼œ”œ“ Šò	"	î(ê=2¯©¨ÙÁ
+	µ
+›Ã
+°§œ”œ“ Šñ	"	Œ)À=2Ôé¨ÙÁ
+	¤
+›Ã
+¸µœ”œ“  Šë	"	è)„=2ˆª¨¿
+¶	é
+››’‘Ö\ ŠÅ"	Ş-Â=2û…¨¿
+¶	é
+™œ‘¸Y ŠÄ"	ª-¤	>3Œ…¨¿
+¶	é
+Æ–•¦‘¸  ŠĞ"	ô-’	>3¼•¨‡¶	Ë
+Ñ—ƒ›”¸Â Šú"	ü-ø>3ÎŸ¨¿
+¶	é
+à¢ıı‘¸¡ ŠÑ"	œ.Ì>3Ìã¨‡¶	
+Î·ÏÍ‘œ“À Šƒ"	¦.Ğ>3Óğ¨‡¶	¤
+º•ğ™‘¸¾ Šù"	¸.>3³×¨‡¶	²
+Æ–ŠŠ‘¸¼ Šø"	Š/¢=2ÃÙ¨™	¹
+›Ã
+ÙÛŸ—¡–
+ ŠÜ"	ø"à=2´›¨™	¬
+›Ã
+—Ã”Ö ŠÚ"	Â#Œ=2ğá¨™	¬
+›Ã
+§ä”Ö  ŠÙ"	Â#¤>3Ï‰¨™	®
+›Ã
+¸´‘Öö ŠŞ"	Ğ$Ş=2¬ì¨™	ö
+›Ã
+‚‰ ™¡– Šİ"	–$Ô=2Ë°¨™	î
+›Ã
+»ÆŸ—¡– Šß"	%‚=2ÂŠ¨™	Ş
+›Ã
+†Ñ‘¸ Š‡
+"	¸%’>3ĞŒ¨™	¥
+›Ã
+–í‘ÖÉ Š…"	¸&Ò>3¢”¨™	¥
+›Ã
+˜ø”Ÿ“Ê Šà"	ú&°>3å€¨‡¶	ò
+œÆ®¥œ”œ“º Š‹
+"	ú/Ô=2•Ş¨¿
+¶	é
+ˆ¦öö‘¸s ŠÍ"	è1¦>3Ùé¨¿
+¶	é
+Ì ”¸² Š×"	ş1ì=2ÿê¨¿
+¶	é
+˜§íì”¸l ŠÊ"	¼0Ô=2½ı¨¿
+¶	é
+Æ––”¸m ŠË"	Ğ0®>3 Ç¨¿
+¶	™
+ôÃ°§œ”œ“¯ Šä	"	ê0ö=2¢¡¨¿
+¶	é
+ô¤ƒƒ”Öp ŠÌ"	†1Ì>3Šá¨¿
+¶	é
+›Ü—”Ö± ŠÖ"	è1’<2Ø…¨¿
+¶	é
+§ŠŠ‘¸u ŠÎ"	2D<2ŞÆ¨¿
+¶	ï
+±È§œœ”œ“w Š¡
+"	Â2=3ãÓ¨¿
+¶	š
+»ÍË‘¸¶ ŠÌ"	Ò2T>3Ë’¨¿
+¶	é
+Ì ŠŠ”¸´ ŠØ"	¶2†=2ìÓ¨¿
+¶	é
+Ç«ÔÒ‘œ“j ŠÉ"	’0>3š”¨¿
+¶	é
+¥¨öö‘¸« ŠÕ"	œ0€>3£–¨¿
+¶	Æ
+±È§œœ”œ“­ Š
+"	Â0¼>3ûí¨ Á
+	¤
+›Ã
+ìë‘¸ø Šü	"	â4ô<2‹á¨ Á
+	ñ
+›Ã
+ËÉœ”œ“ Š¤"	¢5H=2‰¡¨ Á
+	¯
+›Ã
+‘‘”¸ Šœ"	Š5ò=2€³¨ Á
+	Ş
+›Ã
+ãâ‘¸ Š£"	Ş4š>3Äİ¨ Á
+	¹
+›Ã
+Şİ”¸÷ ŠÊ"	è4Š) Ô
+’´	İíèëê¼"	˜5Ü) Ó
+’³	İñéòñ¼"	Ê5ê=2‚ğ¨ Á
+	Ë
+›Ã
+ıÊ” •	 Š›"	€6Œ=2­¨ Á
+	Š
+›Ã
+±ı ™¢˜  Š˜"	Ô6ş=2ğÙ¨ Á
+	Š
+›Ã
+ô ™¢˜ Š™"	¦6´=2¾Ş¨ Á
+	Ë
+›Ã
+˜²Ÿ— • Šš"	6æ) Ğ
+’°	º
+òîé¹¼"	º7®>3³¨«	Ô
+›Ã
+ùù‘¸‡ ŠÙ"	’7î=2íõ¨»¶	û
+ˆùù”¸Y Šÿ"	ö1’  ¾
+…ğŸŸ "	Â5	 Ú
+’º"	¤5ø
+ Ù
+’¹"	‚5Ì  ¾
+„ğŸŸœ "	†6´	=2·Ÿ¨«	¥
+›Ã
+İÜ‘¸& ŠÀ"	¾7ú=2‡Ú¨«	¥
+›Ã
+íì‘¸  Š½"	¸7¦	=2¶î¨«	ˆ
+å¹º·‘œ“" Š¾"	ğ7¤	) Ë
+’«	±êéº·¼"	ü7Ô	# ¾
+†ğ  ›¼"	”7†
+) ¾
+ƒğŸ	œ¼£"	ü7Š) ¾
+‚ğœŸ	œ¼£"	Ò7Ô=2àù¨«	Ô
+›Ã
+æå‘¸# Š¿"	„8Ò=2ñÌ¨«	‚
+›Ã
+şş‘¸ Š¶"	´8Ü=2á¨«	‚
+›Ã
+ì£”Ö Š·"	ê8î) Ò
+’²	Åêé±¬¼"	‚8¢) Ñ
+’±	Åêé´°¼"	’8ª=2ÿæ¨«	‚
+›Ã
+ÏÍ‘¸	 Š¸"	ø8‚=2ªÿ¨«	Î
+›Ã
+ÆÄœ”¸ Š¹"	”9À) Ï
+’¯	ä
+êéĞÎ¼"	º9Ì=2ù±¨«	’
+ôÃµ²œ”œ“ ŠÚ	"	ì9Ş=2ßÒ¨¶	ü
+¥¨ùù‘¸Y Šç"	Ì<†=2‹ô¨¶	¹
+¥¨ìë‘Ö\ Šè"	œ=‚=2¸­¨«	—
+œÆ©Ÿœ”œ“ Š
+"	˜8†,! Í
+’­	“èìÌÊ¼£"	®8¢=2¢¦¨«	€
+å¹º·œ”œ“ Š»"	 8ş,! Î
+’®	“êìøø¼£"	Ò8–=2Ô¨«	—
+œÆª¡œ”œ“  Š
+"	æ8È=2Ş²¨«	²
+›Ã
+şş‘¸ Š¼"	8Ä	=2§–¨«	œ
+›Ã
+›À
+›À
+›À
+ Š´
+"	â8‚	# Ì
+’¬	º
+éè¼"	è8À	=2äÛ¨«	™
+ÍÀ±¬‘œ“ Šì"	¾9²=2¨«	œ
+›Ã
+›À
+›À
+›À
+ Š³
+"	–9ğ=2»ş¨«	Ô
+å¹ÔÒ‘¸ Šº"	†9	,! É
+’©	»
+íéèç¼£"	ø<ê) Ê
+’ª	Şìèéè¼"	ˆ=è=2ºæ¨³Á
+	¹
+›Ã
+€€”Ö Š÷"	²=â=2Èè¨‰¶	
+²¾ÉÇ‘¸Y Šò"	˜?¦
+=2»¥¨š	é
+›Ã
+†Ñ”Ö Šï"	¤<œ=2Î¨š	é
+›Ã
+åÏŸ—Ÿ“ Šî"	Ş<¤=2è×¨š	¹
+›Ã
+ÈÆ‘¸ Ší"	‚=®=2²¹¨š	´
+›Ã
+Á¿‘¸ Šì"	†=º=2¹÷¨³Á
+	¹
+›Ã
+šß”Ÿ“ Šö"	ä=Î>3şŸ¨š	é
+›Ã
+›€‘Öï Šˆ
+"	¦=¤=2Ì…¨š	»
+›Ã
+—õ ™ • Šë"	¾=ì=2“İ¨š	é
+›Ã
+€ØŸ— • Šé"	ø<°=2 ç¨š	é
+›Ã
+õ¤”Ÿ“ Šê"	¢=´=2çø¨³Á
+	é
+›Ã
+Ñ¡”Ö Šø"	à= =2ü¨¨³Á
 	ª
-™Á
-¦—ššŒ ‰ï	"	´)¾=2Çò¨Ú¿
+›Ã
+ª¡œ”œ“ Š‰
+"	’>Ä) È
+’¨	·óéÙØ½
+"	´>ş=2Øñ¨³Á
+	Ü
+›Ã
+ëê‘¸ Šù"	Ü>ğ>3´÷¨³Á
 	±
-™Á
-İÚ››µ ‰ë	"	¾(Ì=2½¨½
-·	è
-»œšœœÑ] ‰¾"	ğ-¢=2Ûù¨½
-·	—
-¹¸³›šŒ[ ‰ò"	¼-ˆ	>3øë¨½
-·	è
-ä üú››µŸ ‰È"	Ü-¾	>3…³¨†·	Ñ
-à•‡…››µÂ ‰í"	ê-Ğ>3¶œ¨½
-·	è
-°ˆÌÂœ›µ¢ ‰É"	´.¤>3è£¨†·	è
-û„Ë¹œ›µÁ ‰ì"	œ.¶>3âú¨†·	ã
-‚Ã«ŸššŒ¿ ‰û	"	².ú>3Š«¨†·	ğ
-¦Æ§˜ššŒ¾ ‰
-"	à.¦=2åĞ¨™	ó
-™Á
-Ï†•¡ğ	 ‰Ö"	Ö"¢=2‰—¨™	¬
-™Á
-ÏËœ›µ ‰Ô"	´#¤=2¦¡¨™	¬
-™Á
-úª“œÑ ‰Õ"	Â#–=2Ü„¨™	Ç
-™Á
-ØÕœ›µ ‰×"	Ì$Ö>3±›¨™	¥
-™Á
-ëÅ››µõ ‰Ø"	Ú$à) ˜Ç
-‹£	¯ëéù÷¯"	Ü%ª=2³»¨™	ë
-™Á
-ÄÁ“Ÿ’ ‰Ù"	”%œ>3¡ß¨™	¥
-™Á
-èÖœœÑú ‰Ú"	ˆ&ì) ˜Æ
-‹¢	¥ğì°Ó¯"	Ü&¼>3Ã­¨†·	ğ
-ÙÀµ°ššŒ¼ ‰Ä	"	À/–=2…÷¨½
-·	ì
-¦Æ§˜ššŒs ‰Ÿ
-"	ü1„=2¥Ÿ¨½
-·	—
-ÙÀ¹´››µq ‰±	"	Ä1ä=2“‘¨½
-·	è
-ô¢óñœ›µm ‰Ã"	ö0ê=2æ„¨½
-·	è
-Ø±œœÑl ‰Â"	à0>3óÀ¨½
-·	è
-¤‘‡«œœÑ¯ ‰Î"	ü0Ô=2²¨½
-·	è
-€£ğí››µp ‰Ä"	®1ˆ>3¸­¨½
-·	—
-°¼Â¾››µ± ‰ê"	²1ô<2Ú¨½
-·	è
-Å…ƒœœÑu ‰Æ"	²2 <2¦ø¨½
-·	è
-¤‡…œœÑt ‰Å"	2b=3Ê­¨½
-·	è
-„šµœœÑ· ‰Ñ"	è20=3º›¨½
-·	è
-‚°áŞ››µµ ‰Ğ"	Æ2l>3®÷¨½
-·	è
-ü‚´œœÑ´ ‰Ï"	–2À=2óË¨½
-·	è
-ÅÉœœÑh ‰Á"	‚0¶>3ƒ½¨½
-·	˜
-ƒ¸ÜÙ››µ® ‰¾"	Ô0š>3ûŸ¨½
-·	ì
-òÂµ°›šŒ¬ ‰ò	"	ˆ0¤<2šÒ¨¡¿
-	î
-™Á
-ÙÖššŒ ‰‘"	–5B<2Èè¨¡¿
-	î
-™Á
-ÑÍššŒ ‰’"	®5R) ˜Ñ
-‹­	¯óì“½¯"	º5ò>3Ò¿¨¡¿
-	ß
-™Á
-Ú‘›œÑô ‰"	Ê4¨) ˜Ğ
-‹¬	Şìèäá¯"	5Â=2ì¨¡¿
-	è
-™Á
-ÌÂœ ‰"	è5Œ=2¶ª¨¡¿
-	ß
-™Á
-ŒŠš›µ
- ‰
-"	à5‚<2öË¨¡¿
-	Ò
-™Á
-ÑÌ“Ÿ’ ‰"	Š6<=2áÄ¨¡¿
-	‡
-™Á
-˜ûŸ–Ÿ’ ‰"	¶6š=2ŞÖ¨¡¿
-	±
-™Á
-æã›šŒ ‰"	œ6Ø>3¹Á¨«Œ	î
-™Á
-ÎÊš›µƒ ‰¹
-"	æ7ü>3¿»¨«Œ	Õ
-™Á
-çä››µ‚ ‰Ğ"	Š7ø=2È¥¨«Œ	ÿ
-™Á
-øö››µ% ‰³"	Ì7ğ  ¼
-…îšš"	 5ü ˜Ø
-‹´"	Ú4ü ˜Ú
-‹¶"	Ä5¢
->3ô ¨«Œ	Ç
-™Á
-ËÇœ›µ ‰Ï"	ö6Ì  ¼
-„îšš™"	ª6Æ	=2±ç¨«Œ	¥
-™Á
-éæ››µ  ‰²"	¢7	=2ŒÖ¨«Œ	¥
-™Á
-ÿ››µ ‰±"	Ö7¬	=2ÛÈ¨«Œ	¥
-™Á
-æã››µ ‰°"	â7Ì	 ˜Ù
-‹µ"	Î6†) ¼
-‚î™™™	—¯"	¾7ø) ¼
-ƒî™™›	—¯"	è7®=2Øâ¨«Œ	–
-¦Æ§˜ššŒ# ‰¡
-"	†8´>3­÷¨«Œ	ø
-ÌµÔĞ››µ„ ‰Ñ"	Œ8è=2ïô¨«Œ	û
-Ğ¿®¢ššŒ ‰­	"	Ğ8Ş) ˜Ï
-‹«	ÌéìÛœ¯"	8œ) ˜Î
-‹ª	Ìéìâß¯"	8´>3öü¨«Œ	Õ
-™Á
-Œ››µê ‰¥
-"	 8ö=2“é¨«Œ	ÿ
-™Á
-‡•››µ
- ‰©"	”9–=2Æş¨«Œ	Õ
-™Á
-Á½››µ ‰ª"	”9Ğ=2Ç†¨«Œ	ÿ
-™Á
-éæ››µ ‰«"	Ê9º=2Í˜¨·	ğ
-›ÅªššŒ[ ‰œ
-"	ò<î=2”å¨·	ú
-š²ÎÊ››µ\ ‰è"	€==2¢†¨·	º
-”™ƒ›œÑ] ‰é"	 =¢,! ˜Ì
-‹¨	”èèÍÉ¯"	º8=2°¨«Œ	¹
-òÂ©ššŒ ‰ê	"	˜8Ø,! ˜Í
-‹©	”éèØÕ¯"	Ş8=2é™¨«Œ	–
-éÁ±©ššŒ ‰	"	Â8ğ=2²˜¨«Œ	³
-™Á
-ß’œ ‰¯"	º8¼	=2Ê¿¨«Œ	ã
-éÁ³¬ššŒ ‰Ş	"	Œ8ä	=2Š¨«Œ	ÿ
-™Á
-À¼››µ ‰®"	Ş8Ú	=2ˆ¨«Œ	×
-ğŒÅ¯œ ‰¬"	¢9–=2¡Õ¨«Œ	¥
-™Á
-ÜÙ››µ ‰­"	‚9î=2Ãí¨«Œ	—
-Ê¾²«›šŒ ‰î"	´9È=2 Œ¨š	è
-™Á
-û”››µ ‰ç"	â<ö) ˜Ë
-‹§	˜íçÅÁ¯"	ú<ò=2ªÓ¨´¿
-	º
-™Á
-äáœ›µ ‰ó"	ª=ä=2¬¨ˆ·	ğ
-òÂ¯£ššŒ[ ‰é	"	Ê?ô	=2ƒ¸¨´¿
-	¬
-™Á
-‡•œ ‰ô"	„?”=2ø¢¨š	è
-™Á
-ˆ¼œœÑ ‰è"	Ê<ˆ=2²İ¨š	µ
-™Á
-ÒÎ››µ ‰æ"	ò<À>3Â¿¨š	×
-™Á
-èå››µò ‰ú	"	„=´=2¸¨š	¶
-™Á
-İÚ›œÑ	 ‰å"	’=æ=2•¨´¿
-	Ç
-™Á
-­£œ›µ ‰ò"	ê=ú=2Í¨š	è
-™Á
-òÆœ ‰ä"	¸=Ş=2úÛ¨š	è
-™Á
-ÙÃœ ‰â"	Ú<º=2Şˆ¨š	è
-™Á
-¾Ôœ›µ ‰ã"	=€=2øÉ¨´¿
-	‰
-‘Ä®¢ššŒ ‰–
-"	Ú=‚) ˜È
-‹¤	Şìè‡«¯"	ş==2çİ¨´¿
-	º
-™Á
-ÿâœ  ‰ñ"	¢>î=2ßÏ¨´¿
-	Ä
-™Á
-ÈÄ››µ ‰¶"	à>è) ˜Ê
-‹¦	ÌìÙ¼¸¯"	ú>Â) ˜É
-‹¥	Ò÷øÃø¯"	¸?Î>3‰Œ¨†·	
-°¼ÄÀššŒº ‰í"	š0¸>3ä¨¨†·	Ñ
-Ğ“Šˆœ›µ¸ ‰ë"	ö0Ì>3÷¨†·	³
-›ğœœÑ¶ ‰ê"	®1ê,! ˜Å
-‹¡	³«ë‡•
-„¯"	°1Ğ>3à¨†·	Ñ
-Ù”ğœ›µ´ ‰é"	¢2â>3¥É¨†·	Ñ
-€£ïì››µ² ‰è"	À2º>3À¨†·	Ñ
-¤ıûœ›µ± ‰ç"	Ğ2ä=2ß·¨†·	ï
-°¼ÅÁ››µn ‰ì"	œ2Ô=2éÃ¨êŒ	³
-™Á
-ù÷››µ ‰•"	ú2Æ=2§î¨êŒ	³
-™Á
-şü›œÑ ‰–"	 3´) ˜Ä
-‹ 	³ïí‚€¯"	À3=2«¨êŒ	÷
-™Á
-¿ñ“ ‰—"	ü3ª>3õ±¨†·	Ñ
-à•Œœ›µ° ‰æ"	î2”=2æÃ¨êŒ	Ô
-›Å¨™ššŒ ‰™
-"	¶3˜=2Æ®¨êŒ	Ô
-›Å¬ ššŒ ‰˜
-"	¶3ğ=2„‡¨êŒ	³
-™Á
-£››µ ‰”"	Ú3ò=2¤³¨†·	
-Ê¾À¼››µk ‰ï"	„3„=2úÿ¨†·	œ
-™Á
-™¾
-™¾
-™¾
-j ‰§
-"	ò3è=2ƒ¨ã
-·	ö
-¹ØÕ››µa ‰¿"	È4¢=2ô§¨êŒ	ª
-™Á
-âß››µ ‰˜"	Ê4”=2®™¨êŒ	œ
-™Á
-™¾
-™¾
-™¾
- ‰µ
-"	Ì4ö=2¥Ò¨êŒ	ª
-éÁ¸³ššŒ ‰Ç	"	„5º=2‹”¨êŒ	®
-‚Ã¨™ššŒ ‰›
-"	²4Â=2®î¨êŒ	³
-™Á
-É›œÑ  ‰“"	š4Ü=2”é¨êŒ	÷
-™Á
-‰ãœœÑ ‰š"	ö4ˆ=2ÑÆ¨êŒ	ª
-™Á
-ÖÓ››µ ‰™"	Â5Š=2«Â¨ã
-·	ö
-æş¾Ô•›µ\ ‰ï"	æ5Â=2ÚØ¨ã
-·	ö
-­§£“›µ] ‰ğ"	¨6¸=2ñ§¨ã
-·	ö
-ÜıÜ“›µZ ‰î"	ê4Œ>3í„¨†·	
-İªËÇš›µœ ‰£
-"	Ø4Œ>3™Ê¨†·	Œ
-ö·ªššŒ› ‰À"	†5ü+  ˜Ã
-‹Ÿ	ÍÙY¥–
-ö¯"	â4ˆ>3å¨†·	º
-ô¢ëè››µ­ ‰å"	5”=2Üª¨†·	³
-„ıŸœ›µf ‰ä"	‚5ô ˜á
-‹½"	è;ì ˜ß
-‹»"	¤;ø ˜à
-‹¼"	Î;¼ ˜Ş
-‹º"	¦;ª=2Âê¨ÛŒ	
-°¼¯£ššŒ ‰á"	:ä=2Ïß¨ÛŒ	³
-™Á
-ŒŠœ›µ ‰Æ"	ü:Ê=2–¾¨ÛŒ	³
-™Á
-ìé››µ ‰ƒ"	ô;¨ ˜Ü
-‹¸"	˜<ø ˜İ
-‹¹"	°<Ø=2¢Ê¨ÛŒ	³
-™Á
-úªœ ‰Å"	Ê<î=2öÑ¨ÛŒ	ü
-å®èå››µ ‰„"	À<ª=2†Á¨ÛŒ	ü
-¤‘Õ§œ›µ ‰Ä"	Ú=º=2 ‡¨ÛŒ	¿
-„©¾››µ	 ‰Ç"	ò8º=2Ïƒ¨ÛŒ	Š
-òÂ®¢ššŒ ‰ğ	"	´9Æ=2¼¼¨ 	¯
-™Á
-ÒÎš›µ ‰›"	´9ì>3î†¨ 	¢
-™Á
-ÊÆ››µù ‰—
-"	 9=2Ô‘¨ 	å
-™Á
-­£“ ‰î"	:ş=2¥î¨ 	Õ
-™Á
-ÿÇ›œÑ ‰í"	’:Ü=2Û¨ 	Õ
-™Á
-õó›œÑ ‰ì"	´:â=2ö©¨ 	º
-™Á
-ê“Ÿ’ ‰ï"	ü9ª>3£¨ 	Õ
-™Á
-çäš›µñ ‰
-"	â:¬=2Å³¨ 	‘
-™Á
-ÖÓ››µ	 ‰ë"	¶:Š=2‰’¨ 	Õ
-™Á
-ûù›œÑ ‰ê"	„;¶=2ŠÌ¨ 	¯
-™Á
-ÓÏš›µ  ‰é"	î;ş=2¶—¨ 	¯
-™Á
-üìš›µ ‰á	"	;Ò=2×ˆ¨ÜŒ	¥
-™Á
-ĞÌ››µ_ ‰€"	–>Ä=2Îş¨ÜŒ	³
-™Á
-ªœ^ ‰ÿ"	¤>Î=2Ãó¨ÜŒ	õ
-ê¶ŞÛ››µ] ‰ş"	Ö>Ò=2î‹¨ÜŒ	º
-™Á
-÷õœ›µV ‰ü"	?–=2åò¨ÜŒ	º
-™Á
-÷õœ›µT ‰û"	Ì?Î=2Àê¨ÜŒ	º
-™Á
-ÿı››µS ‰ú"	ş?ö>3µ¥¨›·	×
-İªÓÏ››µ¡ ‰ä"	®$È!>3¥´¨›·	¤
-É©ÔĞ››µ£ ‰å"	Ä$à!>3ÇÒ¨›·	×
-å®ËÇ››µ¦ ‰æ"	È$">3¨ê¨›·	×
-š²¿»››µ¨ ‰ç"	Ö$¢">3ˆ¨Š·	°
-ê¶ìé››µ ‰ÿ"	¬(¦(=2†Ş¨Š·	°
-à•—ÈœœÑZ ‰ş"	È(Ğ(>3Öÿ¨	¢
-™Á
-Íù“ˆ ‰ƒ
-"	Š'Ö<>3Ğ—¨	¢
-™Á
-®ğœœÑŠ ‰„
-"	Ü'ü=>3ÍÅ¨	°
-™Á
-ê“››µ… ‰‚
-"	¤'ş?>3‘¼¨	—
-™Á
-ü“œÑŒ ‰…
-"	æ'–?>3É¨	¢
-™Á
-½“‘ ‰†
-"	ê(ğ?=2»ä¨†·	œ
-™Á
-™¾
-™¾
-™¾
-d ‰¦
-"	Ú5˜!>3™ü¨†·	ğ
-òÂ¼¸ššŒš ‰ÿ	"	ä6Æ!,! ˜Â
-‹	Ñøëß’
-›¯"	¬6®">3»°¨†·	ğ
-‚Ã´®ššŒ ‰ó	"	ü6Æ#=2ø¨çŒ	õ
-ƒ¸ÒÎ››µ ‰¥"	Ê7„#=2Ïš¨çŒ	º
-™Á
-ŒŠ“œÑ ‰¦"	ü7ˆ#=2’è¨çŒ	œ
-™Á
-™¾
-™¾
-™¾
- ‰«
-"	ì7Ü#=2£Á¨†·	Ñ
-Ù”Œ››µ_ ‰ã"	à7ü$=2Ì‘¨çŒ	˜
-™Á
-ÎÊ››µ ‰¤
-"	´8ò"=2ç¡¨çŒ	Ç
-™Á
-åâœ›µ ‰§"	Œ8ˆ#=2ŸÔ¨çŒ	
-§»¹´›šŒ ‰à"	²8 #=2Èì¨çŒ	õ
-ƒ¸ÖÓ››µ ‰¨"	Ì8¤#=2ëş¨çŒ	ä
-‚Ãåâ››µ ‰
-"	ê8¨#=2ÕÔ¨›¿
-	ö
-™Á
-Šˆœ›µM ‰‡"	ê:š!=2ñç¨›¿
-	ÿ
-™Á
-ıû›Q ‰ˆ"	Ğ:è!=2ùµ¨›¿
-	É
-™Á
-äá››µK ‰†"	;’!=2½Œ¨›¿
-	ö
-™Á
-¼ëŸ–œÑI ‰…"	¬;¦!=2£Õ¨›¿
-	Æ
-™Á
-ôò“›µT ‰‰"	Æ:È"=2Æ‡¨›¿
-	“
-™Á
-ƒœœÑV ‰Š"	ğ:â"=2§·¨›¿
-	¦
-™Á
-¦—ššŒW ‰ù	"	ô:#>3›±¨›¿
-	î
-™Á
-º¶››µŠ ‰²
-"	’;š"=2ó…¨†·	
-œº²«›šŒ^ ‰Ã"	8Ô%=2Öù¨›¿
-	‡
-™Á
-¬œŸ’b ‰‹"	„9Ş%=2Ëı¨›¿
-	µ
-ö·¾ºš›µ^ ‰¸"	Ü9è%=2½İ¨›¿
-	ÿ
-™Á
-ú³œ‘f ‰Œ"	Î9°&=2ù²¨†·	
-ö·Ã¿›šŒ\ ‰½"	°9€(=2–Œ¨›¿
-	¶
-™Á
-¤•ššŒ ‰ø	"	ô;$>3”‰¨›¿
-	Ñ
-™Á
-ÛØ››µ€ ‰û"	’;æ%>3üĞ¨›¿
-	µ
-ö·¶±ššŒ‘ ‰»"	´:À&=2Ì³¨›¿
-	è
-™Á
-¡Éœ‘ ‰ú"	¢:Â'>3 º¨›¿
-	µ
-ö·Á½š›µ¬ ‰¹"	–;î'>3´í¨›¿
-	Ò
-™Á
-ËÇ››µ­ ‰®
-"	Ğ;Æ'=2çİ¨›¿
-	×
-™Á
-û”“B ‰„"	Ü<ş!=2í©¨ÜŒ	Ò
-™Á
-îë››µv ‰×"	”=€"=2æ¤¨ÜŒ	î
-™Á
-ÊÆ››µ ‰Û"	ú=˜!=2ÓÃ¨ÜŒ	º
-™Á
-ŞÛœ›µx ‰Ø"	Ü=Ş!=2”Ù¨ÜŒ	×
-ªš…ƒœœÑz ‰Ú"	ê=ú!=2ùí¨›¿
-	­
-™Á
-¨™ššŒ ‰÷	"	„<æ#=2ú÷¨›¿
-	ü
-™Á
-şœ# ‰ü"	¾<ô#=2ï’¨ÜŒ	Ò
-™Á
-ßÜœœÑu ‰Ö"	=®"=2ëÏ¨ÜŒ	º
-™Á
-†„œy ‰Ù"	Ö=">3‡ü¨›¿
-	Ä
-™Á
-”ò›… ‰ı"	=Ú#=2×¨¨ÜŒ	ş
-İªÑÍ›šŒa ‰"	ø>´ >3ëÙ¨ÜŒ	—
-‘Ä­¡ššŒ€ ‰‰
-"	À>’!=2ŞÛ¨ÜŒ	Í
-œº­¡ššŒ\ ‰ı"	ª?¶ =2˜õ¨ÜŒ	Ç
-™Á
-­£œi ‰‚"	†?ª!=2âá¨ÜŒ	º
-™Á
-ŒŠœœÑr ‰Õ"	Œ?Ü!=2Ìò¨ÜŒ	ş
-‘Ä´®ššŒt ‰‹
-"	ˆ>Ö">3ğ×¨ÜŒ	¶
-‘Ä¯£ššŒ’ ‰Š
-"	È>Ì"=2¯×¨ÜŒ	Ş
-™Á
-‡«œ›µq ‰Ô"	ş>#=2´³¨›¿
-	ó
-™Á
-¸ó• ”7 ‰ƒ"	À?Ú#=2à¾¨›¿
-	³
-™Á
-ê“œ
- ‰ø"	º<Ø%=2ëÄ¨›¿
-	ÿ
-™Á
-ˆ†››µ- ‰€"	ü<†%=2¼Ã¨›¿
-	Ç
-™Á
-ıû››µ( ‰ş"	À=º$=2¯Ò¨›¿
-	±
-™Á
-œí››µ) ‰ÿ"	ø=Ú$>3ıü¨›¿
-	¤
-ö·ÔĞ››µ† ‰º"	ô=Ö%=2±ö¨›¿
-	º
-™Á
-‡«›‘ ‰÷"	à<&=2Í¯¨›¿
-	±
-™Á
-ƒœœÑ ‰ö"	ê<Ò&=2»˜¨›¿
-	Ş
-™Á
-–ä“‘ ‰õ"	¦=¬&=2”Ù¨›¿
-	‡
-™Á
-éı“ ”. ‰"	ò>ª%>3õ¨›¿
-	Ş
-™Á
-ÆÂ››µˆ ‰±
-"	è?š$=2Â¨›¿
-	¥
-™Á
-‹œ0 ‰°
-"	Ì?ö$>3µ„¨›¿
-	¥
-™Á
-êçœœÑ‡ ‰¯
-"	¾?„%=2»‹¨›¿
-	Ç
-™Á
-ÜÍœ‘ ‰ù"	¨: (>3§¨†·	ğ
-‘ÄªššŒ© ‰Œ
-"	Ä;ü*=2Æá¨éº
-	Á
-™Á
-ñÛœœÑ* ‰¾	"	ô8ê/>3ªş¨À
-·	Ø
-òÂ¶±ššŒ  ‰
-"	Î=ğ)=2Ö€¨âŒ	ü
-å®ìé››µ ‰È"	Ş>²)=2Ÿš¨âŒ	ü
-Î‡…œ›µ ‰É"	ü> )=2·‰¨âŒ	ô
-ÙÀ­¡ššŒ ‰ß	"	ä>Ğ)=2»Ø¨âŒ	ü
-å®ãàœ›µ ‰ó"	˜?´)=2Èø¨âŒ	ü
-­§öôœ›µ ‰ô"	À?À)=2îµ¨âŒ	ü
-ñ––¡œ›µ ‰Ê"	¤?â)=2Ğ¯¨âŒ	¥
-™Á
-ï²œ ‰ö"	ä?Š)=2Ö‰¨âŒ	ü
-±´äáœ›µ ‰õ"	Æ?Ø)>3½ò¨âŒ	ß
-™Á
-±©š›µö ‰¸
-"	Ò?ò)>3ëÏ¨âŒ	Ş
-™Á
-ÅÁ›šŒô ‰·
-"	ä?Ô)=2º½¨ÅŒ	³
-”™Âšœ›µe ‰«"	®2Ş3=2Ş–¨ÅŒ	³
-ÙÀ¬ ššŒg ‰€	"	à2ê3=2æ´¨ÅŒ	×
-ô¢úøœ›µQ ‰¤"	„16>3àÿ¨ÅŒ	¤
-­§ıû››µŠ ‰ø"	„1È6=2Åô¨ÅŒ	è
-»œüú››µN ‰£"	¸1ö6=2ï•¨ÅŒ	è
-ÙÀ«ŸššŒM ‰Ã	"	Ê17=2¦ß¨ÅŒ	è
-éÁ©ššŒL ‰ç	"	î1¢7=2ˆÇ¨ÅŒ	Ş
-™Á
-ß’œ›µJ ‰¢"	ì1Ş7=2¹à¨ÅŒ	³
-ĞŠëÅœœÑh ‰¬"	3º4=2Äç¨ÅŒ	³
-¹’‡«œ›µi ‰­"	¨3Ü4=2¾†¨ÅŒ	³
-å®À¼››µa ‰ª"	´3 5=2Ç÷¨ÅŒ	³
-Ìµ¾º››µ` ‰©"	À3¸5=2û”¨ÅŒ	³
-Å‹“›µk ‰®"	ê3Ö5=2‹¨ÅŒ	³
-ô¢‚€œ›µl ‰¯"	ø3ğ5=2º±¨ÅŒ	¤
-İªèå››µH ‰¡"	2Ö7=2½â¨ÅŒ	è
-ĞŠñÛ“œÑU ‰¥"	Ä2 7=2†Œ¨ÅŒ	è
-¹’äœ›µE ‰ "	ğ2º7=2¨ó¨ÅŒ	Ş
-™Á
-°·œœÑC ‰Ÿ"	ô2î7=2ı¸¨ÅŒ	ã
-ÙÀ«ŸššŒB ‰Á	"	†3Ö7=2¿Ğ¨ÅŒ	è
-¹’­£œ›µ@ ‰"	²3Ì7=2‹Á¨ÅŒ	è
-ä‹‚´œ›µ> ‰"	ì3Ö7>3©Ñ¨ÅŒ	¤
-‰˜‹››µ¤ ‰Ì"	ğ5Ä1>3¬ï¨ÅŒ	ã
-ÙÀ©ššŒ« ‰Å	"	¸6º0>3Şõ¨ÅŒ	Ÿ
-™Á
-¨­›§ ‰Í"	œ6ğ0>3ó©¨ÅŒ	°
-üãÄœ›µ¬ ‰Ï"	Ì6¼0>3Á‘¨ÅŒ	¤
-¢¦öô››µª ‰Î"	À6Ö0>3¼€¨ÅŒ	×
-Ù”ğ›³ ‰Ò"	ê6Ô1>3Œã¨ÅŒ	¤
-ñ–Ç¥œœÑ° ‰Ğ"	¬7ä0>3¦ç¨ÅŒ	×
-›æ¨œ›µ± ‰Ñ"	À7œ1>3¤ø¨ÅŒ	’
-ÙÀ³¬›šŒ¯ ‰Æ	"	ì7‚1>3ÉÌ¨ÅŒ	­
-š²İÚ››µÊ ‰Ş"	Ô7æ1>3Û‡¨ÅŒ	Ó
-ÚŸŒŠœœÑÈ ‰Ü"	¾6¢2>3û¨ÅŒ	‘
-™Á
-ÙÖ››µÇ ‰Û"	¾6Â2>3Á¨ÅŒ	‘
-éÁ·²ššŒµ ‰à	"	²6‚3>3œÑ¨ÅŒ	‘
-ÙÀ¯£ššŒ¸ ‰²	"	ê6ì3=2úÒ¨ÅŒ	³
-¹’ÌÂ“] ‰¨"	4Ü6=2¨¿¨ÅŒ	³
-¹’·®“œÑ\ ‰§"	¬47=2Ş™¨ÅŒ	è
-¹’úªœœÑX ‰¦"	†4Æ7=2æ±¨ÅŒ	è
-Šÿ‚×œ›µ< ‰œ"	´4ä7=2’Í¨ÅŒ	³
-ĞŠïÏ“œÑp ‰°"	ì4¶7=2›Ğ¨ÅŒ	ô
-‘Ä§˜ššŒ: ‰’
-"	ş4î7=2Ùı¨ÅŒ	œ
-™Á
-™¾
-™¾
-™¾
-q ‰©
-"	5Ö7=2ƒ€¨ÅŒ	è
-¯€€Ğœ›µ8 ‰›"	¤5î7=2’ó¨ÅŒ	è
-©‡ğºœœÑ7 ‰š"	À5î7>3ÍÜ¨ÅŒ	‘
-™Á
-ª››µ¹ ‰Ó"	˜7À4>3¬å¨ÅŒ	‘
-™Á
-äá››µº ‰Ô"	®7ä4>3Î‡¨ÅŒ	ñ
-ƒ¸ÄÀ››µ½ ‰Õ"	è7°5=2¢¡¨ÅŒ	ô
-‘Ä§˜ššŒs ‰‘
-"	†6Ì7=2•Ô¨ÅŒ	è
-¬“›µ5 ‰™"	Æ6è7=2«¨ÅŒ	è
-¹’ş»œšŒu ‰±"	ø6È7=2™¶¨ÅŒ	è
-Ÿ†¦Ø•v ‰²"	7Ì7=2Àò¨ÅŒ	ô
-Ê¾¹´ššŒ2 ‰Œ	"	œ7ì7=2²¯¨ÅŒ	è
-ÙÀ¹´ššŒ1 ‰À	"	Ì7î7=2¾Ü¨éº
-	Á
-™Á
-‚€œ›µ ‰¼	"	î8Ò0>3Ø·¨ÅŒ	×
-ñ–„‚›œÑÉ ‰İ"	˜8†1>3Ş¨ÅŒ	Ğ
-±èå››µË ‰ß"	¤8ú1>3•”¨ÅŒ	ı
-Ê¾¬ ššŒÌ ‰à"	ê8ö1=2°Î¨éº
-	Á
-™Á
-¦ØœœÑ( ‰½	"	°9´0>3¡Ÿ¨ÅŒ	Ê
-¸¨ÜÙ›œÑÍ ‰á"	â8˜2=2¹„¨éº
+›Ã
+öö‘¸Ê Š¢"	’?Ê>3šŸ¨³Á
+	ñ
+›Ã
+ÓÑ‘¸­ ŠÈ"	 >„>3Êˆ¨‡¶	ò
+¦Ç«¢œ”œ“¹ Šœ
+"	¶0Š>3İ’¨‡¶	Ë
+æ°ÍË‘¸· Š÷"	1˜>3Ìù¨‡¶	ò
+êÂµ²œ”œ“µ Šª	"	ê1Ì>3Æß¨‡¶	Ë
+ô¤ñğ‘¸³ Šö"	Š2 =2ÉÔ¨‡¶	
+»ÑÏ‘¸r ŠÍ"	ì1Ê>3€¨‡¶	
+ÚÁ´°œ”œ“  ŠÃ	"	Î2=2íÏ¨ã
+¶	Ë
+ş¥ñğ‘¸e Šş"	ô2Ö=2Ï—¨ì	ò
+êÂ¶³œ”œ“	 Šİ	"	î2ª=2²³¨ã
+¶	ù
+™œ‰‰ ™¸d Šı"	À3º=2Áƒ¨ì	²
+›Ã
+‰‰”¸ Š§"	¢3–=2¾ï¨ì	²
+›Ã
+ÿÿ‘¸ Š¦"	3Ä,! Ç
+’§	ËèÄÂ
+ï¼"	´2˜=2£ù¨‡¶	œ
+›Ã
+›À
+›À
+›À
+n Š¨
+"	Ô2ø>3î’¨‡¶	Ë
+º•‹‹”¸° Šõ"	’3€=2«®¨ì	Ò
+¦Ç¬£œ”œ“ Š•
+"	Ò3æ=2°ˆ¨ì	²
+›Ã
+……‘¸ Š¥"	ø3æ>3ú‰¨‡¶	¹
+´”ïî‘¸¯ Šô"	ö3¸=2µ¦¨ã
+¶	ù
+’úš ™¸c Šü"	4 =2á¡¨ì	ª
+›Ã
+¨ğŸ—Ÿ“ Š¨"	¢4š=2·®¨ì	ª
+›Ã
+íì‘¸ Š©"	æ4 =2¦á¨ã
+¶	ù
+¦Ç¬£œ”œ“a Š“
+"	5¸=2 ¿¨ì	ª
+Ö¡åä‘¸ Šª"	¤5Ö=2„‰¨ì	œ
+›Ã
+›À
+›À
+›À
+ Š¶
+"	Ü4¤=2×ú¨ì	ª
+›Ã
+ÆúŸ—¡– Š¬"	Ö4˜=2×¨ì	ª
+›Ã
+¹ñŸ— • Š«"	´5¶=2Í”¨ã
+¶	œ
+›Ã
+›À
+›À
+›À
+Z Š¥
+"	¶5ê=2“ô¨ã
+¶	ù
+à§³Ÿ—¸_ Šû"	‚6–=2­®¨ã
+¶	ù
+¼Ÿ—¸\ ŠË"	”6ş>3¾ê¨‡¶	„
+Î·¸µœ”¸® Š€"	Ğ4è>3ìì¨‡¶	¹
+°€€‘Ö¬ Šó"	è4°=2•ï¨‡¶	œ
+›Ã
+›À
+›À
+›À
+j Š¦
+"	˜4¬=2‹ô¨‡¶	
+¿¿º·œ”œ“h Šë"	Ü4¬>3ßŠ¨‡¶	ò
+êÂÃÁœ”œ“ª Š«	"	¢5Î>3£´¨‡¶	ò
+¦Çª¡œ”œ“© Š˜
+"	Î5Ä á
+’Á"	Œ;ˆ Ü
+’¼"	Ú;˜ à
+’À"	ì;´ ß
+’¿"	Ü;æ=2–İ¨Ú	²
+›Ã
+é®”Ÿ“ ŠÓ"	À:Ğ=2êÅ¨Ú	²
+›Ã
+ÅÍ”Ÿ“ ŠÒ"	¢;´=2¹Œ¨Ú	ã
+¦Çª¡œ”œ“ Š™
+"	Ğ;Ø Ş
+’¾"	œ<¢ İ
+’½"	ˆ<”=2¤Â¨Ú	²
+›Ã
+Ê¶”Ÿ“ Š—"	®<–=2ŠÚ¨Ú	ÿ
+’¾©”¸ Š˜"	Ö<=2˜¡¨Ú	ÿ
+’ª¨‘¸  ŠÑ"	ä=Â=2öú¨Ú	¥
+›Ã
+âá‘¸
+ Š•"	ô8È=2Òÿ¨Ú	
+²¾º·œ”œ“ Šÿ"	î9¶>3Şä¨Ÿ	Ş
+›Ã
+æ¢‘¸ù Š­
+"	Ø9Ø=2Ê¨Ú	²
+›Ã
+³½Ÿ—Ÿ“ Š–"	ö:‚=2 †¨Ÿ	±
+›Ã
+Œœ”Ö Šò"	˜:š>3ë¨Ÿ	Ô
+›Ã
+ÒĞ‘¸õ ŠÎ"	²:Ú>3÷Õ¨Ÿ	Ô
+›Ã
+ÂÀœ”¸ô Š¬
+"	¶:æ=2›³¨Ÿ	¹
+›Ã
+“ÒŸ— • Šó"	–:Ä=2Ö¢¨Ÿ	»
+›Ã
+Á ™ • Šğ"	ø:¼=2šÏ¨Ÿ	Ö
+›Ã
+„„”Ÿ“ Šô"	œ:Ä=2ø®¨Ÿ	Ë
+›Ã
+ıı‘Ö Šñ"	‚;æ=2€ß¨Ÿ	‚
+›Ã
+Ü¬” • Šõ"	¸:’=2ö·¨Û	¹
+›Ã
+é¹” •f Š’"	à=ô=2èş¨Û	¹
+›Ã
+èç‘¸` Š"	’>Ô=2Û…¨Û	²
+Ç«ÆÄ‘¸a Š"	À>ä=2œÿ¨Û	Ì
+„Ä²®œ”œ“\ Šö	"	€?â=2„ì¨Û	¤
+Û¸äã‘¸T ŠŒ"	¦?Œ=2„›¨Û	Š
+ù™›’”ÖW Š"	Î?ú>3´˜¨¡¶	¤
+¥¨–‘¸  Šâ"	„$ˆ!>3Ã¶¨¡¶	ö
+Æ–Ÿ§”¸¢ Šã"	®$Ş!>3úÍ¨¡¶	¤
+û±ÊÈ‘¸¤ Šä"	Â$ğ!>3è¨¡¶	Ö
+æ°ÎÌ‘¸§ Šå"	Ğ$š">3€¨¡¶	¤
+‡²ÆÄ‘¸¨ Šæ"	â$¶">3Êê¨‹¶	°
+¹ªÜ—”Ö• Šó"	Â(Ä(>3³Ö¨Œ	¢
+›Ã
+ö„‘¸‰ Š‚
+"	ş&Ì<>3‚ú¨Œ	»
+›Ã
+úïŸ— •Š Šƒ
+"	˜'‚=>3†Ã¨Œ	»
+›Ã
+ î”Öˆ Š
+"	†'>>3¦¸¨Œ	°
+›Ã
+ïî‘¸‡ Š€
+"	²'ì?>3¥¤¨Œ	»
+›Ã
+›€ ™ •Œ Š„
+"	Š(È>=2¾”¨‡¶	ò
+êÂÂÀ‘¸g Š¬	"	º5Ü =2¶¨‡¶	²
+ë£éè‘¸e Šò"	ú5Ò!>3øå¨‡¶	ò
+„ÄÀ¾œ”œ“ Šş	"	ğ6â!=2îİ¨‡¶	
+¿¿º·œ”œ“c Ší"	Î6î"=2Ì÷¨è	½
+›Ã
+şş”¸ Š³"	à7ö"=2ş›¨è	œ
+›Ã
+›À
+›À
+›À
+ Š¤
+"	Ş7¸#=2†¬¨è	ø
+ÚÁËÉ‘¸  Š‚	"	î7¨#=2àÂ¨‡¶	ò
+êÂ¸µœ”œ“a Š¯	"	¨7’$=2ï§¨è	Ä
+›Ã
+Ø×‘¸ Š´"	´8ì") Æ
+’¦	ÄêéÒĞ¼"	Ğ8ğ") Å
+’¥	¹ñéØ×¼"	¤8‚#=2Æ…¨è	ş
+±È§œœ”œ“ Š›
+"	†8ä#=2¿Ä¨è	ø
+Å¹¶œ”œ“
+ Šõ"	ğ8#=2äé¨è	ù
+›Ã
+Ü—”¸ Šµ"	è8Ø#=2î¬¨›Á
+	ù
+›Ã
+ÅÍŸ—¸I Š"	ò:Œ!=2Ûó¨›Á
+	²
+›Ã
+ôóŸ—ÖK Š"	ì:à!=2¶ˆ¨›Á
 	¨
-™Á
-ÙÖ››µ ‰»	"	À92=2ÈÓ¨éº
-	ü
-™Á
-Ò››œÑ ‰º	"	ò9ì2>3¬Â¨ÅŒ	ı
-ÙÀ§˜ššŒÎ ‰â"	è9Ğ3=2ùè¨éº
-	§
-™Á
-­£›œÑ
- ‰·	"	Ü:®2=2ìÜ¨éº
-	»
-™Á
-ÌÈ››µ	 ‰¶	"	ò:Ô2=2¦½¨éº
-	ü
-™Á
-‡«œ›µ ‰¹	"	¢:Â3=2×‘¨éº
-	ü
-™Á
-‹‰œœÑ ‰¸	"	ì:œ3=2ãÑ¨éº
-	§
-™Á
-‰‡›œÑ ‰µ	"	Œ;„3>3¶ğ¨ÅŒ	³
-¹¹´ššŒÆ ‰Ú"	‚8ä4>3Š–¨ÅŒ	…
-¦Æ§˜ššŒÅ ‰¢
-"	â8Ú5>3ˆµ¨ÅŒ	ı
-ê¶ÈÄ›šŒÄ ‰Ù"	‚9æ5>3ï—¨ÅŒ	Ñ
-ğ¯èåœ›µŸ ‰Ë"	˜8à6>3¨Õ¨ÅŒ	ã
-ÙÀ°¤ššŒ ‰³	"	 8²7=2Êİ¨ÅŒ	è
-¹’ÙÃ“œÑz ‰³"	 8ä7>3¹¨ÅŒ	õ
-İª›—œœÑ¾ ‰Ö"	Ô8‚7>3ËÜ¨ÅŒ	ô
-İª½¹››µœ ‰Ê"	ö8Ö7>3¶•¨ÅŒ	ˆ
-ê¶¶±ššŒÃ ‰Ø"	´9’6>3•Ê¨ÅŒ	ô
-ê¶ÅÁ››µ› ‰É"	‚9¬7=2ñ“¨ÅŒ	è
-„©¾“œÑ~ ‰´"	š9è7=2•©¨ÅŒ	è
-ĞŠÜ“ ‰µ"	ä9Ü7=2Ô·¨ÅŒ	œ
-™Á
-™¾
-™¾
-™¾
-' ‰¨
-"	ğ9ú7>3îÿ¨ÅŒ	¤
-™Á
-ÖÓ›œÑ¨ ‰´
-"	À:”4>3ô÷¨ÅŒ	è
-å®Ã¿›šŒÏ ‰ã"	º:Ú4>3†Ñ¨ÅŒ	Ğ
-™Á
-¡åœœÑ¦ ‰ú"	Ğ:4>3§¼¨ÅŒ	Ş
-™Á
-“½œœÑ¥ ‰ù"	ø:ê4>3á¾¨ÅŒ	º
-›ıŸœœÑÀ ‰×"	¸:ş5>3«Œ¨ÅŒ	º
-ô¢ğí›œÑĞ ‰ä"	º;Î5>3Ñ£¨ÅŒ	‡
-ì¡õóœ›µ™ ‰È"	Ö;è5>3Õ¤¨ÅŒ	º
-š²ÛØ››µÑ ‰å"	ô;Æ5>3ˆ¥¨ÅŒ	
-òÂµ°›šŒš ‰ñ	"	Ğ:®6>3£º¨ÅŒ	è
-ç‚Àß• ‰¶"	¦:ä7>3éØ¨ÅŒ	è
-¥³ĞÌ››µ‚ ‰·"	„;€8=2Ê£¨éº
-	Ï
-™Á
-ÊÆ›šŒ ‰´	"	ö=È0>3ä¨ÅŒ	¼
-ç‚ûöœ× ‰ê"	Ì<æ3>3Œè¨ÅŒ	è
-¢¦÷õ››µ§ ‰û"	„=ü2>3¾Í¨ÅŒ	¶
-š²àİ››µÚ ‰ë"	Â=à3>3íã¨ÅŒ	º
-Ù”›—œœÑÛ ‰ì"	Ô=€4>3ëŸ¨ÅŒ	œ
-™Á
-™¾
-™¾
-™¾
-Ò ‰ª
-"	š<Æ5>3Å¨ÅŒ	õ
-å®ÍÉ››µ˜ ‰Ç"	¸<æ5>3—ğ¨ÅŒ	Ò
-”™Ò›œœÑÜ ‰í"	à=”4>3®‹¨ÅŒ	ü
-¤‘æ¨œœÑİ ‰î"	ö=Ş4>3…ô¨ÅŒ	Ç
-ä‹Ï°š›µ— ‰Æ"	ˆ=ô5>3¿’¨ÅŒ	ü
-ĞŠÙÃœœÑÖ ‰é"	Â=Š5>3œÏ¨ÅŒ	õ
-ê¶×Ô››µÓ ‰æ"	Ø=ş5>3ñú¨ÅŒ	ü
-±´ÙÖ››µÕ ‰è"	ú=ü5>3ÀŞ¨ÅŒ	‡
-İª×Ôœ›µ– ‰Å"	À=6>3ÑÚ¨ÅŒ	Ç
-üÙÃœ›µÔ ‰ç"	ö=’6>3¶ª¨ÅŒ	ü
-ĞŠ‚×“œÑŞ ‰ï"	>¶5>3º¨ÅŒ	ü
-±´ìé››µß ‰ğ"	‚>Ò5>3ŞÆ¨ÅŒ	Ò
-”™Ÿ¢œà ‰ñ"	¸>Î5>3¨ÅŒ	Ç
-ô¢òïœ›µª ‰ü"	Â>À5>3Ç¤¨ÅŒ	º
-¢¦ëèœœÑá ‰ò"	°>º6>3©¨ÅŒ	º
-¢¦æãœ›µ• ‰Ä"	>Î6>3Ğ²¨ÅŒ	Ë
-š²ËÇ››µâ ‰ó"	Ì>¾6>3‚¨ÅŒ	Ç
-Ÿ†ˆ¼“œÑ” ‰Ã"	Â>ä6>3÷Ã¨ÅŒ	í
-‘Ä°¤ššŒØ ‰
-"	¸>º7>3 ï¨ÅŒ	ü
-ÚŸƒœ›µ’ ‰Â"	È> 7>3ëÀ¨ÅŒ	ô
-å®¿»›šŒ ‰Á"	Ê>à7>3Òè¨ÅŒ	è
-ĞŠ¬Êœ›µ‹ ‰¾"	Ä>€8>3°Â¨ÅŒ	Ç
-¯€™Òœã ‰ô"	Š?ğ6>3Áœ¨ÅŒ	ü
-ô¢†„œ›µ ‰À"	?¤7>3¥‘¨ÅŒ	è
-ç‚–ä“œÑ ‰¿"	¦?Ø7>3“Ù¨ÅŒ	ß
-İªÜÙ››µ­ ‰³
-"	ì?†7=2‚Ü¨ÅŒ	è
-š²ÒÎ››µ
- ‰"	Ê?æ7=2‘Š¨ÅŒ	è
-ÈÈËœœÑ/ ‰˜"	ˆ8†8=2èâ¨ÅŒ	°
-¾üóú“, ‰—"	Î8¢8=2´Ì¨ÅŒ	è
-š²ÏË››µ* ‰–"	Œ9†8=2¤ù¨ÅŒ	è
-Ù”ê“œ›µ# ‰•"	Î:Š8=2§ç¨ÅŒ	Ş
-™Á
-­£œœÑ" ‰”"	Ğ:Ê8=2•·¨ÅŒ	†
-›Å©ššŒ ‰•
-"	š;¦8=2›‹¨ÅŒ	è
-Šÿ¯Ù“œÑ ‰“"	´;°8>3ö¨ÅŒ	è
-ê¶³¬ššŒƒ ‰¸"	Ú; 8>3à€¨ÅŒ	è
-ç‚öè“„ ‰¹"	ú;¨8=2ñí¨ÅŒ	Ÿ
-™Á
-Œ››µ ‰’"	ô;ä8>3ê—¨ÅŒ	×
-ô¢£“œÑ† ‰º"	ª<œ8>3ô­¨ÅŒ	è
-„¯¿“œÑ‡ ‰»"	Ô<°8=2Ì¨ÅŒ	è
-éÁ³¬ššŒ ‰æ	"	ô<Î8>3…Á¨ÅŒ	è
-ĞŠäÎ“ˆ ‰¼"	°=¢8>3©Å¨ÅŒ	è
-”™–¡“›µ‰ ‰½"	Ê=š8=2Š¬¨ÅŒ	è
-ÙÀ´®ššŒ ‰¿	"	ò=°8=2Óã¨ÅŒ	ô
-éÁ°¤ššŒ ‰è	"	>¦8=2Õõ¨ÅŒ	è
-¯€€Ğ“ ‰‘"	Œ?„8=3ÿ¦œ·	À
-Å¿»ššŒ  ‰ "	V‚@=2Äé¦‡·	Ò
-ô¢õó›œÑ^ ‰œ"	˜æ@=2ƒë§àŒ	Ş
-°›‰‡œœÑq ‰„	"	¼¦@=2ÙÖ§àŒ	Ş
-±ØÕ››µo ‰ƒ	"	¼¶@>3Ó§àŒ	º
-ö·¿»››µ ‰‹	"	’ü@=2èø§àŒ	Ş
-ÿ—ê“œœÑr ‰…	"	Öœ@=2‘¦§àŒ	
-°¼¯£ššŒk ‰‚	"	Øş@>3åş§‹â
+›Ã
+İÜ‘ÖH ŠŒ"	¬;!=2”‰¨›Á
+	²
+›Ã
+Œœ”Ÿ“L Š"	„;Ş!=2¾ò¨›Á
+	’
+›Ã
+íì”œ“T Š’"	à:Ú"=2ğë¨›Á
+	Ó
+›Ã
+õ¤Ÿ—ÖW Š“"	œ:¨#=2ª¶¨›Á
+	í
+›Ã
+ĞÎœ”¸N Š‘"	”;"=2¢¢¨›Á
+	í
+›Ã
+ÍËœ”¸M Š"	’;"=2§ğ¨›Á
+	‚
+›Ã
+”Öb Š–"	ú8¸%=2õÈ¨›Á
+	²
+›Ã
+¾©”Ÿ“` Š•"	Ä9’%=2¯ğ¨‡¶	ò
+êÂº·œ”œ“] Š°	"	¾8®&=2‚û¨›Á
+	±
+›Ã
+Ü—‘Öh Š—"	ş9Ü&=2İÓ¨›Á
+	’
+›Ã
+ïî”¸[ Š”"	Ö:æ$>3Ÿ¨›Á
+	Ë
+›Ã
+ìë‘¸† Šÿ"	¬;¾%=2òÛ¨›Á
+	¦
+›Ã
+¦›œ”œ“ Šù	"	Â;–%=2ïÇ¨›Á
+	é
+›Ã
+„„‘¸ Šş"	®:¸'=2ˆ¼¨›Á
+	®
+›Ã
+µŸ‘Ö Šı"	ş;ö&>3•Ñ¨›Á
+	Í
+›Ã
+êé‘¸¯ Š®
+"	¾;Ô'=2Âõ¨›Á
+	Í
+›Ã
+Œœ”¸B Š‹"	¦<Ò!=2Ñ­¨›Á
+	Í
+›Ã
+¾©Ÿ—Ÿ“? ŠŠ"	ú<ü!=2…™¨Û	˜
+ôÃ®¥œ”œ“} Šê	"	²=ø!=2¤Ç¨Û	â
+ôÃ«¢œ”œ“ Š­	"	ø=¶!=2¬ƒ¨Û	İ
+›Ã
+Şİ‘Ö~ Šß"	æ=È!=2œ‘¨›Á
+	ö
+›Ã
+—ù ™¡–> Š‰"	Ø<"=2÷ı¨›Á
+	‹
+›Ã
+¥šœ”œ“ Šú	"	˜<ø#=2©Ç¨›Á
+	ÿ
+›Ã
+¯Å”Ö& Š€"	è<ú#=2µ¢¨›Á
 	¤
-™Á
-íêš›µå ‰Í"	œ°@>3í¤§‹â
+ôº¹¶œ”¸< ŠÇ"	œ=Ş"=2Îƒ¨Û	Â
+›Ã
+üü”Ÿ“u ŠŞ"	Ò=Æ"=2âì¨Û	ã
+±È§œœ”œ“g Š”
+"	ª>œ =2ƒ˜¨Û	×
+„Ä¹¶œ”œ“d ŠŞ	"	Ğ>Æ =2€Ù¨Û	ñ
+›Ã
+èç‘¸i Š“"	à>š!=2¶›¨Û	¹
+›Ã
+ƒƒ‘¸c Š‘"	?Ò =2Êñ¨Û	Â
+›Ã
+ÿÿ‘¸k Š”"	¦?¦!=2Óç¨Û	¹
+›Ã
+Ñ¡”Ÿ“s Šİ"	‚?ì!=2¹Ø¨Û	¹
+ôÃ­¤œ”œ“t Š£	"	Ö>¤"=2ˆ¨›Á
+	ö
+›Ã
+¬ì ™¢˜; Šˆ"	>„#=2ÙÌ¨›Á
+	Š
+›Ã
+ˆˆ”Ö9 Š‡"	š?Ê#=2Ğ®¨›Á
 	¤
-™Á
-ìé››µã ‰Ë"	¨²@>3÷É§‹â
+›Ã
+¥šœ”œ“ Šû	"	´<ª$=2ıÂ¨›Á
+	²
+›Ã
+º•”Ÿ“ Šü"	°<è%>3Š’¨›Á
+	ñ
+›Ã
+¨“‘Ö‰ Š"	¢= $=2ï¿¨›Á
+	±
+›Ã
+”Ÿ“, Šƒ"	–=€%>3à«¨›Á
+	ñ
+›Ã
+şş‘ÖŠ Š‚"	¼=Œ%>3¥ö¨›Á
+	Í
+›Ã
+ÙØ”¸‹ Š¯
+"	ú=ò%>3Ï¨›Á
+	İ
+›Ã
+ğï‘¸ë Š©	"	Ì<Ú&=2½ö¨›Á
+	Â
+›Ã
+©éŸ—¡– Šû"	=†&=2Àß¨›Á
+	–
+›Ã
+ÅÍ”Ÿ“ Šú"	Ê=–&=2ú¡¨›Á
+	¹
+›Ã
+È–”Ÿ“7 Š†"	Ö?„$>3¨¨›Á
+	İ
+›Ã
+ÉÇ”¸Œ Š°
+"	ô?”$=2Éû¨›Á
+	Ö
+›Ã
+Ò«Ÿ—Ö/ Š„"	˜?Œ%=2ùš¨‡¶	
+¥½ÅÃ‘œ“Z Šé"	Ò9À(>3´Í¨›Á
+	´
+ôºÁ¿œ”¸® ŠÆ"	à:ˆ(=2×”¨ë¼
 	¤
-™Á
-óñœ›µâ ‰Ê"	À¾@>3¯¼§‹â
-	¥
-™Á
-èåœœÑä ‰Ì"	–Ü@>3ê»§‹â
-	¤
-™Á
-àİœ›µá ‰É"	¼Ğ@>3¬­§‹â
-	¤
-™Á
-ıûœ›µà ‰È"	ÈÌ@>3ƒı§‹â
-	¤
-™Á
-»·›šŒŞ ‰Æ"	ÜÒ@>3Ó‹§‹â
-	¤
-™Á
-ÇÃ››µß ‰Ç"	Úà@>3’ã§‹â
-	¤
-™Á
-ÑÍ“œÑİ ‰Å"	èØ@>3ËÅ§‹â
-	ª
-™Á
-ëè“œÑÜ ‰Ä"	ìî@>3€ §‹â
-	ª
-™Á
-ÙÖœ›µÛ ‰Ã"	ŒÎ@>3ö“§‹â
-	Õ
-™Á
-ØÕš›µÚ ‰Â"	†ô@>3¾â§‹â
-	Á
-™Á
-‚´“œÑÙ ‰Á"	ºî@>3ƒò§‹â
+›Ã
+º·œ”œ“% Šº	"	”8Ì/=2Ô¾¨ë¼
+	¬
+›Ã
+ñğ”¸  Š®	"	¸;”,>3­é¨Â
+¶	×
+¦Çª¡œ”œ“Ÿ Šš
+"	Æ<¼*=2Û™¨á	ÿ
+¯©øø‘¸ ŠÔ"	â>)=2¿Æ¨á	ÿ
+ôÃ¸µœ”œ“ ŠÛ	"	ö>¾)=2×·¨á	ÿ
+¸µÖÔ‘¸ ŠÕ"	ş>Ğ)=2âê¨á	ÿ
+æ°ßŞ”¸ Š†"	¶?¨)=2Ú×¨á	ÿ
+å¹äã”¸	 ŠÖ"	²?Ö)>3µÀ¨á	İ
+›Ã
+ÒĞ‘¸ï Š¸
+"	²?ì)=2Ä¨á	Â
+›Ã
+±”Ö Š‡"	ğ?¢)>3¸Ø¨á	İ
+›Ã
+ÜÛ”¸÷ Š¹
+"	Ş?Ü)=2Ëş¨á	ó
+±È°§œ”œ“ Š 
+"	è?È)=2Î–¨ë¼
+	ñ
+›Ã
+ÏÍ‘¸ Š±	"	¬<à-=2É‘¨À	²
+êÂ¯¦œ”œ“f Šô"	Æ2€4=2Í…¨¸¡	¹
+›Ã
+‰‰”¸  ŠÏ"	˜0š4=2ä†¨À	¤
+Û¸Ø×‘¸N Š£"	’1´6=2âè¨À	Ö
+ôÃ©Ÿœ”œ“M Šæ	"	š1Ò6=2Õã¨À	é
+ôÃ§œœ”œ“K Šé	"	1„7=2àÓ¨À	œ
+›Ã
+›À
+›À
+›À
+Q Š±
+"	Ø1‚7>3Ê™¨À	¤
+Å©Ÿœ”œ“ ŠŠ
+"	ú1¾7=2°‘¨À	²
+êÂ¯¦œ”œ“e Šñ"	à2š4=2ø›¨À	²
+Á‹êÈŸ—Ÿ“d Š¬"	’3ä4=2ùŠ¨À	²
+Ñ—§³Ÿ—Ÿ“c Š«"	ª3Š5=2óŠ¨À	²
+ƒš‡¥Ÿ—Öl Š­"	Â3œ5=2Ñî¨À	²
+å¹ÃÁ‘¸` Šª"	Î3Î5=2¨Û¨À	²
+Ñ—„°Ÿ—Ö^ Š©"	â3ş5=2½Í¨À	é
+ôÃ«¢œ”œ“F Šå	"	”2¨7=2‰…¨À	ğ
+œÆ­¤œ”œ“G Š—
+"	¸2Ä7=2Íı¨À	é
+ú„°”¸D Š¢"	Ò2²7=2–í¨À	İ
+›Ã
+ù¯‘¸B Š¡"	È2ä7=2Üã¨À	é
+½ŸŒŒ”¸U Š¤"	ˆ3¨7=2“Ö¨À	é
+¿‚–ËŸ—Ö@ Š "	”3Â7=2’û¨À	é
+¢’Â”¸V Š¥"	È3¸7>3ó¬¨À	ı
+Åª¡œ”œ“¬ Šõ	"	€6ä0>3„Ì¨À	»
+©úæŸ— •¥ ŠÆ"	„60>3Ñö¨À	°
+Á‹·Ô”¸¨ ŠÇ"	’6à0>3´§¨À	¤
+¯©ÕÓ‘¸ Šã	"	¸6Î0>3©¨À	Ö
+™œ€€”¸­ ŠÉ"	ö6œ0>3àœ¨À	¤
+½Ÿ‘¸« ŠÈ"	Ø6Î0>3Šš¨À	’
+êÂ­¤œ”œ“® Š½	"	ˆ7º0>3Å»¨À	¹
+ß˜‰‰‘¸¯ ŠÊ"	ø7Ê0>3Ü›¨À	Ö
+ß˜Ü—”ÖÊ Š×"	7è1>3ÿØ¨À	ú
+êÂ¬£œ”œ“Ë ŠÀ	"	ú7¼1>3©¨À	ú
+êÂ®¥œ”œ“Ì Š¾	"	ö7Ü1>3©Ú¨À	Ã
+±È§œœ”œ“³ Š¢
+"	”6Ø2>3³‘¨À	Ö
+§“ì£”ÖÉ ŠÖ"	Ş6‚2>3›¬¨À	
+›Ã
+‚‚‘¸¶ ŠË"	¸6¢3=2¯¨À	²
+½Ÿ”¸o Š®"	4–6=2ÍÃ¨À	²
+Ñ—ª¨Ÿ—Ö\ Š¨"	˜4ò6=2¦«¨À	²
+ƒšæ¢Ÿ—ÖZ Š§"	¶4®7=2ò«¨À	é
+¢åÏŸ—¸< ŠŸ"	”4Ü7=2²Å¨À	²
+İ„ŞŸ—Ÿ“q Š¯"	È4˜7=2ÈŸ¨À	é
+†‡†Ñ”ÖY Š¦"	Ä4Ğ7>3ÙÃ¨À	Ö
+¸µÍË‘œ“ Š‘
+"	ş4ş7=2ÄÜ¨À	œ
+›Ã
+›À
+›À
+›À
+: Š©
+"	’5î7=2Ó±¨À	÷
+œÆ§œœ”œ“s Š
+"	Ş5Ò7=2îÙ¨À	é
+úÜ¬”¸7 Š"	ô5ê7>3­­¨À	İ
+ˆ¦ñğ”Ö¢ ŠÅ"	Œ7ô4>3üœ¨À	Â
+ê†¼åŸ—Ÿ“¡ ŠÄ"	¶7¼5>3Íõ¨À	ô
+»ÏÍ‘¸» ŠÌ"	ü7ª5=2¤Æ¨À	é
+¢ÍÕ”Ö6 Š"	6è7=2«š¨À	é
+ƒšÈ–”¸u Š°"	à6Æ7=2“¯¨À	é
+ä…øÀ”Ö4 Šœ"	ì6è7=2Ê¡¨À	é
+ä…ÕÇŸ—Ö3 Š›"	‚7ì7=2Ä¨À	é
+¢’–¼Ÿ—Öx Š±"	Â7Ğ7=2‡‡¨À	é
+Ÿ³ÖÔ‘¸0 Šš"	ä7ö7=2şÄ¨ë¼
+	ÿ
+›Ã
+»¹œ”œ“ Š¹	"	æ8ì0>3¤²¨À	€
+êÂ«¢œ”œ“Í Š¿	"	ª8Ì1>3É†¨À	€
+ÍÀ±¬œ”œ“Î ŠØ"	Ö8È1=2Ë¼¨ë¼
+	½
+›Ã
+ñê”Ö) Š»	"	9ˆ0=2‰±¨ë¼
+	½
+›Ã
+ë”Ö Š¸	"	ˆ9†1>3çÂ¨À	€
+ôÃ­¤œ”œ“Ï Šâ	"	€9Ò2>3Ë¼¨À	Â
+ÄƒÍÕ”Ÿ“Ğ ŠÙ"	¦9Ò2>3•Å¨À	µ
+Ÿ³äã‘¸Ñ ŠÚ"	Ò9®3>3¯Ü¨À	¹
+Ÿ³ÜÛ‘¸Ò ŠÛ"	ğ9ô3=2ø‡¨ë¼
 	º
-™Á
-ÈÄ››µç ‰Â"	Èü@>3š§‹â
-	Õ
-™Á
-ôò››µ× ‰À"	’	î@>3õí§‹â
-	Ş
-™Á
-àİœ›µÕ ‰¾"	¼	ê@>3Ä—§‹â
+›Ã
+¾¼œ”œ“ Š´	"	Ä:ö2=2ìÏ¨ë¼
+	ÿ
+›Ã
+õ¤”Ö Š·	"	†:œ3=2©’¨ë¼
+	ÿ
+›Ã
+ª¨”Ö Šµ	"	È:–3=2â¥¨ë¼
+	ÿ
+›Ã
+Ò«”Ö Š¶	"	ş:¸3>3•ß¨À	²
+å¹ÃÁœ”œ“È ŠÕ"	š8Ò4>3«Õ¨À	²
+›Ã
+‡¥”ÖÇ ŠÔ"	â8¢5>3şş¨À	¹
+Æ–ƒ›”¸Ä ŠÑ"	Ò9ğ4>3Å‹¨À	¹
+Æ–å˜‘ÖÅ ŠÒ"	Ò9È5>3õ¤¨À	²
+›Ã
+Ÿ§”Ÿ“Æ ŠÓ"	î8¢6>3Ãó¨À	Ë
+û±ûû”Ö ŠÃ"	ª8†7=2É÷¨À	é
+ƒšª¨”¸| Š²"	²8è7>3‹û¨À	â
+ÚÁ¹¶œ”œ“œ Š¤	"	Î8¾7=2©‘¨À	é
+ƒšÒ«”Ö~ Š³"	ø8î7>3°œ¨À	¹
+ƒšıı‘¸½ ŠÍ"	¦9Î6>3È¨À	Š
+Û¸ÉÇ‘¸› ŠÂ"	Œ9Ô7>3æ÷¨À	œ
+›Ã
+›À
+›À
+›À
+€ Šª
+"	¼9â7>3Ñ»¨À	é
+æ°×Õ”¸ Š´"	ú9Ş7>3ã¨À	€
+ÍÀ²®œ”œ“Ó ŠÜ"	ˆ:‚4>3ûø¨À	€
+ÍÀ°§œ”œ“Ô Šİ"	¨:º4>3ı¨À	¤
+›Ã
+²®‘¸« Šµ
+"	Ä:˜4>3¸¨À	Ê
+›Ã
+Éæ”Ö© Šî"	Ş:¾4>3åŞ¨À	¹
+å¹æå‘¸Ã ŠĞ"	„:Ú5>3·Ê¨À	â
+å¹ÒĞ‘œ“Á ŠÏ"	Ä:Ü5>3ş¦¨À	Š
+ë£‡‡”Öš ŠÁ"	¼;ì5>3Ë™¨À	œ
+›Ã
+›À
+›À
+›À
+Û Š«
+"	Ö;ø5>3Á±¨À	µ
+ô¤ıı‘¸¿ ŠÎ"	‚: 6=2¯Ÿ¨À	é
+¢’õ¤‘¸& Š–"	Š:ú7=2é†¨À	é
+™œ……”¸$ Š•"	¨:ş7=2Œ¥¨ë¼
+	É
+›Ã
+ÓÑ‘¸ Š²	"	Ô=Š0>3ÖÓ¨À	¹
+êƒ›‘Öª Šï"	ğ<Ü2>3ç·¨À	Á
+¥¨‰‰‘¸Ø Šà"	ş<ì3=2œÕ¨ë¼
+	¹
+›Ã
+€€‘Ö Š³	"	Ê=Æ2>3 Ö¨À	é
+æ°„„‘¸Ù Šá"	Ê=ò3=2®á¨ë¼
+	§
+¦Ç§œœ”œ“ Š£
+"	¶>Ú1>3×¨À	Â
+©Š»”Ö™ ŠÀ"	ˆ<ä5>3¥µ¨À	ø
+å¹ĞÎ‘¸Õ ŠŞ"	Ú<Ä5>3ıó¨À	é
+¢’ ”ÖÚ Šâ"	è=À4>3è€¨À	ô
+å¹ÒĞ‘¸­ Š’
+"	î=ö4>3Æå¨À	â
+êÂ¯¦‘œ“Ö ŠÁ	"	¨=ä5>3Ë‡¨À	ÿ
+êóÉŸ—Ö× Šß"	Ì=5>3Ò¨À	·
+Û¸ĞÎ‘¸¨ Ší"	â=Æ5>3øÚ¨À	¹
+¥¨íì”Ö˜ Š¿"	ª=‚6>3™º¨À	¹
+à¢ƒƒ”Ö— Š¾"	Ú=¢6>3Ò°¨À	¹
+ô¤ôó”¸– Š½"	ş=²6>3ÿ¨À	ÿ
+’ÀµŸ—¸Ü Šã"	¤>Š5>3¾Û¨À	ÿ
+æ°ğï”¸Ş Šå"	>è5>3äï¨À	Š
+Û¸ÇÅ‘œ“ß Šæ"	¶>€6>3Ö»¨À	ÿ
+››’”¸İ Šä"	À>è5>3£¢¨À	¹
+ô¤ñğ”¸• Š¼"	Š>Ä6>3ü¨À	Â
+ƒš–œ”¸” Š»"	¤>è6>3Õ÷¨À	×
+ôÃÀ¾‘œ“à Šç	"	ğ>–6>3“¬¨À	Â
+íÿñêŸ—Ÿ“á Šç"	ê>Ú6>3åÉ¨À	Š
+Ü¬€€”Ö‘ Š¹"	¦>Ğ7>3™Õ¨À	ÿ
+ô¤ˆˆŸ—¸’ Šº"	Î>º7>3É¶¨À	ÿ
+æ°äã”¸ Š¸"	Ş>Ú7>3Òª¨À	ÿ
+ª´ĞÎ‘¸ Š·"	ü>Â7>3û®¨À	Â
+ƒš¨“”Öç Šì"	ø?Ö6>3Á¨À	Â
+ß˜È–”Öâ Šè"	´?Œ7=2Ìö¨À	é
+Óş°àŸ—Ÿ“ ŠŠ"	°?ú7>3µÇ¨À	é
+ôÃ®¥œ”œ“ã Šè	"	â?–7=2üà¨À	é
+¢†Ñ”¸	 Š‰"	è?Ê7=2ò¨À	é
+ä…øÀ”¸. Š™"	¬8–8=2ñÔ¨À	»
+¸ü…‡¡š •+ Š˜"	î8–8=2·¾¨À	é
+ÓşÙÛ‘¸) Š—"	¦9„8=2Áâ¨À	é
+Óş°àŸ—Ö" Š”"	î:–8=2•Õ¨À	é
+¿‚óÉ”œ“! Š“"	„;œ8>3›˜¨À	÷
+œÆ©Ÿœ”œ“… ŠŒ
+"	°;8=2Û´¨À	é
+¿‚®Ì”Ö Š’"	ˆ;ê8=2çŒ¨À	é
+ÓŒÒ·”¸ Š"	Ü;º8=2 ¨À	é
+÷€ÌÚ”Ö Š"	Ö;Ş8=2”¨¨À	é
+ÓŒÀµ‘¸ Š‘"	Æ;ˆ9>3‘—¨À	é
+İ„İŸ—Ÿ“† Šµ"	¨<®8=2Ğô¨À	×
+¦Ç«¢œ”œ“ Š–
+"	Ô<Ü8=2í¨À	İ
+›Ã
+ùº”¸ Š"	–<‚9=2“Ä¨À	é
+÷€¾Ù”Ö Š"	´=À8=2ø¹¨À	é
+ˆøÀ”Ö ŠŒ"	Ğ=¸8>3¹ã¨À	÷
+¯©öö”¸‹ Š¶"	†>8=2ñ ¨À	é
+ä…¹¾‘œ“ Š‹"	º>¢8=2£´¦ç”	ö
+›Ã
+–íŸ—Ÿ“ Šà	"	Ü¢@=2îĞ¦ˆ¶	Í
+ô¤‡‡‘Ö] Š­"	šê@=2œâ§ß	İ
+Ç«ìë”¸r Šø"	´´@=2öÌ§ß	İ
+û±ãâ”¸p Š÷"	À¸@=2Ï§ß	İ
+à¢‘œ“s Šù"	ØŠ@=2¢À§ß	İ
+ª´ÙØ‘¸o Šö"	Êº@>3˜ï§ß	ù
+ƒûÿ¢›Öƒ Šş"	¤’A>3²Ø§Œâ
 	¥
-™Á
-ä›œÑÓ ‰¼"	ü	ğ@>3ÿ„§‹â
-	î
-™Á
-İÚššŒÖ ‰¿"	 	„A>3ì §‹â
+›Ã
+üü”Öé ŠÙ"	Œ¸@>3‚Ë§Œâ
+	¤
+›Ã
+ÔÒ”¸è ŠØ"	˜À@>3°ò§Œâ
+	¤
+›Ã
+Ø×‘¸ç Š×"	²´@>3è§Œâ
 	¥
-™Á
-Ã‚“Ô ‰½"	ú	A>3¿§‹â
-	Ş
-™Á
-Ú‘œë ‰Ğ"	
-¬@>3ß“§‹â
-	Ş
-™Á
-„‚›œÑê ‰Ï"	²
-¸@>3óß§‹â
+›Ã
+÷÷”Öê ŠÚ"	„Ä@>3¤ä§Œâ
 	¤
-™Á
-÷õ››µÒ ‰»"	¢
-ú@>3˜ş§‹â
+›Ã
+ÇÅ”¸æ ŠÖ"	²Æ@>3Ù§Œâ
 	¤
-™Á
-ñî››µÑ ‰ã"	¬
-˜A>3†×§‹â
-	Ş
-™Á
-‰ ›œÑÎ ‰¹"	’ò@>3Ô¬§‹â
+›Ã
+ÓÑ‘¸å ŠÕ"	²Ô@>3°÷§Œâ
 	¤
-™Á
-ÕÒ››µÍ ‰¸"	¬â@>3ÁŠ§‹â
+›Ã
+»¹‘¸ã ŠÓ"	ŞÂ@>3ğ¨§Œâ
 	¤
-™Á
-Šˆ››µÌ ‰·"	Àş@>3ª¨§‹â
+›Ã
+ßŞ”Öä ŠÔ"	Äê@>3ÁØ§Œâ
 	¤
-‘Ä§˜ššŒË ‰
-"	ÚÜ@>3ÇĞ§‹â
+›Ã
+ÛÚ”¸â ŠÒ"	èÊ@>3‘Ï§Œâ
+	ª
+›Ã
+õôŸ—Öá ŠÑ"	öÊ@>3„·§Œâ
+	ª
+›Ã
+ÂÀŸ—œ“à ŠĞ"	úî@>3Åû§Œâ
+	ª
+›Ã
+½»”œ“ß ŠÏ"	”Ş@>3Æñ§Œâ
+	¹
+›Ã
+ßŞ”ÖŞ ŠÎ"	˜ö@>3ÈÔ§Œâ
+	½
+›Ã
+–ËŸ—Ÿ“İ ŠÍ"	ÆÜ@>3£Ø§Œâ
+	¹
+›Ã
+ÓÑ‘¸ç ŠĞ"	Øü@>3òé§Œâ
+	İ
+›Ã
+é¹”ÖÚ ŠË"	ª	ö@>3æÂ§Œâ
+	¥
+›Ã
+ÔèŸ—Ÿ“Ø ŠÉ"	Ğ	ş@>3ø§Œâ
+	Ô
+›Ã
+÷÷œ”¸Û ŠÌ"		„A>3ÉÖ§Œâ
+	İ
+›Ã
+í¿”ÖÙ ŠÊ"	¸	ˆA>3îº§Œâ
 	¤
-™Á
-Â¾››µÊ ‰¶"	ææ@>3Õ€§‹â
-	Ş
-™Á
-ÿıœœÑĞ ‰º"	²–A>3œ«§‹â
+›Ã
+öö‘¸ğ ŠŞ"	
+ˆ@>3Š²§Œâ
 	¤
-™Á
-Ú‘œ›µÉ ‰µ"	ŠŞ@>3Îû§‹â
-	Â
-™Á
-ÿœœÑÈ ‰´"	 â@>3Ÿ¹§‹â
-	Â
-™Á
-ĞÌ››µà ‰Á"	²ò@>3àØ§‹â
+›Ã
+È–‘¸ï Šİ"	¢
+†@>3üİ§Œâ
+	¹
+›Ã
+ÂÀ‘¸Ö ŠÇ"	
+ø@>3àñ§Œâ
+	Ô
+›Ã
+ÿÿ‘œ“× ŠÈ"	
+–A>3À´§Œâ
 	¤
-™Á
-ÒÎ››µÇ ‰³"	Ö’A>3Çş¨	¼
-™Á
-‹‰“›µ ‰‡
-"	ü(®@>3âˆ¨	¼
-™Á
-Ï°“œÑ‘ ‰ˆ
-"	‚)°@>3É±¨	¢
-™Á
-€Ğ››µ“ ‰ 
-"	Æ)ì@=2æ¸¨¾ò	º
-™Á
-“œœÑ ‰	"	Š9ü@>3øÉ¨´¿
-	µ
-ö·ËÇ››µÏ ‰¼"	Œ@Ö=2¡Û¨ÜŒ	è
-ïƒºÀœR ‰ù"	¼@ö=2³—¨ÜŒ	©
-éÁ¬ ššŒZ ‰Ê	"	Š@â =2½Ë¨ÜŒ	º
-™Á
-‹œœÑp ‰Ó"	Š@è#=2å¸¨ÜŒ	Õ
-™Á
-ÉÅ››µn ‰Ò"	ª@Ì#=2İ´¨ÜŒ	è
-¯€ÑÌœ
- ‰ø"	ò@°#=2îê¨›¿
-	×
-™Á
-ï²œ5 ‰‚"	ª@†$=2ØÙ¨ÜŒ	¯
-ÚŸûùœœÑ ‰Î"	Ğ@ˆ$=2‚©¨ÜŒ	¬
-™Á
-ƒœ›µ ‰Í"	Ğ@°$=2ø™¨ÜŒ	¬
-™Á
-ÄÀ››µ ‰Ì"	ö@Ú$=2”‘¨ÜŒ	¬
-™Á
-áŞ››µ ‰Ë"	ŠAä$=2çË¨âŒ	¥
-™Á
-º¤œœÑ ‰÷"	¦@â(=2Äÿ¨âŒ	²
-‚Ã®¢ššŒX ‰ş	"	ú@æ(>3ù¨ÅŒ	¯
-š²ÛØœ›µ¯ ‰ı"	¼@¶6>3§ô¨ÅŒ	è
-¯€ÈËœ›µä ‰õ"	¶@ä6>3Â˜¨ÅŒ	Ç
-¯€°ÓœœÑæ ‰÷"	ö@6=2ÂË¨ÅŒ	è
-•…åïœ ‰"	†@°7=2Ôµ¨ÅŒ	Ç
-ä‹óñœœÑ ‰"	ò@Š7>3´¨ÅŒ	è
-©‡ˆ¼œ›µå ‰ö"	”A²6=2¬’¨ÅŒ	×
-ªšüú“œÑ ‰"	‚A¢7
+›Ã
+æå‘¸Õ ŠÆ"	º
+šA>3·ã§Œâ
+	İ
+›Ã
+›’‘ÖÔ ŠÅ"	œ€A>3ñœ§Œâ
+	¤
+›Ã
+öö‘¸Ò ŠÄ"	Àè@>3±„§Œâ
+	¾
+›Ã
+††‘ÖÑ ŠÃ"	Ú¨@>3–×§Œâ
+	¤
+›Ã
+ëê‘¸Ğ ŠÂ"	èÒ@>3çÃ§Œâ
+	¤
+›Ã
+Á¿‘œ“Ï ŠÁ"	ôæ@>3†§Œâ
+	¾
+›Ã
+İÜ”¸Î ŠÀ"	šÖ@>3Øğ§Œâ
+	¾
+›Ã
+ÓÑ”¸Í Š¿"	¤î@>3Ùê§Œâ
+	­
+¸µ¯¦‘œ“á Šñ"	’”A>3İß§Œâ
+	¤
+›Ã
+¾©‘¸Ì Š¾"	ÈA>3¿Ë§Œâ
+	¤
+›Ã
+æå‘œ“Ë Š½"	Ü A>3³Å¨Œ	¢
+›Ã
+ıı”Ö Š…
+"	à(Œ@>3 ç¨Œ	»
+›Ã
+•¦”Ö Š†
+"	ú(´@>3ä¡¨Œ	¢
+›Ã
+ÀµŸ—¸“ Š
+"	¢)Â@>3ï¿¨Œ	¢
+›Ã
+úïŸ—œ“” ŠŸ
+"	Ô)„A>3ù°¨³Á
+	´
+ôºÍË‘¸Ó ŠÉ"	ª@º=2±¬¨Û	¹
+›Ã
+àß‘¸X Š"	@¼ =2ŒÇ¨Û	é
+Óş“ãŸ—Ÿ“P Š‹"	ˆAˆ =2µº¨Û	¹
+›Ã
+ïî”¸q ŠÜ"	–@î#=2ı”¨Û	¹
+›Ã
+ƒƒ”Ön ŠÛ"	Ô@š#=2•¨Û	‚
+Ü¬ÉÇ‘œ“0 ŠŠ"	ò@ğ#=2¬¯¨›Á
+	Ï
+›Ã
+èçœ”¸2 Š…"	‚@Â$=2¸Ç¨Û	İ
+›Ã
+ÜÛ”¸ ŠØ"	Ğ@–$=2ü§¨Û	¬
+›Ã
+ğï‘¸ Š×"	Ü@Æ$=2ô‹¨Û	ê
+›Ã
+ßò”Ö/ Š‰"	ˆAª$=2½½¨á	È
+›Ã
+¾©”Ö Šˆ"	’@Ò(>3Ø¨¨á	®
+Ö¡øø”¸‘ ŠÚ"	à@î(=2äÛ¨á	‘
+ÚÁ´°œ”œ“c Šƒ	"	†AÀ(>3ÿ¨á	‰
+ÍÀº·œ”œ“ Š¦	"	ˆA+>3Ñ‡¨À	®
+æ°ñğ‘¸± Šğ"	ª@¼6>3è¨À	Â
+¢¨“”Öæ Šë"	ˆ@Ş6>3Œˆ¨À	Â
+·ıƒ›”Öä Šé"	à@˜6>3¶’¨À	Â
+ô¤êé”¸å Šê"	ê@°6=2üÃ¨À	é
+¢ÛÎ”Ö Šˆ"	²@œ7=2Å™¨À	Â
+¥¨êé”¸ Š‡"	æ@°7=2†ø¨À	é
+¢–Ë”¸ Š†"	Aè6
