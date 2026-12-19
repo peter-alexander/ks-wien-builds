@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 3,
-	"generatedAt": "2026-12-18T08:43:21.317Z",
+	"generatedAt": "2026-12-19T08:28:49.849Z",
 	"sources": {
 		"wienBaumkataster": {
 			"url": "https://data.wien.gv.at/daten/geo",
@@ -668,19 +668,19 @@
 		}
 	},
 	"counts": {
-		"totalOutput": 282479,
+		"totalOutput": 282491,
 		"wfs": {
-			"source": 233925,
-			"output": 233925,
+			"source": 233938,
+			"output": 233938,
 			"skippedGeometry": 0,
 			"pages": 10,
-			"sourceReportedTotal": 233925
+			"sourceReportedTotal": 233938
 		},
 		"osm": {
 			"elements": 174021,
 			"treeNodes": 173471,
-			"treeNodesOutput": 42099,
-			"treeNodesSkippedWfsOverlap": 131350,
+			"treeNodesOutput": 42098,
+			"treeNodesSkippedWfsOverlap": 131351,
 			"treeNodesSkippedDuplicate": 22,
 			"treeRows": 550,
 			"treeRowsInvalidGeometry": 0,
