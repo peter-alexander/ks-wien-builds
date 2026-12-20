@@ -3,7 +3,7 @@
 	"format": "KSWN0001",
 	"zoom": 13,
 	"source": "current-official-fmzk-lod1",
-	"sourceRelease": "2026-12-13T16:03:04.606Z",
+	"sourceRelease": "2026-12-20T08:14:31.191Z",
 	"sourceTilePolicy": {
 		"lowZooms": "13-14",
 		"lowZoomSimplification": 4,
@@ -861,45 +861,45 @@
 			"chunks": [
 				{
 					"key": "13/4468/2841/0.bin.gz",
-					"parts": 11169,
-					"rawBytes": 7407604,
-					"gzipBytes": 1798430,
-					"sha256": "f016fa6f3114a485a4ac8a2a0f4627a07191cefe4fcb2c4cf72a26fb71a3d4f4"
+					"parts": 11168,
+					"rawBytes": 7407268,
+					"gzipBytes": 1798577,
+					"sha256": "33312fc5016c87b659e874a13d74ff692716b4bfcb55673440d83deea5b6ec53"
 				},
 				{
 					"key": "13/4468/2841/1.bin.gz",
-					"parts": 11460,
-					"rawBytes": 7354308,
-					"gzipBytes": 1750918,
-					"sha256": "477826a009ead7afbee8f0412632eabb54aac33c3e0026f8d265fe746047ea4b"
+					"parts": 11461,
+					"rawBytes": 7354372,
+					"gzipBytes": 1750498,
+					"sha256": "53b1130a019bc37cbb8e8f659f82366e3b0985eef85e5f059bdf8915ad845823"
 				},
 				{
 					"key": "13/4468/2841/2.bin.gz",
-					"parts": 11433,
-					"rawBytes": 7359196,
-					"gzipBytes": 1749136,
-					"sha256": "e0a1b890f6c1d0a0c612cd4f7c85f7bf23f32119a93413c7a26c85dd0a7e43a0"
+					"parts": 11434,
+					"rawBytes": 7359308,
+					"gzipBytes": 1749237,
+					"sha256": "11506b9fbb937e7af777f4db1bf85835140aa0d54547349694e94643123783c5"
 				},
 				{
 					"key": "13/4468/2841/3.bin.gz",
-					"parts": 1643,
-					"rawBytes": 1028420,
-					"gzipBytes": 245934,
-					"sha256": "48fb25d84b365d95841d2743a9affe0fcd5583073c8b14eaa5ee6b2b52f95f68"
+					"parts": 1640,
+					"rawBytes": 1026700,
+					"gzipBytes": 245443,
+					"sha256": "6b351d1295d1da8bfc9a448834ec72b0b34c489a341ff70ca3b4f89f707d34ec"
 				}
 			],
-			"buildingParts": 35705,
-			"lod1Parts": 35705,
+			"buildingParts": 35703,
+			"lod1Parts": 35703,
 			"lod21Parts": 0,
-			"vertices": 763955,
-			"triangles": 393391,
+			"vertices": 763890,
+			"triangles": 393356,
 			"faceTriangles": {
-				"wall": 305582,
+				"wall": 305556,
 				"pitchedRoof": 0,
-				"flatRoof": 87809
+				"flatRoof": 87800
 			},
-			"rawBytes": 23176112,
-			"gzipBytes": 5544418
+			"rawBytes": 23174244,
+			"gzipBytes": 5543755
 		},
 		"13/4468/2842": {
 			"chunks": [
@@ -1320,8 +1320,8 @@
 					"key": "13/4470/2840/1.bin.gz",
 					"parts": 11730,
 					"rawBytes": 6670148,
-					"gzipBytes": 1533240,
-					"sha256": "c31932e64e927a3c5298f81ce1f6841b12abab824b868b6a3198df756f3929fc"
+					"gzipBytes": 1533237,
+					"sha256": "b82375392e9b3ab300dd30e73b6103bcb52ea012f072dfa2fc9adf4bdccb8976"
 				}
 			],
 			"buildingParts": 24172,
@@ -1335,7 +1335,7 @@
 				"flatRoof": 40750
 			},
 			"rawBytes": 13854980,
-			"gzipBytes": 3180460
+			"gzipBytes": 3180457
 		},
 		"13/4470/2841": {
 			"chunks": [
@@ -1493,31 +1493,31 @@
 			"chunks": [
 				{
 					"key": "13/4471/2840/0.bin.gz",
-					"parts": 12333,
-					"rawBytes": 7194364,
-					"gzipBytes": 1661593,
-					"sha256": "1f62704f2879a7a7f8e34eada970711790fe108e025282f2e751ddbd99f0f7a0"
+					"parts": 12336,
+					"rawBytes": 7194504,
+					"gzipBytes": 1661701,
+					"sha256": "173c664bfe4501019d3254242a2da4d66a937b2bd567200beedc853c666f1e0a"
 				},
 				{
 					"key": "13/4471/2840/1.bin.gz",
-					"parts": 5640,
-					"rawBytes": 3157692,
-					"gzipBytes": 711711,
-					"sha256": "cbbe2297e4dfca1ab93e5fd0f83bb2af7fd8c3b4d3de83df1748924a6fd807b5"
+					"parts": 5643,
+					"rawBytes": 3159544,
+					"gzipBytes": 712189,
+					"sha256": "e163b7958a7ddaa0e5b1b3aef03fe8d1110722ceb63c587b0c7e84553a99a0f2"
 				}
 			],
-			"buildingParts": 17973,
-			"lod1Parts": 17973,
+			"buildingParts": 17979,
+			"lod1Parts": 17979,
 			"lod21Parts": 0,
-			"vertices": 330035,
-			"triangles": 163232,
+			"vertices": 330080,
+			"triangles": 163247,
 			"faceTriangles": {
-				"wall": 132014,
+				"wall": 132032,
 				"pitchedRoof": 0,
-				"flatRoof": 31218
+				"flatRoof": 31215
 			},
-			"rawBytes": 10362356,
-			"gzipBytes": 2373304
+			"rawBytes": 10364352,
+			"gzipBytes": 2373890
 		},
 		"13/4471/2841": {
 			"chunks": [
@@ -1727,8 +1727,8 @@
 			"gzipBytes": 371
 		}
 	},
-	"parts": 725858,
-	"vertices": 14199005,
-	"triangles": 7136685,
-	"gzipBytes": 102900866
+	"parts": 725862,
+	"vertices": 14198985,
+	"triangles": 7136665,
+	"gzipBytes": 102900786
 }

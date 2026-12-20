@@ -1,15 +1,15 @@
 {
 	"schemaVersion": 2,
 	"format": "KSWN0001",
-	"generatedAt": "2026-12-13T17:34:01.135Z",
-	"fmzkRelease": "2026-12-13T16:03:04.606Z",
+	"generatedAt": "2026-12-20T09:35:53.973Z",
+	"fmzkRelease": "2026-12-20T08:14:31.191Z",
 	"buildRevision": "d87bfc130499ff5f4e31f193e6f461d60a4c6f9d35a384125c8c20dcaa9e19f7",
 	"metadataRevision": "d72e41be2ee48aa3d1b6b40e39ded7c24f126e52532d7c41a3ea41be3edc7938",
 	"publishedTileCount": 678,
-	"buildingParts": 622742,
-	"lod1Parts": 563436,
-	"lod21Parts": 59306,
-	"gzipBytes": 246072787,
+	"buildingParts": 622758,
+	"lod1Parts": 563454,
+	"lod21Parts": 59304,
+	"gzipBytes": 246075979,
 	"anchorPolicy": "global-logical-building",
 	"canonicalAnchors": {
 		"lod1:ogd:wien-fmzk:4000089185": [
@@ -34104,10 +34104,6 @@
 			146415690,
 			93104286
 		],
-		"lod1:ogd:wien-fmzk:4001382555": [
-			146415548.66666666,
-			93104396
-		],
 		"lod1:ogd:wien-fmzk:4001382564": [
 			146415700,
 			93104514.66666666
@@ -34303,10 +34299,6 @@
 		"lod1:ogd:wien-fmzk:4001384047": [
 			146416987.33333334,
 			93102234
-		],
-		"lod1:ogd:wien-fmzk:4001384048": [
-			146416826,
-			93102235.33333331
 		],
 		"lod1:ogd:wien-fmzk:4001384052": [
 			146418040.66666666,
@@ -178153,8 +178145,8 @@
 			93104814.66666666
 		],
 		"lod1:ogd:wien-fmzk:4006329047": [
-			146415638.66666666,
-			93104810.66666667
+			146415624.66666666,
+			93104830.66666666
 		],
 		"lod1:ogd:wien-fmzk:4006329048": [
 			146415686,
@@ -178260,17 +178252,9 @@
 			146415702,
 			93104767.33333331
 		],
-		"lod1:ogd:wien-fmzk:4006329728": [
-			146415628.66666666,
-			93104614.66666667
-		],
 		"lod1:ogd:wien-fmzk:4006329729": [
 			146415761.33333334,
 			93104771.33333333
-		],
-		"lod1:ogd:wien-fmzk:4006329740": [
-			146415588.66666666,
-			93104558
 		],
 		"lod1:ogd:wien-fmzk:4006329954": [
 			146415488.66666666,
@@ -178285,8 +178269,8 @@
 			93102206
 		],
 		"lod1:ogd:wien-fmzk:4006330116": [
-			146417124.66666666,
-			93102208
+			146417194.66666666,
+			93102192
 		],
 		"lod1:ogd:wien-fmzk:4006330130": [
 			146416740.66666666,
@@ -198251,10 +198235,6 @@
 		"lod1:ogd:wien-fmzk:4006801189": [
 			146508899.33333334,
 			93069188.66666667
-		],
-		"lod1:ogd:wien-fmzk:4006801192": [
-			146518043.33333334,
-			93069206
 		],
 		"lod1:ogd:wien-fmzk:4006801207": [
 			146517334,
@@ -257704,6 +257684,58 @@
 			146407434.66666666,
 			93079866.66666669
 		],
+		"lod1:ogd:wien-fmzk:4007982735": [
+			146518088.66666666,
+			93069293.33333334
+		],
+		"lod1:ogd:wien-fmzk:4007982736": [
+			146518108,
+			93069130.66666669
+		],
+		"lod1:ogd:wien-fmzk:4007982781": [
+			146415472.66666666,
+			93104842.66666667
+		],
+		"lod1:ogd:wien-fmzk:4007982784": [
+			146415458.66666666,
+			93104844.66666666
+		],
+		"lod1:ogd:wien-fmzk:4007982787": [
+			146415494,
+			93104744.66666667
+		],
+		"lod1:ogd:wien-fmzk:4007982789": [
+			146415486.66666666,
+			93104732.66666666
+		],
+		"lod1:ogd:wien-fmzk:4007982794": [
+			146415474,
+			93104712
+		],
+		"lod1:ogd:wien-fmzk:4007982798": [
+			146415440,
+			93104664
+		],
+		"lod1:ogd:wien-fmzk:4007982802": [
+			146415520.66666666,
+			93104464
+		],
+		"lod1:ogd:wien-fmzk:4007982806": [
+			146415548.66666666,
+			93104396
+		],
+		"lod1:ogd:wien-fmzk:4007982809": [
+			146415564,
+			93104129.33333331
+		],
+		"lod1:ogd:wien-fmzk:4007982810": [
+			146415582,
+			93104118.66666667
+		],
+		"lod1:ogd:wien-fmzk:4007982838": [
+			146416826,
+			93102235.33333331
+		],
 		"lod21:lod21:5284486": [
 			146473432.603,
 			93117548.05799998
@@ -275689,22 +275721,22 @@
 		"path": "building-index.json.gz",
 		"format": "gzip-json",
 		"schemaVersion": 1,
-		"sha256": "9cae49ab320d450b7f9f36bf02959b22b990ce42d22c17113ccb4d1f014ba8a8",
-		"buildingCount": 547322,
-		"partCount": 622742,
-		"gzipBytes": 48121040
+		"sha256": "e2439958f81b6e8a21145e29b3aff150e2d0d2b8266298da851f70539208c58b",
+		"buildingCount": 547330,
+		"partCount": 622758,
+		"gzipBytes": 48121951
 	},
 	"anchorAudit": {
-		"affectedIdentities": 68918,
-		"anchorDisagreements": 31799,
-		"correctedParts": 31799,
+		"affectedIdentities": 68926,
+		"anchorDisagreements": 31802,
+		"correctedParts": 31802,
 		"changedTiles": 587
 	},
 	"sources": {
 		"100065": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:32:16.198Z"
+			"checkedAt": "2026-12-20T08:42:08.011Z"
 		},
 		"100066": {
 			"status": "present",
@@ -275940,17 +275972,17 @@
 		"100099": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:13:17.978Z"
+			"checkedAt": "2026-12-20T08:24:24.971Z"
 		},
 		"100100": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:13:24.402Z"
+			"checkedAt": "2026-12-20T08:24:27.683Z"
 		},
 		"100101": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:13:19.420Z"
+			"checkedAt": "2026-12-20T08:24:25.837Z"
 		},
 		"101065": {
 			"status": "present",
@@ -276207,12 +276239,12 @@
 		"101101": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:13:21.659Z"
+			"checkedAt": "2026-12-20T08:24:28.473Z"
 		},
 		"102065": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:00:30.380Z"
+			"checkedAt": "2026-12-20T09:04:21.862Z"
 		},
 		"102066": {
 			"status": "present",
@@ -276455,17 +276487,17 @@
 		"102100": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:13:29.197Z"
+			"checkedAt": "2026-12-20T08:24:32.206Z"
 		},
 		"102101": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:21.699Z"
+			"checkedAt": "2026-12-20T08:45:32.446Z"
 		},
 		"103064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:00:55.320Z"
+			"checkedAt": "2026-12-20T09:04:57.889Z"
 		},
 		"103065": {
 			"status": "present",
@@ -276708,12 +276740,12 @@
 		"103100": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:20.123Z"
+			"checkedAt": "2026-12-20T08:45:24.947Z"
 		},
 		"103101": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:40.508Z"
+			"checkedAt": "2026-12-20T08:45:49.356Z"
 		},
 		"104064": {
 			"status": "present",
@@ -276963,27 +276995,27 @@
 		"104099": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:44.654Z"
+			"checkedAt": "2026-12-20T08:45:49.951Z"
 		},
 		"104100": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:50.981Z"
+			"checkedAt": "2026-12-20T08:45:50.540Z"
 		},
 		"104101": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:07.644Z"
+			"checkedAt": "2026-12-20T08:46:09.803Z"
 		},
 		"105064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:00:33.373Z"
+			"checkedAt": "2026-12-20T09:04:31.519Z"
 		},
 		"105065": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:00:54.489Z"
+			"checkedAt": "2026-12-20T09:04:40.922Z"
 		},
 		"105066": {
 			"status": "present",
@@ -277219,17 +277251,17 @@
 		"105100": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:23.633Z"
+			"checkedAt": "2026-12-20T08:46:09.424Z"
 		},
 		"105101": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:32.624Z"
+			"checkedAt": "2026-12-20T08:46:21.468Z"
 		},
 		"106064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:01:34.740Z"
+			"checkedAt": "2026-12-20T09:05:23.467Z"
 		},
 		"106066": {
 			"status": "present",
@@ -277493,12 +277525,12 @@
 		"106103": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:22.510Z"
+			"checkedAt": "2026-12-20T08:45:33.408Z"
 		},
 		"106104": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:21.139Z"
+			"checkedAt": "2026-12-20T08:45:26.610Z"
 		},
 		"107064": {
 			"status": "present",
@@ -277510,7 +277542,7 @@
 		"107065": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:02:21.047Z"
+			"checkedAt": "2026-12-20T09:06:03.518Z"
 		},
 		"107066": {
 			"status": "present",
@@ -277781,7 +277813,7 @@
 		"107104": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:15.692Z"
+			"checkedAt": "2026-12-20T08:46:06.581Z"
 		},
 		"107105": {
 			"status": "present",
@@ -277793,7 +277825,7 @@
 		"107106": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:33.670Z"
+			"checkedAt": "2026-12-20T08:46:22.708Z"
 		},
 		"108063": {
 			"status": "present",
@@ -278106,7 +278138,7 @@
 		"109062": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:02:02.579Z"
+			"checkedAt": "2026-12-20T09:05:51.510Z"
 		},
 		"109063": {
 			"status": "present",
@@ -278419,17 +278451,17 @@
 		"109107": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:45.134Z"
+			"checkedAt": "2026-12-20T08:46:48.569Z"
 		},
 		"109108": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:28.115Z"
+			"checkedAt": "2026-12-20T08:45:30.011Z"
 		},
 		"110064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:01:00.345Z"
+			"checkedAt": "2026-12-20T09:04:57.829Z"
 		},
 		"110065": {
 			"status": "present",
@@ -278700,7 +278732,7 @@
 		"110106": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:01.101Z"
+			"checkedAt": "2026-12-20T08:45:53.888Z"
 		},
 		"111062": {
 			"status": "present",
@@ -278831,7 +278863,7 @@
 		"111081": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:50:38.561Z"
+			"checkedAt": "2026-12-20T08:56:49.147Z"
 		},
 		"111082": {
 			"status": "present",
@@ -279039,12 +279071,12 @@
 		"112067": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:01:20.774Z"
+			"checkedAt": "2026-12-20T09:05:00.816Z"
 		},
 		"112068": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:01:50.427Z"
+			"checkedAt": "2026-12-20T09:05:01.186Z"
 		},
 		"112069": {
 			"status": "present",
@@ -279056,7 +279088,7 @@
 		"112070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:01:25.364Z"
+			"checkedAt": "2026-12-20T09:05:17.805Z"
 		},
 		"112071": {
 			"status": "present",
@@ -279292,17 +279324,17 @@
 		"112106": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:02.268Z"
+			"checkedAt": "2026-12-20T08:45:55.471Z"
 		},
 		"112107": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:12.529Z"
+			"checkedAt": "2026-12-20T08:46:14.509Z"
 		},
 		"113063": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:01:45.070Z"
+			"checkedAt": "2026-12-20T09:05:31.203Z"
 		},
 		"113064": {
 			"status": "present",
@@ -279566,12 +279598,12 @@
 		"113107": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:36:30.846Z"
+			"checkedAt": "2026-12-20T08:45:31.771Z"
 		},
 		"114063": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:02:26.329Z"
+			"checkedAt": "2026-12-20T09:06:07.142Z"
 		},
 		"114064": {
 			"status": "present",
@@ -279597,7 +279629,7 @@
 		"114067": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:00:40.624Z"
+			"checkedAt": "2026-12-20T09:04:36.315Z"
 		},
 		"114069": {
 			"status": "present",
@@ -279665,7 +279697,7 @@
 		"114079": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:51:37.637Z"
+			"checkedAt": "2026-12-20T08:57:15.447Z"
 		},
 		"114080": {
 			"status": "present",
@@ -279845,17 +279877,17 @@
 		"114106": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:37:14.988Z"
+			"checkedAt": "2026-12-20T08:46:20.044Z"
 		},
 		"115064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:01:21.941Z"
+			"checkedAt": "2026-12-20T09:05:01.907Z"
 		},
 		"115065": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:09.362Z"
+			"checkedAt": "2026-12-20T09:21:38.722Z"
 		},
 		"115066": {
 			"status": "present",
@@ -279881,7 +279913,7 @@
 		"115069": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:28.690Z"
+			"checkedAt": "2026-12-20T09:22:06.260Z"
 		},
 		"115070": {
 			"status": "present",
@@ -280117,7 +280149,7 @@
 		"115104": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:06:03.747Z"
+			"checkedAt": "2026-12-20T09:09:08.372Z"
 		},
 		"115106": {
 			"status": "present",
@@ -280129,12 +280161,12 @@
 		"115107": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:05:36.954Z"
+			"checkedAt": "2026-12-20T09:08:52.529Z"
 		},
 		"116066": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:45.525Z"
+			"checkedAt": "2026-12-20T09:22:26.180Z"
 		},
 		"116067": {
 			"status": "present",
@@ -280146,7 +280178,7 @@
 		"116068": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:58.570Z"
+			"checkedAt": "2026-12-20T09:22:29.589Z"
 		},
 		"116069": {
 			"status": "present",
@@ -280235,7 +280267,7 @@
 		"116081": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:16:47.782Z"
+			"checkedAt": "2026-12-20T09:18:26.150Z"
 		},
 		"116082": {
 			"status": "present",
@@ -280387,7 +280419,7 @@
 		"116106": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:05:56.611Z"
+			"checkedAt": "2026-12-20T09:09:16.598Z"
 		},
 		"117066": {
 			"status": "present",
@@ -280854,7 +280886,7 @@
 		"119067": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:29.735Z"
+			"checkedAt": "2026-12-20T09:22:14.954Z"
 		},
 		"119068": {
 			"status": "present",
@@ -280922,7 +280954,7 @@
 		"119077": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:14:54.292Z"
+			"checkedAt": "2026-12-20T09:16:25.531Z"
 		},
 		"119078": {
 			"status": "present",
@@ -281074,7 +281106,7 @@
 		"120067": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:13.305Z"
+			"checkedAt": "2026-12-20T09:21:45.913Z"
 		},
 		"120068": {
 			"status": "present",
@@ -281282,7 +281314,7 @@
 		"121068": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:37.484Z"
+			"checkedAt": "2026-12-20T09:22:12.963Z"
 		},
 		"121069": {
 			"status": "present",
@@ -281476,27 +281508,27 @@
 		"121098": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:09:13.949Z"
+			"checkedAt": "2026-12-20T09:11:30.188Z"
 		},
 		"121099": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:05:57.790Z"
+			"checkedAt": "2026-12-20T09:09:17.823Z"
 		},
 		"121100": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:05:39.947Z"
+			"checkedAt": "2026-12-20T09:08:54.644Z"
 		},
 		"121101": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:05:40.015Z"
+			"checkedAt": "2026-12-20T09:09:03.352Z"
 		},
 		"122069": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:14.228Z"
+			"checkedAt": "2026-12-20T09:21:47.114Z"
 		},
 		"122070": {
 			"status": "present",
@@ -281529,7 +281561,7 @@
 		"122074": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:15:53.952Z"
+			"checkedAt": "2026-12-20T09:17:23.036Z"
 		},
 		"122075": {
 			"status": "present",
@@ -281674,7 +281706,7 @@
 		"122097": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:10:46.016Z"
+			"checkedAt": "2026-12-20T09:12:46.739Z"
 		},
 		"122098": {
 			"status": "present",
@@ -281707,7 +281739,7 @@
 		"123069": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:38.463Z"
+			"checkedAt": "2026-12-20T09:22:10.197Z"
 		},
 		"123070": {
 			"status": "present",
@@ -281873,7 +281905,7 @@
 		"123095": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:08:54.734Z"
+			"checkedAt": "2026-12-20T09:11:12.086Z"
 		},
 		"123096": {
 			"status": "present",
@@ -281955,12 +281987,12 @@
 		"124075": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:15:29.891Z"
+			"checkedAt": "2026-12-20T09:17:14.800Z"
 		},
 		"124076": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:15:35.993Z"
+			"checkedAt": "2026-12-20T09:17:17.170Z"
 		},
 		"124079": {
 			"status": "present",
@@ -281972,7 +282004,7 @@
 		"124080": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:15:55.078Z"
+			"checkedAt": "2026-12-20T09:17:24.379Z"
 		},
 		"124081": {
 			"status": "present",
@@ -282005,7 +282037,7 @@
 		"124085": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:16:17.621Z"
+			"checkedAt": "2026-12-20T09:17:56.770Z"
 		},
 		"124086": {
 			"status": "present",
@@ -282073,7 +282105,7 @@
 		"124096": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:10:23.544Z"
+			"checkedAt": "2026-12-20T09:12:25.333Z"
 		},
 		"124097": {
 			"status": "present",
@@ -282106,7 +282138,7 @@
 		"125070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:21:05.042Z"
+			"checkedAt": "2026-12-20T09:22:33.902Z"
 		},
 		"125071": {
 			"status": "present",
@@ -282132,17 +282164,17 @@
 		"125074": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:16:47.108Z"
+			"checkedAt": "2026-12-20T09:18:16.069Z"
 		},
 		"125075": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:16:35.537Z"
+			"checkedAt": "2026-12-20T09:18:13.598Z"
 		},
 		"125076": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:16:47.576Z"
+			"checkedAt": "2026-12-20T09:18:24.564Z"
 		},
 		"125080": {
 			"status": "present",
@@ -282189,12 +282221,12 @@
 		"125086": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:11:08.679Z"
+			"checkedAt": "2026-12-20T09:12:52.255Z"
 		},
 		"125087": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:11:41.753Z"
+			"checkedAt": "2026-12-20T09:12:51.976Z"
 		},
 		"125088": {
 			"status": "present",
@@ -282269,7 +282301,7 @@
 		"126070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:16.319Z"
+			"checkedAt": "2026-12-20T09:21:55.064Z"
 		},
 		"126071": {
 			"status": "present",
@@ -282302,7 +282334,7 @@
 		"126075": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:14:59.370Z"
+			"checkedAt": "2026-12-20T09:16:29.145Z"
 		},
 		"126077": {
 			"status": "present",
@@ -282363,7 +282395,7 @@
 		"126087": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:09:02.364Z"
+			"checkedAt": "2026-12-20T09:11:14.961Z"
 		},
 		"126088": {
 			"status": "present",
@@ -282396,12 +282428,12 @@
 		"126097": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:09:57.678Z"
+			"checkedAt": "2026-12-20T09:11:47.181Z"
 		},
 		"127070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:20:39.680Z"
+			"checkedAt": "2026-12-20T09:22:11.405Z"
 		},
 		"127071": {
 			"status": "present",
@@ -282420,7 +282452,7 @@
 		"127075": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:15:55.659Z"
+			"checkedAt": "2026-12-20T09:17:40.044Z"
 		},
 		"127077": {
 			"status": "present",
@@ -282467,7 +282499,7 @@
 		"127085": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:09:31.671Z"
+			"checkedAt": "2026-12-20T09:11:59.790Z"
 		},
 		"127086": {
 			"status": "present",
@@ -282521,12 +282553,12 @@
 		"128069": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:28:04.385Z"
+			"checkedAt": "2026-12-20T09:29:22.503Z"
 		},
 		"128070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:28:05.388Z"
+			"checkedAt": "2026-12-20T09:29:31.457Z"
 		},
 		"128071": {
 			"status": "present",
@@ -282643,12 +282675,12 @@
 		"129071": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:28:05.442Z"
+			"checkedAt": "2026-12-20T09:29:23.488Z"
 		},
 		"129073": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:26:02.934Z"
+			"checkedAt": "2026-12-20T09:27:10.256Z"
 		},
 		"129081": {
 			"status": "present",
@@ -282779,7 +282811,7 @@
 		"130077": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:25:57.001Z"
+			"checkedAt": "2026-12-20T09:27:17.919Z"
 		},
 		"130079": {
 			"status": "present",
@@ -282791,7 +282823,7 @@
 		"130080": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:25:57.443Z"
+			"checkedAt": "2026-12-20T09:27:11.907Z"
 		},
 		"130081": {
 			"status": "present",
@@ -282901,7 +282933,7 @@
 		"131072": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:28:06.508Z"
+			"checkedAt": "2026-12-20T09:29:24.919Z"
 		},
 		"131076": {
 			"status": "present",
@@ -282913,17 +282945,17 @@
 		"131077": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:25:57.629Z"
+			"checkedAt": "2026-12-20T09:27:24.233Z"
 		},
 		"131080": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:26:00.942Z"
+			"checkedAt": "2026-12-20T09:27:20.654Z"
 		},
 		"131081": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:26:20.108Z"
+			"checkedAt": "2026-12-20T09:27:28.863Z"
 		},
 		"131082": {
 			"status": "present",
@@ -283012,7 +283044,7 @@
 		"132084": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:26:21.306Z"
+			"checkedAt": "2026-12-20T09:27:29.470Z"
 		},
 		"132087": {
 			"status": "present",
@@ -283066,7 +283098,7 @@
 		"134070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:28:17.030Z"
+			"checkedAt": "2026-12-20T09:29:34.782Z"
 		},
 		"135066": {
 			"status": "present",
@@ -283085,7 +283117,7 @@
 		"135068": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:28:08.906Z"
+			"checkedAt": "2026-12-20T09:29:27.088Z"
 		},
 		"135070": {
 			"status": "present",
@@ -283111,7 +283143,7 @@
 		"136070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T17:28:25.426Z"
+			"checkedAt": "2026-12-20T09:29:41.632Z"
 		},
 		"078085": {
 			"status": "present",
@@ -283123,27 +283155,27 @@
 		"078086": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:38.267Z"
+			"checkedAt": "2026-12-20T08:16:11.746Z"
 		},
 		"078087": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:36.905Z"
+			"checkedAt": "2026-12-20T08:16:12.244Z"
 		},
 		"078088": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:37.486Z"
+			"checkedAt": "2026-12-20T08:16:09.718Z"
 		},
 		"078089": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:55.308Z"
+			"checkedAt": "2026-12-20T08:16:24.089Z"
 		},
 		"078090": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:04.663Z"
+			"checkedAt": "2026-12-20T08:16:25.985Z"
 		},
 		"079072": {
 			"status": "present",
@@ -283155,7 +283187,7 @@
 		"079083": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:06:56.705Z"
+			"checkedAt": "2026-12-20T08:18:33.644Z"
 		},
 		"079085": {
 			"status": "present",
@@ -283223,12 +283255,12 @@
 		"080078": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:16.523Z"
+			"checkedAt": "2026-12-20T08:19:02.199Z"
 		},
 		"080080": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:18.256Z"
+			"checkedAt": "2026-12-20T08:18:54.500Z"
 		},
 		"080081": {
 			"status": "present",
@@ -283240,7 +283272,7 @@
 		"080082": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:33.851Z"
+			"checkedAt": "2026-12-20T08:19:13.604Z"
 		},
 		"080083": {
 			"status": "present",
@@ -283252,7 +283284,7 @@
 		"080085": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:43.618Z"
+			"checkedAt": "2026-12-20T08:19:30.170Z"
 		},
 		"080086": {
 			"status": "present",
@@ -283278,7 +283310,7 @@
 		"080090": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:11.494Z"
+			"checkedAt": "2026-12-20T08:16:32.857Z"
 		},
 		"080091": {
 			"status": "present",
@@ -283297,12 +283329,12 @@
 		"081073": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:52.840Z"
+			"checkedAt": "2026-12-20T08:19:43.339Z"
 		},
 		"081075": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:53.276Z"
+			"checkedAt": "2026-12-20T08:19:35.501Z"
 		},
 		"081080": {
 			"status": "present",
@@ -283335,7 +283367,7 @@
 		"081084": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:06:57.621Z"
+			"checkedAt": "2026-12-20T08:18:34.743Z"
 		},
 		"081085": {
 			"status": "present",
@@ -283354,12 +283386,12 @@
 		"081087": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:40.964Z"
+			"checkedAt": "2026-12-20T08:16:14.062Z"
 		},
 		"081088": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:39.147Z"
+			"checkedAt": "2026-12-20T08:16:14.458Z"
 		},
 		"081089": {
 			"status": "present",
@@ -283378,12 +283410,12 @@
 		"081094": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:06.795Z"
+			"checkedAt": "2026-12-20T08:16:27.990Z"
 		},
 		"081095": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:14.083Z"
+			"checkedAt": "2026-12-20T08:16:34.079Z"
 		},
 		"082063": {
 			"status": "present",
@@ -283395,22 +283427,22 @@
 		"082066": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:10:09.372Z"
+			"checkedAt": "2026-12-20T08:22:05.326Z"
 		},
 		"082070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:10:10.809Z"
+			"checkedAt": "2026-12-20T08:22:05.807Z"
 		},
 		"082072": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:06.802Z"
+			"checkedAt": "2026-12-20T08:18:50.549Z"
 		},
 		"082073": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:09.052Z"
+			"checkedAt": "2026-12-20T08:19:00.460Z"
 		},
 		"082079": {
 			"status": "present",
@@ -283457,7 +283489,7 @@
 		"082089": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:17.414Z"
+			"checkedAt": "2026-12-20T08:16:45.678Z"
 		},
 		"082090": {
 			"status": "present",
@@ -283476,17 +283508,17 @@
 		"082092": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:41.760Z"
+			"checkedAt": "2026-12-20T08:16:15.158Z"
 		},
 		"082093": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:40.491Z"
+			"checkedAt": "2026-12-20T08:16:15.665Z"
 		},
 		"082094": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:40.927Z"
+			"checkedAt": "2026-12-20T08:16:13.282Z"
 		},
 		"083063": {
 			"status": "present",
@@ -283498,12 +283530,12 @@
 		"083064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:10:32.918Z"
+			"checkedAt": "2026-12-20T08:22:35.810Z"
 		},
 		"083065": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:10:48.539Z"
+			"checkedAt": "2026-12-20T08:22:25.699Z"
 		},
 		"083066": {
 			"status": "present",
@@ -283522,7 +283554,7 @@
 		"083070": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:10:18.009Z"
+			"checkedAt": "2026-12-20T08:22:10.352Z"
 		},
 		"083076": {
 			"status": "present",
@@ -283534,7 +283566,7 @@
 		"083077": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:53.479Z"
+			"checkedAt": "2026-12-20T08:19:44.306Z"
 		},
 		"083081": {
 			"status": "present",
@@ -283581,12 +283613,12 @@
 		"083092": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:14.995Z"
+			"checkedAt": "2026-12-20T08:16:35.359Z"
 		},
 		"084063": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:10:20.907Z"
+			"checkedAt": "2026-12-20T08:22:07.857Z"
 		},
 		"084064": {
 			"status": "present",
@@ -283598,7 +283630,7 @@
 		"084065": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:10:11.978Z"
+			"checkedAt": "2026-12-20T08:22:07.003Z"
 		},
 		"084066": {
 			"status": "present",
@@ -283673,12 +283705,12 @@
 		"084085": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:20.540Z"
+			"checkedAt": "2026-12-20T08:18:56.669Z"
 		},
 		"084086": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:18.941Z"
+			"checkedAt": "2026-12-20T08:16:47.028Z"
 		},
 		"084087": {
 			"status": "present",
@@ -283690,7 +283722,7 @@
 		"084089": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:49.505Z"
+			"checkedAt": "2026-12-20T08:16:12.376Z"
 		},
 		"084090": {
 			"status": "present",
@@ -283702,7 +283734,7 @@
 		"084092": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:41.525Z"
+			"checkedAt": "2026-12-20T08:16:17.005Z"
 		},
 		"085064": {
 			"status": "present",
@@ -283735,7 +283767,7 @@
 		"085075": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:36.079Z"
+			"checkedAt": "2026-12-20T08:19:19.531Z"
 		},
 		"085079": {
 			"status": "present",
@@ -283782,7 +283814,7 @@
 		"085091": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:42.127Z"
+			"checkedAt": "2026-12-20T08:16:14.477Z"
 		},
 		"086064": {
 			"status": "present",
@@ -283822,12 +283854,12 @@
 		"086073": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:08:09.053Z"
+			"checkedAt": "2026-12-20T08:19:52.387Z"
 		},
 		"086074": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:06:53.407Z"
+			"checkedAt": "2026-12-20T08:18:37.023Z"
 		},
 		"086079": {
 			"status": "present",
@@ -283909,7 +283941,7 @@
 		"087064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:11:02.045Z"
+			"checkedAt": "2026-12-20T08:22:44.939Z"
 		},
 		"087065": {
 			"status": "present",
@@ -283928,7 +283960,7 @@
 		"087068": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:10:12.526Z"
+			"checkedAt": "2026-12-20T08:22:08.985Z"
 		},
 		"087070": {
 			"status": "present",
@@ -283954,7 +283986,7 @@
 		"087074": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:38.453Z"
+			"checkedAt": "2026-12-20T08:19:23.440Z"
 		},
 		"087077": {
 			"status": "present",
@@ -283966,7 +283998,7 @@
 		"087079": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:07:56.269Z"
+			"checkedAt": "2026-12-20T08:19:46.693Z"
 		},
 		"087080": {
 			"status": "present",
@@ -284013,12 +284045,12 @@
 		"087086": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:50.697Z"
+			"checkedAt": "2026-12-20T08:16:13.588Z"
 		},
 		"087089": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:04:44.267Z"
+			"checkedAt": "2026-12-20T08:16:17.568Z"
 		},
 		"088064": {
 			"status": "present",
@@ -284345,12 +284377,12 @@
 		"089087": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:10.951Z"
+			"checkedAt": "2026-12-20T08:16:31.593Z"
 		},
 		"089089": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:05:17.682Z"
+			"checkedAt": "2026-12-20T08:16:37.726Z"
 		},
 		"089090": {
 			"status": "present",
@@ -284362,7 +284394,7 @@
 		"090064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:31:15.609Z"
+			"checkedAt": "2026-12-20T08:41:06.953Z"
 		},
 		"090065": {
 			"status": "present",
@@ -284542,7 +284574,7 @@
 		"091064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:32:08.362Z"
+			"checkedAt": "2026-12-20T08:41:48.194Z"
 		},
 		"091065": {
 			"status": "present",
@@ -285114,7 +285146,7 @@
 		"094063": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:30:22.736Z"
+			"checkedAt": "2026-12-20T08:40:29.122Z"
 		},
 		"094064": {
 			"status": "present",
@@ -285805,12 +285837,12 @@
 		"096094": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:16:16.602Z"
+			"checkedAt": "2026-12-20T08:27:01.030Z"
 		},
 		"097062": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:31:30.479Z"
+			"checkedAt": "2026-12-20T08:41:24.127Z"
 		},
 		"097063": {
 			"status": "present",
@@ -286046,7 +286078,7 @@
 		"097097": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:17:34.177Z"
+			"checkedAt": "2026-12-20T08:27:51.438Z"
 		},
 		"098063": {
 			"status": "present",
@@ -286275,7 +286307,7 @@
 		"098095": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:16:17.481Z"
+			"checkedAt": "2026-12-20T08:27:02.335Z"
 		},
 		"098097": {
 			"status": "present",
@@ -286287,12 +286319,12 @@
 		"099064": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:31:29.836Z"
+			"checkedAt": "2026-12-20T08:41:11.390Z"
 		},
 		"099065": {
 			"status": "missing",
 			"httpStatus": 404,
-			"checkedAt": "2026-12-13T16:31:31.717Z"
+			"checkedAt": "2026-12-20T08:41:24.953Z"
 		},
 		"099066": {
 			"status": "present",
@@ -382179,9 +382211,9 @@
 			"lod21Parts": 337
 		},
 		"15/17872/11365": {
-			"sha256": "64cfc0e818515326576c7e1d3cc8321a4cc1eabea47c0336d8d0447f983f87d5",
-			"gzipBytes": 1332177,
-			"buildingParts": 1950,
+			"sha256": "71ebd9c2da511824aebc89816eca5025b91588f629e21e36da60a3c1c86daa26",
+			"gzipBytes": 1333838,
+			"buildingParts": 1955,
 			"lod21Parts": 383
 		},
 		"15/17872/11366": {
@@ -382311,16 +382343,16 @@
 			"lod21Parts": 220
 		},
 		"15/17873/11364": {
-			"sha256": "6ee4a41238e8b8473684d71d8570f50b90384053f37246f990f0c5bcb8ec07d6",
-			"gzipBytes": 1467758,
-			"buildingParts": 2180,
+			"sha256": "591576c14e7c01e5440a66aff980682dc35763bb2b2d27dd27a444a11447cace",
+			"gzipBytes": 1464973,
+			"buildingParts": 2178,
 			"lod21Parts": 371
 		},
 		"15/17873/11365": {
-			"sha256": "78640874355b41eef997e880d678ddb843edd5366603cedbd68085d415e95fc6",
-			"gzipBytes": 1050013,
-			"buildingParts": 1217,
-			"lod21Parts": 272
+			"sha256": "1616da5b33d613279fd57682b1c055b156ac9c563b3eacd1e100c33f4e982682",
+			"gzipBytes": 1051260,
+			"buildingParts": 1223,
+			"lod21Parts": 271
 		},
 		"15/17873/11366": {
 			"sha256": "a87a96f04fff6f5820c8d0da19ca21e682734438b0adf74982e89746e4eecb70",
@@ -383859,8 +383891,8 @@
 			"lod21Parts": 113
 		},
 		"15/17883/11363": {
-			"sha256": "d8fcd724997f9b7c174e368c1e477abce5e34dbcec19e7334843e7efd4356a03",
-			"gzipBytes": 399940,
+			"sha256": "a95ccf243a4074454596048c9a578c2a065e5809836c3855d0071b52f079907a",
+			"gzipBytes": 399932,
 			"buildingParts": 1470,
 			"lod21Parts": 111
 		},
@@ -383985,8 +384017,8 @@
 			"lod21Parts": 31
 		},
 		"15/17884/11363": {
-			"sha256": "b849177dc4c3ecf5a37baf19a6b653e976e4c2e221dcfb26704daa3fd7192020",
-			"gzipBytes": 90083,
+			"sha256": "e116ac2fa4d76c5d6980745c010e7746f20b9fa0237b46c51000a6302bde3565",
+			"gzipBytes": 90098,
 			"buildingParts": 331,
 			"lod21Parts": 31
 		},
@@ -384081,16 +384113,16 @@
 			"lod21Parts": 31
 		},
 		"15/17885/11360": {
-			"sha256": "d718b0c31688bdb60bde612e0903f66837e51ae9efb6f3ce1062c9dfc9e8646b",
-			"gzipBytes": 342226,
-			"buildingParts": 1212,
+			"sha256": "53c439c9ea097d913dbad4f11e2a881a84abdbbd2d7c388ebd5d6aa245e34379",
+			"gzipBytes": 342539,
+			"buildingParts": 1214,
 			"lod21Parts": 20
 		},
 		"15/17885/11361": {
-			"sha256": "d1dc44a790717425ef8ec449847004254fa2e9e9259c04083f599a34578e665a",
-			"gzipBytes": 384168,
-			"buildingParts": 1326,
-			"lod21Parts": 62
+			"sha256": "43a9a0f4d122438886eb03e2c468895a9a1de790a0f0d5ac8bdf4943d3d5cb02",
+			"gzipBytes": 389268,
+			"buildingParts": 1343,
+			"lod21Parts": 61
 		},
 		"15/17885/11362": {
 			"sha256": "c8497d7606943324da6f885dfc147c2b4eadbce5ac867c5398973d91710e22a2",
@@ -384195,9 +384227,9 @@
 			"lod21Parts": 0
 		},
 		"15/17886/11361": {
-			"sha256": "2c976aa788b33ec168cdc04fb3cca8cb0a64c20dd2fb1da0897c020b7f0297d9",
-			"gzipBytes": 251086,
-			"buildingParts": 933,
+			"sha256": "f04608505cf95e15c6633bdc99f4e82fa38e569679cef15fcc30a06c4b15ef12",
+			"gzipBytes": 248735,
+			"buildingParts": 921,
 			"lod21Parts": 33
 		},
 		"15/17886/11362": {

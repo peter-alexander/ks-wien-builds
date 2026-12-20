@@ -3,7 +3,7 @@
 	"format": "KSWN0001",
 	"zoom": 14,
 	"source": "current-official-fmzk-lod1",
-	"sourceRelease": "2026-12-13T16:03:04.606Z",
+	"sourceRelease": "2026-12-20T08:14:31.191Z",
 	"sourceTilePolicy": {
 		"lowZooms": "13-14",
 		"lowZoomSimplification": 4,
@@ -1334,19 +1334,19 @@
 			"gzipBytes": 2348628
 		},
 		"14/8936/5682": {
-			"sha256": "8569776b5cdc0a2788a3b286ec3f047b4a2f07c1e85a21aef531c839b6d38042",
-			"buildingParts": 10950,
-			"lod1Parts": 10950,
+			"sha256": "911c69fd32542fe3b696312fceeb12ede54403cee8a2c63685199cead40bf491",
+			"buildingParts": 10949,
+			"lod1Parts": 10949,
 			"lod21Parts": 0,
-			"vertices": 298395,
-			"triangles": 159484,
+			"vertices": 298390,
+			"triangles": 159483,
 			"faceTriangles": {
-				"wall": 119358,
+				"wall": 119356,
 				"pitchedRoof": 0,
-				"flatRoof": 40126
+				"flatRoof": 40127
 			},
-			"rawBytes": 8588824,
-			"gzipBytes": 2183764
+			"rawBytes": 8588496,
+			"gzipBytes": 2183724
 		},
 		"14/8936/5683": {
 			"sha256": "d84b3065588733a131abdce02b289121069ff9a6b8d2c6bdb2b8197aeb42f52e",
@@ -2369,7 +2369,7 @@
 			"gzipBytes": 1590087
 		},
 		"14/8941/5681": {
-			"sha256": "4717522c8589726e03ad6f5c106bc72a2d0aa560beb402737ce0a14ce528334d",
+			"sha256": "e285e64a08afedae452dd2ee653d60b8b93ecb380924bf850fc0ffea0caa5469",
 			"buildingParts": 4848,
 			"lod1Parts": 4848,
 			"lod21Parts": 0,
@@ -2381,7 +2381,7 @@
 				"flatRoof": 10206
 			},
 			"rawBytes": 3018788,
-			"gzipBytes": 723652
+			"gzipBytes": 723649
 		},
 		"14/8941/5682": {
 			"sha256": "5d86d76d5780aff0fa31b5a24eb32365e5465af5c9d810d69fcd82069ac1a377",
@@ -2519,22 +2519,22 @@
 			"gzipBytes": 903868
 		},
 		"14/8942/5680": {
-			"sha256": "26d3806066aa60ee8f9b7187baddcbd6fe9ccaee906246d65f1b35326362574e",
-			"buildingParts": 7344,
-			"lod1Parts": 7344,
+			"sha256": "00145963693a697d3d5de66307d0d23dd38b8331c3c3902109e6b4afe700e104",
+			"buildingParts": 7361,
+			"lod1Parts": 7361,
 			"lod21Parts": 0,
-			"vertices": 161265,
-			"triangles": 82730,
+			"vertices": 161580,
+			"triangles": 82885,
 			"faceTriangles": {
-				"wall": 64506,
+				"wall": 64632,
 				"pitchedRoof": 0,
-				"flatRoof": 18224
+				"flatRoof": 18253
 			},
-			"rawBytes": 4843284,
-			"gzipBytes": 1172784
+			"rawBytes": 4853108,
+			"gzipBytes": 1175053
 		},
 		"14/8942/5681": {
-			"sha256": "ba274053b32a69fa2350f20963d6edb09cdf6223f7d7c146d86e483fb6bbb902",
+			"sha256": "1d5e70291eef8a7bccb92ff32c63758d73f4c389f4def1478dd53db2f4fa65cb",
 			"buildingParts": 1665,
 			"lod1Parts": 1665,
 			"lod21Parts": 0,
@@ -2546,7 +2546,7 @@
 				"flatRoof": 3595
 			},
 			"rawBytes": 1048368,
-			"gzipBytes": 252303
+			"gzipBytes": 252304
 		},
 		"14/8942/5682": {
 			"sha256": "c8d96bd407e491235f81183dc063a23daaa297f9ab69f996797f45cca71419ec",
@@ -2669,19 +2669,19 @@
 			"gzipBytes": 629566
 		},
 		"14/8943/5680": {
-			"sha256": "775117d1560bdf1369c818ff952daf71d7052fa7f9c92aca9194c2762bace9f4",
-			"buildingParts": 4239,
-			"lod1Parts": 4239,
+			"sha256": "db67903f13a203b4e02a323000530dbff557c557ee20d6e4346bff8a3bb9f956",
+			"buildingParts": 4227,
+			"lod1Parts": 4227,
 			"lod21Parts": 0,
-			"vertices": 94085,
-			"triangles": 48518,
+			"vertices": 93850,
+			"triangles": 48401,
 			"faceTriangles": {
-				"wall": 37634,
+				"wall": 37540,
 				"pitchedRoof": 0,
-				"flatRoof": 10884
+				"flatRoof": 10861
 			},
-			"rawBytes": 2817568,
-			"gzipBytes": 676678
+			"rawBytes": 2810420,
+			"gzipBytes": 674965
 		},
 		"14/8943/5681": {
 			"sha256": "4556532d4c11fa908c5e655168a5b8ca1899be24fdca373b803c302521c8e881",
@@ -3014,8 +3014,8 @@
 			"gzipBytes": 393
 		}
 	},
-	"parts": 730007,
-	"vertices": 16826640,
-	"triangles": 8712244,
-	"gzipBytes": 122677989
+	"parts": 730011,
+	"vertices": 16826715,
+	"triangles": 8712281,
+	"gzipBytes": 122678503
 }
