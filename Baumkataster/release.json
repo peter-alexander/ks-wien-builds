@@ -1,6 +1,6 @@
 {
 	"schemaVersion": 3,
-	"generatedAt": "2026-12-21T09:34:41.433Z",
+	"generatedAt": "2026-12-22T09:27:45.443Z",
 	"sources": {
 		"wienBaumkataster": {
 			"url": "https://data.wien.gv.at/daten/geo",
@@ -9,7 +9,7 @@
 			"attribution": "Stadt Wien – data.wien.gv.at, CC BY 4.0"
 		},
 		"openStreetMap": {
-			"overpassEndpoint": "https://overpass-api.de/api/interpreter",
+			"overpassEndpoint": "https://overpass.kumi.systems/api/interpreter",
 			"query": "[out:json][timeout:300];\narea[\"boundary\"=\"administrative\"][\"ISO3166-2\"=\"AT-9\"]->.vienna;\n(\n\tnode[\"natural\"=\"tree\"](area.vienna);\n\tway[\"natural\"=\"tree_row\"](area.vienna);\n);\nout body geom qt;",
 			"attribution": "© OpenStreetMap contributors, ODbL"
 		}
@@ -116,7 +116,6 @@
 			"15/17863/11372",
 			"15/17864/11356",
 			"15/17864/11357",
-			"15/17864/11358",
 			"15/17864/11359",
 			"15/17864/11360",
 			"15/17864/11361",
@@ -647,8 +646,6 @@
 			"15/17889/11360",
 			"15/17889/11361",
 			"15/17889/11362",
-			"15/17889/11363",
-			"15/17889/11364",
 			"15/17889/11368",
 			"15/17889/11369",
 			"15/17890/11358",
@@ -662,33 +659,33 @@
 		],
 		"tileCounts": {
 			"12": 19,
-			"13": 59,
-			"14": 184,
-			"15": 619
+			"13": 58,
+			"14": 183,
+			"15": 616
 		}
 	},
 	"counts": {
-		"totalOutput": 282504,
+		"totalOutput": 277736,
 		"wfs": {
-			"source": 233938,
-			"output": 233938,
+			"source": 233934,
+			"output": 233934,
 			"skippedGeometry": 0,
 			"pages": 10,
-			"sourceReportedTotal": 233938
+			"sourceReportedTotal": 233934
 		},
 		"osm": {
-			"elements": 174061,
-			"treeNodes": 173511,
-			"treeNodesOutput": 42111,
-			"treeNodesSkippedWfsOverlap": 131378,
+			"elements": 167002,
+			"treeNodes": 166434,
+			"treeNodesOutput": 37571,
+			"treeNodesSkippedWfsOverlap": 128841,
 			"treeNodesSkippedDuplicate": 22,
-			"treeRows": 550,
+			"treeRows": 568,
 			"treeRowsInvalidGeometry": 0,
-			"treeRowGeneratedPoints": 7157,
-			"treeRowOutput": 6455,
-			"treeRowSkippedWfsOverlap": 373,
-			"treeRowSkippedExplicitTree": 323,
-			"treeRowSkippedRowOverlap": 6
+			"treeRowGeneratedPoints": 7089,
+			"treeRowOutput": 6231,
+			"treeRowSkippedWfsOverlap": 540,
+			"treeRowSkippedExplicitTree": 313,
+			"treeRowSkippedRowOverlap": 5
 		}
 	},
 	"properties": [
