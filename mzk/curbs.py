@@ -6,7 +6,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from osgeo import ogr
 
-UP, DOWN = 300403, 300404
+# Follow the GPKG labels, which reverse the SHP documentation on the pilot sheets.
+UP, DOWN = 300404, 300403
 
 def segments(path):
 	ds = ogr.Open(str(path))
@@ -21,6 +22,8 @@ def segments(path):
 			code = int(f["CODE"] or 0)
 			if code // 100 != 3004:
 				continue
+			if code in (UP, DOWN) and not f["CODE_TXT"].lower().endswith("oben" if code == UP else "unten"):
+				raise ValueError(f"Check curb semantics: {code} {f['CODE_TXT']}")
 			counts[code, f["CODE_TXT"], f["QUELLE"]] += 1
 			g = f.GetGeometryRef().GetLinearGeometry()
 			if g.GetGeometryName() != "LINESTRING" or g.CoordinateDimension() != 3:
@@ -63,26 +66,27 @@ def audit(edges,radius,writer):
 	upper,lower = index(edges[UP]),index(edges[DOWN])
 	status = Counter()
 	rows = []
-	for edge in edges[UP]:
+	for edge in edges[DOWN]:
 		a,b,d,fid = edge
 		n = math.ceil(d)
 		for i in range(n):
 			p = tuple(x+(y-x)*(i+0.5)/n for x,y in zip(a,b))
-			found = dict(candidates(lower,p,edge,radius))
+			found = dict(candidates(upper,p,edge,radius))
 			if len(found)!=1:
 				status["ambiguous" if found else "missing"] += d/n
 				continue
 			other,q = next(iter(found.items()))
-			if {e for e,_ in candidates(upper,q,other,radius)} != {edge}:
+			if {e for e,_ in candidates(lower,q,other,radius)} != {edge}:
 				status["reverse_failed"] += d/n
 				continue
-			dz = round(100*(p[2]-q[2]),3)
+			dz = round(100*(q[2]-p[2]),3)
 			status["matched"] += d/n
-			rows.append((dz,d/n,math.dist(p[:2],q[:2]),fid,other[3]))
+			rows.append((dz,d/n,math.dist(p[:2],q[:2]),other[3],fid))
 			if writer:
-				writer.writerow([fid,other[3],*p,*q,dz,d/n])
+				writer.writerow([other[3],fid,*q,*p,dz,d/n])
 	print(radius, "lengths", {k:round(v,2) for k,v in status.items()}, "samples",len(rows))
 	if rows:
+		print("negative/zero metres",round(sum(w for z,w,*_ in rows if z<0),3),round(sum(w for z,w,*_ in rows if z==0),3))
 		def quantile(col,fraction):
 			total = 0
 			for r in sorted(rows,key=lambda r:r[col]):
