@@ -1,0 +1,33 @@
+name: Wien MZK – Vektorprobe
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/mzk-pilot.yml'
+      - 'mzk/pilot.py'
+
+permissions:
+  contents: read
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install GDAL
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends gdal-bin
+      - name: Fetch official MA 41 sample
+        run: |
+          curl -fsSL --retry 3 --max-time 120 https://www.wien.gv.at/ma41datenviewer/downloads/geodaten/vmzk_gp/105082_mzkgp.zip -o sample.zip
+          unzip -tq sample.zip
+          unzip -jo sample.zip '*.[gG][pP][kK][gG]' -d sample
+      - name: Inspect layers and build vector tiles
+        run: python3 mzk/pilot.py sample
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mzk-105082
+          path: result/
+          retention-days: 7
