@@ -6,6 +6,7 @@ on:
       - '.github/workflows/mzk-pilot.yml'
       - 'mzk/pilot.py'
       - 'mzk/compare.py'
+      - 'mzk/curbs.py'
 
 permissions:
   contents: read
@@ -27,6 +28,17 @@ jobs:
           unzip -jo sample.zip '*.[gG][pP][kK][gG]' -d sample
       - name: Inspect layers and build vector tiles
         run: python3 mzk/pilot.py sample
+      - name: Evaluate curb profiles on sample and nearby sheets
+        run: |
+          for sheet in 104082 105083 106082; do
+            if curl -fsSL --retry 1 --max-time 45 "https://www.wien.gv.at/ma41datenviewer/downloads/geodaten/vmzk_gp/${sheet}_mzkgp.zip" -o nearby.zip; then
+              unzip -jo nearby.zip '*.[gG][pP][kK][gG]' -d nearby
+            else
+              echo "::warning::Could not download $sheet"
+            fi
+          done
+          /usr/bin/python3 mzk/curbs.py sample
+          /usr/bin/python3 mzk/curbs.py nearby
       - uses: actions/upload-artifact@v4
         with:
           name: mzk-105082
