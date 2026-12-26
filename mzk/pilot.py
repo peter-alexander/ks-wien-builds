@@ -20,11 +20,13 @@ for gpkg in sorted(Path(sys.argv[1]).glob("*")):
 			table = quote(name)
 			count = db.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
 			fields = dict(db.execute("SELECT name,type FROM pragma_table_info(?)", (name,)))
-			entry = dict(file=gpkg.name, layer=name, geometry=geom, epsg=crs, features=count, fields=fields)
+			entry = dict(file=gpkg.name, layer=name, geometry=geom, srs_id=crs, features=count, fields=fields)
 			print(json.dumps(entry, ensure_ascii=False), flush=True)
+			entry["crs"] = db.execute("SELECT srs_name, organization, organization_coordsys_id, definition FROM gpkg_spatial_ref_sys WHERE srs_id=?", (crs,)).fetchone()
+			print("CRS:", entry["crs"], flush=True)
 			report.append(entry)
 			for field in fields:
-				if field.upper() in ("CODE", "LAYER", "CATEGORY", "SOURCE", "ENTRANCE", "MARK_1"):
+				if field.upper() in ("CODE", "LAYER", "CATEGORY", "SOURCE", "ENTRANCE", "MARK_1", "KATEGORIE", "QUELLE", "EINGANG", "MERKMAL_1"):
 					key = quote(field)
 					entry[field.upper()+"_counts"] = db.execute(f"SELECT {key}, count(*) FROM {table} GROUP BY 1 ORDER BY 2 DESC").fetchall()
 	if not report:
@@ -44,4 +46,4 @@ if "GITHUB_STEP_SUMMARY" in os.environ:
 	with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
 		print("Datenquelle: Stadt Wien – data.wien.gv.at (CC BY 4.0)\n", file=summary)
 		for layer in report:
-			print("- {layer} ({geometry}, EPSG:{epsg}): {features}".format(**layer), file=summary)
+			print("- {layer} ({geometry}, GPKG srs_id {srs_id}): {features}".format(**layer), file=summary)
