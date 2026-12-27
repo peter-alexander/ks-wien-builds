@@ -5,6 +5,9 @@ on:
     paths:
       - '.github/workflows/mzk-pilot.yml'
       - 'mzk/pilot.py'
+      - 'mzk/tile_audit.py'
+      - 'mzk/test_pilot.py'
+      - 'mzk/README.md'
       - 'mzk/compare.py'
       - 'mzk/curbs.py'
 
@@ -21,13 +24,15 @@ jobs:
           persist-credentials: false
       - name: Install GDAL
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends gdal-bin python3-gdal
+      - name: Test tile conversion
+        run: /usr/bin/python3 -m unittest discover -s mzk -p test_pilot.py
       - name: Fetch official MA 41 sample
         run: |
           curl -fsSL --retry 3 --max-time 120 https://www.wien.gv.at/ma41datenviewer/downloads/geodaten/vmzk_gp/105082_mzkgp.zip -o sample.zip
           unzip -tq sample.zip
           unzip -jo sample.zip '*.[gG][pP][kK][gG]' -d sample
       - name: Inspect layers and build vector tiles
-        run: python3 mzk/pilot.py sample
+        run: /usr/bin/python3 mzk/pilot.py sample
       - name: Evaluate curb profiles on sample and nearby sheets
         run: |
           for sheet in 104082 105083 106082; do

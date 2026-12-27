@@ -6,13 +6,16 @@ import sqlite3
 import subprocess
 import sys
 
+from tile_audit import audit_tiles
+
 def quote(name):
 	return '"' + name.replace('"', '""') + '"'
 
 out = Path("result")
 out.mkdir(exist_ok=True)
 report = []
-for gpkg in sorted(Path(sys.argv[1]).glob("*")):
+tile_report = []
+for gpkg in sorted(Path(sys.argv[1]).glob("*.gpkg")):
 	with sqlite3.connect(gpkg.resolve().as_uri() + "?mode=ro", uri=True) as db:
 		if db.execute("PRAGMA quick_check").fetchone()[0] != "ok":
 			raise ValueError("Invalid SQLite file")
@@ -29,21 +32,33 @@ for gpkg in sorted(Path(sys.argv[1]).glob("*")):
 				if field.upper() in ("CODE", "LAYER", "CATEGORY", "SOURCE", "ENTRANCE", "MARK_1", "KATEGORIE", "QUELLE", "EINGANG", "MERKMAL_1"):
 					key = quote(field)
 					entry[field.upper()+"_counts"] = db.execute(f"SELECT {key}, count(*) FROM {table} GROUP BY 1 ORDER BY 2 DESC").fetchall()
-	if not report:
-		raise ValueError("Missing geometry layers")
+	if not any(layer["file"] == gpkg.name for layer in report):
+		raise ValueError(f"Missing geometry layers in {gpkg.name}")
 	target = out / (gpkg.stem + ".mbtiles")
+	# FLOAT MZK_OID values in the source are billions-scale: Float32 would
+	# silently merge neighbouring IDs. Dates become OGR date strings (YYYY/MM/DD).
+	# Preserve native source FIDs as the MVT feature IDs, including duplicate OIDs.
 	subprocess.run(["ogr2ogr", "-f", "MVT", str(target), str(gpkg), "-dsco", "FORMAT=MBTILES",
-		"-dsco", "MINZOOM=16", "-dsco", "MAXZOOM=18", "-dsco", "SIMPLIFICATION=0"], check=True)
+		"-dsco", "MINZOOM=16", "-dsco", "MAXZOOM=18", "-dsco", "SIMPLIFICATION=0",
+		"-dsco", "EXTENT=8192", "-mapFieldType", "Real(Float32)=Real,Date=String",
+		"-preserve_fid"], check=True)
 	with sqlite3.connect(target) as tiles:
 		stats = tiles.execute("SELECT zoom_level,count(*),max(length(tile_data)) FROM tiles GROUP BY 1 ORDER BY 1").fetchall()
 		print("Zoom, tiles, largest compressed tile (bytes):", stats)
 		if [row[0] for row in stats] != [16,17,18]:
 			raise ValueError("Missing zoom level")
+	audit = audit_tiles(gpkg, target)
+	tile_report.extend(dict(file=gpkg.name, **entry) for entry in audit)
+	print("FID and property audit:", json.dumps(audit, ensure_ascii=False), flush=True)
 if not any(layer["features"] for layer in report):
 	raise ValueError("No features")
 (out / "layers.json").write_text(json.dumps(report, ensure_ascii=False, indent=2))
+(out / "tile-audit.json").write_text(json.dumps(tile_report, ensure_ascii=False, indent=2))
 if "GITHUB_STEP_SUMMARY" in os.environ:
 	with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as summary:
 		print("Datenquelle: Stadt Wien – data.wien.gv.at (CC BY 4.0)\n", file=summary)
 		for layer in report:
 			print("- {layer} ({geometry}, GPKG srs_id {srs_id}): {features}".format(**layer), file=summary)
+		print("\nMVT extent 8192; attributes and sheet-local FIDs validated:", file=summary)
+		for entry in tile_report:
+			print("- z{zoom} {layer}: {encoded_rows}/{source_rows} source rows ({missing_rows} missing)".format(**entry), file=summary)
