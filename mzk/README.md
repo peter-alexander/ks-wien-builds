@@ -33,7 +33,7 @@ wird quantisierungsbedingter Verlust ausgewiesen.
 Die Position aller codierten Einzelpunkte wird ebenfalls anhand des
 Original-FID geprüft: Sollkoordinate aus EPSG:31256 → EPSG:3857,
 Istkoordinate aus der tatsächlichen MVT-Kachel (TMS-Zeile in XYZ umgerechnet).
-Maximal zulässig ist die halbe Diagonale einer Quantisierungszelle.
+Maximal zulässig ist eine Diagonale einer Quantisierungszelle (GDAL-Rundung).
 Die Fehlerwerte in der JSON-Datei sind Web-Mercator-Meter, keine
 Aussage zur absoluten Vermessungsgenauigkeit. Liniengeometrien und
 Z-Koordinaten werden nicht auf exakte Parität geprüft.

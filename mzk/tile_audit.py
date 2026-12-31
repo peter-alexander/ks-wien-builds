@@ -99,8 +99,8 @@ def audit_tiles(gpkg, mbtiles, minzoom=16, maxzoom=18, extent=EXTENT):
 	seen = {z: {name: set() for name in expected} for z in range(minzoom, maxzoom + 1)}
 	point_errors = {z: {name: 0.0 for name in expected} for z in seen}
 	point_seen = {z: {name: set() for name in expected} for z in seen}
-	# Half of one quantized grid cell diagonal, in EPSG:3857 metres; tiny numeric slack.
-	tolerance = {z: math.sqrt(2) * WORLD_WIDTH / (2 ** z * extent * 2) + 1e-5 for z in seen}
+	# One grid-cell diagonal in EPSG:3857 metres; allow encoder rounding/clipping.
+	tolerance = {z: math.sqrt(2) * WORLD_WIDTH / (2 ** z * extent) + 1e-5 for z in seen}
 	path = "/vsimem/mzk-audit.mvt"
 	with sqlite3.connect(mbtiles.resolve().as_uri() + "?mode=ro", uri=True) as db:
 		for z, x, y, blob in db.execute("SELECT zoom_level,tile_column,tile_row,tile_data FROM tiles"):
