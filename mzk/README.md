@@ -9,7 +9,13 @@ GeoPackages und sind für präzise Höhen- und Bordsteinanalysen maßgebend.
 
 ## Kacheleinstellungen
 
-- Native Zoomstufen 16–18, Extent 8192, keine explizite Vereinfachung.
+- Native Zoomstufen 16–18, Extent 16384, keine explizite Vereinfachung.
+- Quell-CRS ausdrücklich EPSG:31256 (GK M34), Ziel EPSG:3857.
+  Die eingebettete MA41-CRS des Testblattes hat die richtige Projektion,
+  aber keine Datumstransformation; ohne Korrektur entstehen rund 105 m
+  Versatz. Vor dem Überschreiben werden Projektionsparameter, Ellipsoid
+  und Einheiten geprüft. Andere Grids werden abgelehnt.
+  [Produktinformation der Stadt Wien](https://www.wien.gv.at/stadtplanung/mehrzweckkarte-produktinformation).
 - `Real(Float32)=Real`: Die als FLOAT deklarierten MZK_OID-Werte im
   Milliardenbereich dürfen nicht auf Float32 gerundet werden.
 - `Date=String`: Datumsattribute werden als OGR-Datumszeichenketten
@@ -23,12 +29,21 @@ GeoPackages und sind für präzise Höhen- und Bordsteinanalysen maßgebend.
 der jeweiligen Originalzeile und dokumentiert die Anzahl der eindeutigen
 Quell-FIDs je Zoomstufe und Layer. Fehlende Zeilen auf Zoom 18, unbekannte IDs
 oder abweichende Attributwerte führen zum Abbruch. Auf niedrigeren Zoomstufen
-wird quantisierungsbedingter Verlust ausgewiesen. Der Audit beweist keine
-exakte Geometrie- oder Z-Parität.
+wird quantisierungsbedingter Verlust ausgewiesen.
+Die Position aller codierten Einzelpunkte wird ebenfalls anhand des
+Original-FID geprüft: Sollkoordinate aus EPSG:31256 → EPSG:3857,
+Istkoordinate aus der tatsächlichen MVT-Kachel (TMS-Zeile in XYZ umgerechnet).
+Maximal zulässig ist die halbe Diagonale einer Quantisierungszelle.
+Die Fehlerwerte in der JSON-Datei sind Web-Mercator-Meter, keine
+Aussage zur absoluten Vermessungsgenauigkeit. Liniengeometrien und
+Z-Koordinaten werden nicht auf exakte Parität geprüft.
 
-Auf Blatt 105082 (Stand 2026-11-30) ergab die Vergleichsmessung bei nativer
-Zoomstufe 18 einen vollständigen Bestand mit Extent 8192. Extent 16384
-brachte keine zusätzliche Objekt-ID, aber größere Kacheln.
+Auf Blatt 105082 (Stand 2026-11-30) fehlt nach der korrekten Projektion
+mit Extent 8192 auf Zoom 18 genau eine etwa 5,8 mm kurze Linie in XY.
+Extent 16384 erhält dort alle 13.310 Quellzeilen bei rund 5,3 % größeren
+komprimierten z18-Kacheln. MapLibre normalisiert Standardlinien intern
+auf Extent 8192; die höhere Encoder-Auflösung ist keine Verdoppelung
+der Renderer-Auflösung.
 
 ## Lokal ausführen
 

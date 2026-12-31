@@ -6,7 +6,7 @@ import sqlite3
 import subprocess
 import sys
 
-from tile_audit import audit_tiles
+from tile_audit import audit_tiles, validate_source_crs, SOURCE_EPSG, TARGET_EPSG, EXTENT
 
 def quote(name):
 	return '"' + name.replace('"', '""') + '"'
@@ -34,13 +34,14 @@ for gpkg in sorted(Path(sys.argv[1]).glob("*.gpkg")):
 					entry[field.upper()+"_counts"] = db.execute(f"SELECT {key}, count(*) FROM {table} GROUP BY 1 ORDER BY 2 DESC").fetchall()
 	if not any(layer["file"] == gpkg.name for layer in report):
 		raise ValueError(f"Missing geometry layers in {gpkg.name}")
+	validate_source_crs(gpkg)
 	target = out / (gpkg.stem + ".mbtiles")
 	# FLOAT MZK_OID values in the source are billions-scale: Float32 would
 	# silently merge neighbouring IDs. Dates become OGR date strings (YYYY/MM/DD).
 	# Preserve native source FIDs as the MVT feature IDs, including duplicate OIDs.
 	subprocess.run(["ogr2ogr", "-f", "MVT", str(target), str(gpkg), "-dsco", "FORMAT=MBTILES",
 		"-dsco", "MINZOOM=16", "-dsco", "MAXZOOM=18", "-dsco", "SIMPLIFICATION=0",
-		"-dsco", "EXTENT=8192", "-mapFieldType", "Real(Float32)=Real,Date=String",
+		"-dsco", f"EXTENT={EXTENT}", "-s_srs", f"EPSG:{SOURCE_EPSG}", "-t_srs", f"EPSG:{TARGET_EPSG}", "-mapFieldType", "Real(Float32)=Real,Date=String",
 		"-preserve_fid"], check=True)
 	with sqlite3.connect(target) as tiles:
 		stats = tiles.execute("SELECT zoom_level,count(*),max(length(tile_data)) FROM tiles GROUP BY 1 ORDER BY 1").fetchall()
@@ -49,7 +50,7 @@ for gpkg in sorted(Path(sys.argv[1]).glob("*.gpkg")):
 			raise ValueError("Missing zoom level")
 	audit = audit_tiles(gpkg, target)
 	tile_report.extend(dict(file=gpkg.name, **entry) for entry in audit)
-	print("FID and property audit:", json.dumps(audit, ensure_ascii=False), flush=True)
+	print("FID, property and point position audit:", json.dumps(audit, ensure_ascii=False), flush=True)
 if not any(layer["features"] for layer in report):
 	raise ValueError("No features")
 (out / "layers.json").write_text(json.dumps(report, ensure_ascii=False, indent=2))
@@ -59,6 +60,6 @@ if "GITHUB_STEP_SUMMARY" in os.environ:
 		print("Datenquelle: Stadt Wien – data.wien.gv.at (CC BY 4.0)\n", file=summary)
 		for layer in report:
 			print("- {layer} ({geometry}, GPKG srs_id {srs_id}): {features}".format(**layer), file=summary)
-		print("\nMVT extent 8192; attributes and sheet-local FIDs validated:", file=summary)
+		print(f"\nMVT extent {EXTENT}; EPSG:{SOURCE_EPSG} → EPSG:{TARGET_EPSG}; attributes, sheet-local FIDs and point positions validated:", file=summary)
 		for entry in tile_report:
 			print("- z{zoom} {layer}: {encoded_rows}/{source_rows} source rows ({missing_rows} missing)".format(**entry), file=summary)
